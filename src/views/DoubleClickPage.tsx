@@ -347,7 +347,7 @@ export default function DoubleClickPage() {
               cursor:       'pointer',
             }}
           >
-            {soundOn ? '🔊 Sound On' : '🔇 Sound Off'}
+            {soundOn ? tr("🔊 Sound On") : tr("🔇 Sound Off")}
           </button>
         </div>
         <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
@@ -367,7 +367,7 @@ export default function DoubleClickPage() {
                 transition: 'all 0.15s ease',
               }}
             >
-              {cfg.label}
+              {tr(cfg.label)}
             </button>
           ))}
         </div>
@@ -382,7 +382,7 @@ export default function DoubleClickPage() {
         ].map(s => (
           <div key={s.label} style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
             <div style={{ fontSize: '1.75rem', fontWeight: '900', color: s.color }}>{s.value}</div>
-            <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem' }}>{s.label}</div>
+            <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem' }}>{tr(s.label)}</div>
           </div>
         ))}
       </div>
@@ -420,7 +420,7 @@ export default function DoubleClickPage() {
         <RippleEffect ripples={ripples} />
         <span style={{ fontSize: '3rem', position: 'relative', zIndex: 1 }}>🖱️</span>
         <span style={{ fontSize: '1.5rem', fontWeight: '800', color: 'var(--neon-cyan)', position: 'relative', zIndex: 1 }}>
-          {status || 'Click twice quickly!'}
+          {status || tr("Click twice quickly!")}
         </span>
         <span style={{ color: 'var(--text-muted)', fontSize: '0.85rem', position: 'relative', zIndex: 1 }}>
           {tr("Double-click within ")}{THRESHOLD}{tr("ms\r\n        ")}</span>
@@ -435,7 +435,7 @@ export default function DoubleClickPage() {
             position:   'relative',
             zIndex:     1,
           }}>
-            {getRating(lastInterval).label}
+            {tr(getRating(lastInterval).label)}
           </div>
         )}
       </div>
@@ -486,7 +486,7 @@ export default function DoubleClickPage() {
               borderRight:  (i + 1) % 3 !== 0 ? '1px solid var(--border)' : undefined,
             }}>
               <div style={{ fontSize: '1.2rem', fontWeight: '900', color: s.color }}>{s.value}</div>
-              <div style={{ fontSize: '0.65rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.15rem' }}>{s.label}</div>
+              <div style={{ fontSize: '0.65rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.15rem' }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -701,7 +701,7 @@ export default function DoubleClickPage() {
             { title: '💡 Optical Switches',    points: ['Light-beam actuation', 'Zero bounce — no chatter', 'Rated 100M+ clicks', 'Higher upfront cost', 'Consistent every time'] },
           ].map(col => (
             <div key={col.title} style={{ background: 'rgba(0,0,0,0.2)', borderRadius: '10px', padding: '1rem', border: '1px solid var(--border)' }}>
-              <div style={{ fontWeight: '700', color: '#000000', marginBottom: '0.5rem' }}>{col.title}</div>
+              <div style={{ fontWeight: '700', color: '#000000', marginBottom: '0.5rem' }}>{tr(col.title)}</div>
               <ul style={{ paddingLeft: '1rem', margin: 0, listStyleType: 'disc' }}>
                 {col.points.map(p => <li key={p} style={{ marginBottom: '0.3rem', fontSize: '0.85rem' }}>{p}</li>)}
               </ul>
@@ -877,7 +877,7 @@ export default function DoubleClickPage() {
                       fontSize: '0.95rem',
                     }}
                   >
-                    <span>{faq.q}</span>
+                    <span>{tr(faq.q)}</span>
                     {isOpen ? (
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-cyan, #00f5ff)" 
     strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }} aria-hidden="true">
@@ -898,7 +898,7 @@ export default function DoubleClickPage() {
                       style={{ padding: '0 18px 16px', backgroundColor: 'rgba(0,245,255,0.03)' }}
                     >
                       <p style={{ color: '#2D3436', fontSize: '0.95rem', lineHeight: '1.7', margin: 0 }}>
-                        {faq.a}
+                        {tr(faq.a)}
                       </p>
                     </div>
                   )}

@@ -996,7 +996,7 @@ export default function AimTrainerPage() {
                     opacity: locked && !active ? 0.4 : 1,
                   }}
                 >
-                  {d.label}
+                  {tr(d.label)}
                 </button>
               );
             })}
@@ -1024,7 +1024,7 @@ export default function AimTrainerPage() {
                     opacity: locked && !active ? 0.4 : 1,
                   }}
                 >
-                  {opt.label}
+                  {tr(opt.label)}
                 </button>
               );
             })}
@@ -1115,7 +1115,7 @@ export default function AimTrainerPage() {
                 borderRadius: '12px', padding: '0.65rem 0.75rem', textAlign: 'center', backdropFilter: 'blur(10px)',
               }}>
                 <div style={{ fontSize: '1.1rem', fontWeight: 700, color: s.color, lineHeight: 1, transition: 'color 0.3s ease' }}>{s.value}</div>
-                <div style={{ fontSize: '0.6rem', color: '#55556a', textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '0.2rem' }}>{s.label}</div>
+                <div style={{ fontSize: '0.6rem', color: '#55556a', textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '0.2rem' }}>{tr(s.label)}</div>
               </div>
             ))}
           </div>
@@ -1264,7 +1264,7 @@ export default function AimTrainerPage() {
                 textShadow: `0 0 60px ${countdown === 0 ? activeCfg.glow : 'rgba(255,255,255,0.3)'}`,
                 animation: prefersReducedMotion ? 'none' : 'cd-pop 0.35s cubic-bezier(0.175,0.885,0.32,1.275) forwards',
               }}>
-                {countdown === 0 ? 'GO' : countdown}
+                {countdown === 0 ? tr("GO") : countdown}
               </div>
             </div>
           )}
@@ -1563,7 +1563,7 @@ export default function AimTrainerPage() {
                     background: 'rgba(255,255,255,0.03)', border: `1px solid rgba(${d.accentRgb},0.25)`,
                     borderRadius: '12px', padding: '0.85rem',
                   }}>
-                    <div style={{ color: d.color, fontWeight: 800, fontSize: '0.85rem', marginBottom: '0.35rem' }}>{d.label}</div>
+                    <div style={{ color: d.color, fontWeight: 800, fontSize: '0.85rem', marginBottom: '0.35rem' }}>{tr(d.label)}</div>
                     <div style={{ color: '#8888a0', fontSize: '0.72rem', lineHeight: 1.6 }}>
                       ×{d.multiplier} {tr("score · ")}{d.maxConcurrent} {tr("on screen · ")}{0 > 0 ? 'moving' : 'stationary'}
                     </div>
@@ -1893,6 +1893,7 @@ function SeoSection({ children, accentColor }: { children: React.ReactNode; acce
 function FaqAccordionRow({
   entry, isOpen, onToggle, accentColor,
 }: { entry: FaqEntry; isOpen: boolean; onToggle: () => void; accentColor: string }) {
+  const { tr } = usePageI18n(pageDict);
   return (
     <div
       role="listitem"
@@ -1918,7 +1919,7 @@ function FaqAccordionRow({
             fontFamily: 'inherit', textTransform: 'uppercase',
           }}
         >
-          <span>{entry.question}</span>
+          <span>{tr(entry.question)}</span>
           <span
             aria-hidden="true"
             style={{
@@ -1936,7 +1937,7 @@ function FaqAccordionRow({
         style={{ maxHeight: isOpen ? '400px' : '0px', transition: 'max-height 0.25s ease', overflow: 'hidden' }}
       >
         <div style={{ padding: '16px 20px 18px', fontSize: '0.96rem', lineHeight: 1.7, fontWeight: 500 }}>
-          {entry.answer}
+          {typeof entry.answer === 'string' ? tr(entry.answer) : entry.answer}
         </div>
       </div>
     </div>

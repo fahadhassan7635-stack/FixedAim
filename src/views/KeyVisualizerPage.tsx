@@ -794,6 +794,7 @@ interface KeyCapProps {
 }
 
 const KeyCap = memo(function KeyCap({ keyDef, isActive }: KeyCapProps) {
+  const { tr } = usePageI18n(pageDict);
   if (keyDef.width && !keyDef.label && keyDef.id.startsWith('spacer')) {
     return <div style={{ width: `${keyDef.width}px`, flexShrink: 0 }} aria-hidden="true" />;
   }
@@ -854,7 +855,7 @@ const KeyCap = memo(function KeyCap({ keyDef, isActive }: KeyCapProps) {
         </span>
       )}
       <span style={{ textTransform: 'uppercase' }}>
-        {keyDef.label}
+        {tr(keyDef.label)}
       </span>
     </div>
   );
@@ -916,7 +917,7 @@ const KeyboardGrid = memo(function KeyboardGrid({ activeKeys }: KeyboardGridProp
           <span style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--text-secondary)' }}>
             {tr("Layout Mode:\n          ")}</span>
           <span style={{ fontSize: '0.75rem', color: 'var(--neon-cyan)', fontWeight: 600 }}>
-            {layoutMode === '100' ? '104-Key Full Size (Numpad + Arrows + F-Row)' : layoutMode === '80' ? 'Tenkeyless (TKL + Arrows + F-Row)' : '60% Compact'}
+            {layoutMode === '100' ? tr("104-Key Full Size (Numpad + Arrows + F-Row)") : layoutMode === '80' ? tr("Tenkeyless (TKL + Arrows + F-Row)") : tr("60% Compact")}
           </span>
         </div>
 
@@ -950,7 +951,7 @@ const KeyboardGrid = memo(function KeyboardGrid({ activeKeys }: KeyboardGridProp
                 transition: 'all 0.15s ease',
               }}
             >
-              {tab.label}
+              {tr(tab.label)}
             </button>
           ))}
         </div>
@@ -1115,6 +1116,7 @@ interface SoundControlsProps {
 interface NeonToggleProps { checked: boolean; onChange: (v: boolean) => void; color?: string; id: string }
 
 const NeonToggle = memo(function NeonToggle({ checked, onChange, color = '#FFE033', id }: NeonToggleProps) {
+  const { tr } = usePageI18n(pageDict);
   return (
     <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
       <button
@@ -1168,7 +1170,7 @@ const NeonToggle = memo(function NeonToggle({ checked, onChange, color = '#FFE03
           userSelect: 'none'
         }}
       >
-        {checked ? 'ON' : 'OFF'}
+        {checked ? tr("ON") : tr("OFF")}
       </span>
     </div>
   );
@@ -1313,7 +1315,7 @@ const SoundControls = memo(function SoundControls({ sound, repeat, onSound, onRe
           <span style={{ fontSize: '1rem', fontWeight: 900, color: '#000000' }}>
             {tr("Click Sounds\n          ")}</span>
           <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#555' }}>
-            {sound.enabled ? 'Audio Active' : 'Muted'}
+            {sound.enabled ? tr("Audio Active") : tr("Muted")}
           </span>
         </div>
         <VolumeBar value={sound.volume} disabled={!sound.enabled} onChange={handleVolumeChange} />
@@ -1341,7 +1343,7 @@ const SoundControls = memo(function SoundControls({ sound, repeat, onSound, onRe
             lineHeight: 1.45,
           }}
         >
-          {repeat.blockRepeats ? '🔒 Held keys fire once only (repeat suppressed)' : '🔁 Held keys repeat continuously (OS default)'}
+          {repeat.blockRepeats ? tr("🔒 Held keys fire once only (repeat suppressed)") : tr("🔁 Held keys repeat continuously (OS default)")}
         </div>
       </div>
     </div>
@@ -1598,7 +1600,7 @@ const ShortcutsCheatSheet = memo(function ShortcutsCheatSheet() {
                 transition: 'all 0.15s ease',
               }}
             >
-              {c.label} ({c.count})
+              {tr(c.label)} ({c.count})
             </button>
           );
         })}
@@ -1693,21 +1695,21 @@ const ShortcutsCheatSheet = memo(function ShortcutsCheatSheet() {
                 </div>
 
                 <div style={{ fontSize: '0.9rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.25rem' }}>
-                  {item.title}
+                  {tr(item.title)}
                 </div>
                 <div style={{ fontSize: '0.78rem', color: '#2D3436', lineHeight: 1.45 }}>
-                  {item.desc}
+                  {tr(item.desc)}
                 </div>
               </div>
 
               <div style={{ marginTop: '0.6rem', fontSize: '0.68rem', textTransform: 'uppercase', letterSpacing: '0.06em', color: '#64748b' }}>
-                {item.category === 'windows' && '🪟 Windows'}
-                {item.category === 'editing' && '✍️ Text Editing'}
-                {item.category === 'browser' && '🌐 Browser'}
-                {item.category === 'explorer' && '📁 Explorer'}
-                {item.category === 'mac' && '🍎 macOS'}
-                {item.category === 'dev' && '💻 Dev & Shell'}
-                {item.category === 'excel' && '📊 Spreadsheets'}
+                {item.category === 'windows' && tr("🪟 Windows")}
+                {item.category === 'editing' && tr("✍️ Text Editing")}
+                {item.category === 'browser' && tr("🌐 Browser")}
+                {item.category === 'explorer' && tr("📁 Explorer")}
+                {item.category === 'mac' && tr("🍎 macOS")}
+                {item.category === 'dev' && tr("💻 Dev & Shell")}
+                {item.category === 'excel' && tr("📊 Spreadsheets")}
               </div>
             </div>
           );
@@ -1731,7 +1733,7 @@ const TableOfContents = memo(function TableOfContents() {
               onMouseEnter={e => { (e.target as HTMLAnchorElement).style.color = 'var(--neon-cyan)'; }}
               onMouseLeave={e => { (e.target as HTMLAnchorElement).style.color = 'var(--text-secondary)'; }}
             >
-              {s.label}
+              {tr(s.label)}
             </a>
           </li>
         ))}
@@ -1849,7 +1851,7 @@ const FaqSection = memo(function FaqSection() {
                   textTransform: 'uppercase',
                 }}
               >
-                <span>{faq.q}</span>
+                <span>{tr(faq.q)}</span>
                 {isOpen ? (
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000000" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }} aria-hidden="true">
                     <polyline points="18 15 12 9 6 15" />
@@ -1868,7 +1870,7 @@ const FaqSection = memo(function FaqSection() {
                   style={{ padding: '16px 20px 18px', backgroundColor: '#FFFFFF' }}
                 >
                   <p style={{ color: '#2D3436', fontSize: '0.96rem', lineHeight: '1.7', margin: 0, fontWeight: 500 }}>
-                    {faq.a}
+                    {tr(faq.a)}
                   </p>
                 </div>
               )}

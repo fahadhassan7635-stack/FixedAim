@@ -1112,13 +1112,13 @@ export default function SpaceDefensePage() {
                             transition: 'all 0.2s',
                           }}
                         >
-                          {cfg.label}
+                          {tr(cfg.label)}
                         </button>
                       );
                     })}
                   </div>
                   <div style={{ fontSize: '0.72rem', color: 'rgba(255,255,255,0.35)', marginTop: '0.5rem' }}>
-                    {difficulty === 'hard' ? '2x score · Faster, tougher meteors' : difficulty === 'easy' ? '0.8x score · Slower meteors' : 'Standard gameplay · 1x score'}
+                    {difficulty === 'hard' ? tr("2x score · Faster, tougher meteors") : difficulty === 'easy' ? tr("0.8x score · Slower meteors") : tr("Standard gameplay · 1x score")}
                   </div>
                 </div>
 
@@ -1387,6 +1387,7 @@ const FAQ_ITEMS = [
 ];
 
 const FaqAccordion = ({ items }: { items: { q: string; a: string }[] }) => {
+  const { tr } = usePageI18n(pageDict);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
@@ -1406,7 +1407,7 @@ const FaqAccordion = ({ items }: { items: { q: string; a: string }[] }) => {
               onClick={() => setOpenIndex(isOpen ? null : i)}
               style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 20px', border: 'none', cursor: 'pointer', fontWeight: 900, fontSize: '1rem', textTransform: 'uppercase', textAlign: 'left', gap: '12px' }}
             >
-              <span>{item.q}</span>
+              <span>{tr(item.q)}</span>
               {isOpen ? <ChevronUp size={16} color="var(--neon-cyan)" /> : <ChevronDown size={16} color="#6b7280" />}
             </button>
             {isOpen && (
@@ -1416,7 +1417,7 @@ const FaqAccordion = ({ items }: { items: { q: string; a: string }[] }) => {
                 aria-labelledby={`space-faq-question-${i}`}
                 style={{ padding: '16px 20px 18px' }}
               >
-                <p style={{ margin: 0, lineHeight: '1.7', fontSize: '0.96rem', fontWeight: 500 }}>{item.a}</p>
+                <p style={{ margin: 0, lineHeight: '1.7', fontSize: '0.96rem', fontWeight: 500 }}>{tr(item.a)}</p>
               </div>
             )}
           </div>

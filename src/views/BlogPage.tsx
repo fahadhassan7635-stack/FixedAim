@@ -1323,7 +1323,7 @@ export default function BlogPage() {
             <ul style={{ margin: 0, padding: 0, listStyle: 'none' }}>
               {post.sources.map((s, i) => (
                 <li key={i} style={{ marginBottom: '0.4rem' }}>
-                  <ResearchLink href={s.url}>{s.label}</ResearchLink>
+                  <ResearchLink href={s.url}>{tr(s.label)}</ResearchLink>
                 </li>
               ))}
             </ul>
@@ -1490,7 +1490,7 @@ export default function BlogPage() {
                   color: '#000000'
                 }}
               >
-                {p.title}
+                {tr(p.title)}
               </h3>
               <p style={{ color: '#2D3436', fontSize: '0.88rem', fontWeight: 500, lineHeight: '1.6' }}>
                 {p.excerpt}

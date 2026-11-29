@@ -238,7 +238,7 @@ export default function MouseButtonTestPage() {
             aria-label={soundEnabled ? 'Disable click sounds' : 'Enable click sounds'}
             style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '8px', padding: '0.35rem 0.65rem', color: '#fff', cursor: 'pointer', fontSize: '0.8rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}
           >
-            {soundEnabled ? '🔊' : '🔇'} {soundEnabled ? 'Sound On' : 'Sound Off'}
+            {soundEnabled ? '🔊' : '🔇'} {soundEnabled ? tr("Sound On") : tr("Sound Off")}
           </button>
         </div>
 
@@ -252,7 +252,7 @@ export default function MouseButtonTestPage() {
           ].map(s => (
             <div key={s.label} style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '12px', padding: '0.75rem', textAlign: 'center' }}>
               <div style={{ fontSize: '1.4rem', fontWeight: 900, color: s.color, fontVariantNumeric: 'tabular-nums' }}>{s.value}</div>
-              <div style={{ fontSize: '0.65rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.15rem' }}>{s.label}</div>
+              <div style={{ fontSize: '0.65rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.15rem' }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -359,7 +359,7 @@ export default function MouseButtonTestPage() {
                   }} />
                   <span style={{ flex: 1, fontSize: '0.85rem', color: '#fff' }}>{BUTTON_LABELS[id]}</span>
                   <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontVariantNumeric: 'tabular-nums' }}>
-                    {status[id] === 'idle' ? 'not tested' : `${counts[id]}×`}
+                    {status[id] === 'idle' ? tr("not tested") : `${counts[id]}×`}
                   </span>
                 </div>
                 {id === 'dpi' && (
@@ -395,7 +395,7 @@ export default function MouseButtonTestPage() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', maxHeight: '200px', overflowY: 'auto' }}>
               {log.map(entry => (
                 <div key={entry.id} style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#ddd', fontFamily: 'monospace' }}>
-                  <span>{entry.label}</span>
+                  <span>{tr(entry.label)}</span>
                   <span style={{ color: 'var(--text-muted)' }}>{entry.time}</span>
                 </div>
               ))}
@@ -596,7 +596,7 @@ const MouseFaqSection = memo(function MouseFaqSection() {
                   fontSize: '0.95rem',
                 }}
               >
-                <span>{faq.q}</span>
+                <span>{tr(faq.q)}</span>
                 {isOpen ? (
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-cyan, #00f5ff)"
                     strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }} aria-hidden="true">
@@ -617,7 +617,7 @@ const MouseFaqSection = memo(function MouseFaqSection() {
                   style={{ padding: '16px 20px 18px', backgroundColor: '#FFFFFF' }}
                 >
                   <p style={{ color: '#2D3436', fontSize: '0.95rem', lineHeight: '1.7', margin: 0 }}>
-                    {faq.a}
+                    {tr(faq.a)}
                   </p>
                 </div>
               )}

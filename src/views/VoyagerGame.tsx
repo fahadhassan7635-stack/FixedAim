@@ -1770,7 +1770,7 @@ export default function VoyagerGame() {
                 <span style={{ fontSize: '1.2rem' }}>{a.icon}</span>
                 <div>
                   <div style={{ fontSize: '0.65rem', color: '#eab308', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>{tr("Achievement Unlocked!")}</div>
-                  <div style={{ fontSize: '0.85rem', color: '#000000', fontWeight: '700' }}>{a.title}</div>
+                  <div style={{ fontSize: '0.85rem', color: '#000000', fontWeight: '700' }}>{tr(a.title)}</div>
                 </div>
               </div>
             ))}
@@ -1804,7 +1804,7 @@ export default function VoyagerGame() {
                   opacity: a.unlocked ? 1 : 0.45,
                 }}>
                   <div style={{ fontSize: '1.5rem', marginBottom: '0.25rem' }}>{a.icon}</div>
-                  <div style={{ fontSize: '0.8rem', fontWeight: '800', color: a.unlocked ? '#eab308' : '#94a3b8' }}>{a.title}</div>
+                  <div style={{ fontSize: '0.8rem', fontWeight: '800', color: a.unlocked ? '#eab308' : '#94a3b8' }}>{tr(a.title)}</div>
                   <div style={{ fontSize: '0.68rem', color: '#64748b' }}>{a.description}</div>
                   {a.unlocked && <div style={{ fontSize: '0.6rem', color: '#22c55e', marginTop: '0.25rem', fontWeight: '700' }}>{tr("âœ“ Unlocked")}</div>}
                 </div>
@@ -2000,6 +2000,7 @@ const FAQ_ITEMS: { q: string; a: string }[] = [
 ];
 
 function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
+  const { tr } = usePageI18n(pageDict);
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   return (
     <div role="list" style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1.25rem' }}>
@@ -2018,7 +2019,7 @@ function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
               aria-controls={`voyager-faq-answer-${i}`}
               style={{ width: '100%', padding: '16px 20px', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', textAlign: 'left' }}
             >
-              <span style={{ fontSize: '1rem', fontWeight: 900, textTransform: 'uppercase' }}>{item.q}</span>
+              <span style={{ fontSize: '1rem', fontWeight: 900, textTransform: 'uppercase' }}>{tr(item.q)}</span>
               <ChevronDown size={16} color={open ? '#00f5ff' : '#64748b'} style={{ flexShrink: 0, transition: 'transform 0.2s', transform: open ? 'rotate(180deg)' : 'rotate(0deg)' }} />
             </button>
             {open && (
@@ -2028,7 +2029,7 @@ function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
                 aria-labelledby={`voyager-faq-question-${i}`}
                 style={{ padding: '16px 20px 18px' }}
               >
-                <p style={{ margin: 0, fontSize: '0.96rem', lineHeight: 1.7, fontWeight: 500 }}>{item.a}</p>
+                <p style={{ margin: 0, fontSize: '0.96rem', lineHeight: 1.7, fontWeight: 500 }}>{tr(item.a)}</p>
               </div>
             )}
           </div>

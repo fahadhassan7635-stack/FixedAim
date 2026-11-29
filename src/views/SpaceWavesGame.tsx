@@ -176,6 +176,7 @@ function Breadcrumb() {
 
 // ─── FAQ Accordion ──────────────────────────────────────────────────────────
 function FaqAccordion() {
+  const { tr } = usePageI18n(pageDict);
   const [openIndex, setOpenIndex] = useState<number | null>(3);
   return (
     <div role="list" style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
@@ -188,10 +189,10 @@ function FaqAccordion() {
               className="sw-faq-question"
               aria-expanded={isOpen}
             >
-              <span>{item.q}</span>
+              <span>{tr(item.q)}</span>
               {isOpen ? <ChevronUp size={20} className="sw-faq-chevron open" /> : <ChevronDown size={20} className="sw-faq-chevron" />}
             </button>
-            {isOpen && <p className="sw-faq-answer">{item.a}</p>}
+            {isOpen && <p className="sw-faq-answer">{tr(item.a)}</p>}
           </div>
         );
       })}

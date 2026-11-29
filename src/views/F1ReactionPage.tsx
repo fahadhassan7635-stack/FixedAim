@@ -1308,7 +1308,7 @@ export default function F1ReactionTimePage() {
                       touchAction: 'manipulation',
                     }}
                   >
-                    {copied ? '✓ Copied!' : '↗ Share'}
+                    {copied ? tr("✓ Copied!") : tr("↗ Share")}
                   </button>
                 </div>
               </div>
@@ -1364,7 +1364,7 @@ export default function F1ReactionTimePage() {
                 </div>
                 <div>
                   <div style={{ fontSize: '.65rem', fontWeight: 600, letterSpacing: '2px', textTransform: 'uppercase', color: THEME.textMuted, marginBottom: '2px' }}>
-                    {stat.label}
+                    {tr(stat.label)}
                   </div>
                   <div
                     aria-label={`${stat.label}: ${stat.value}`}
@@ -1430,7 +1430,7 @@ export default function F1ReactionTimePage() {
                     }}
                   >
                     <span aria-hidden="true">{achv.icon}</span>
-                    {achv.label}
+                    {tr(achv.label)}
                   </div>
                 );
               })}
@@ -1833,7 +1833,7 @@ export default function F1ReactionTimePage() {
                     touchAction: 'manipulation',
                   }}
                 >
-                  <span>{faq.q}</span>
+                  <span>{tr(faq.q)}</span>
                   <span
                     aria-hidden="true"
                     style={{
@@ -1859,7 +1859,7 @@ export default function F1ReactionTimePage() {
                       lineHeight: 1.7, fontWeight: 500,
                     }}
                   >
-                    {faq.a}
+                    {tr(faq.a)}
                   </div>
                 )}
               </div>

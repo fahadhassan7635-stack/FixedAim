@@ -320,11 +320,11 @@ const Breadcrumb = memo(() => { const { tr } = usePageI18n(pageDict); return ((
         <li key={item.href} style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
           {item.current ? (
             <span aria-current="page" style={{ color: '#000000' }}>
-              {item.label}
+              {tr(item.label)}
             </span>
           ) : (
             <a href={item.href} style={{ color: 'var(--text-muted,#8395a7)', textDecoration: 'none' }}>
-              {item.label}
+              {tr(item.label)}
             </a>
           )}
           {i < arr.length - 1 && <span aria-hidden="true">›</span>}
@@ -399,7 +399,7 @@ const SessionHistory = memo(({ history }: { history: HistoryItem[] }) => { const
             <span style={{ color: '#000000', fontWeight: '700' }}>{h.cps} CPS</span>
             <span style={{ color: '#2D3436' }}>{h.clicks} {tr("clicks")}</span>
             <span style={{ color: 'var(--text-muted,#8395a7)' }}>{h.duration}{tr("s test")}</span>
-            <span style={{ color: rating.color, fontWeight: '600' }}>{rating.label}</span>
+            <span style={{ color: rating.color, fontWeight: '600' }}>{tr(rating.label)}</span>
           </div>
         );
       })}
@@ -469,7 +469,7 @@ const FaqSection = memo(() => {
                   textTransform: 'uppercase'
                 }}
               >
-                <span>{faq.q}</span>
+                <span>{tr(faq.q)}</span>
                 {isOpen ? (
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000000" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><polyline points="18 15 12 9 6 15"></polyline></svg>
                 ) : (
@@ -492,7 +492,7 @@ const FaqSection = memo(() => {
                       fontWeight: 500,
                     }}
                   >
-                    {faq.a}
+                    {tr(faq.a)}
                   </p>
                 </div>
               )}
@@ -552,7 +552,7 @@ const SeoArticle = memo(() => {
         ].map(t => (
           <div key={t.range} style={{ background: 'rgba(0,0,0,0.3)', borderRadius: '8px', padding: '0.7rem', border: `1px solid ${t.color}40`, textAlign: 'center' }}>
             <div style={{ fontWeight: '800', color: t.color }}>{t.range} CPS</div>
-            <div style={{ fontSize: '0.78rem', color: '#2D3436', marginTop: '2px' }}>{t.label}</div>
+            <div style={{ fontSize: '0.78rem', color: '#2D3436', marginTop: '2px' }}>{tr(t.label)}</div>
           </div>
         ))}
       </div>
@@ -1642,7 +1642,7 @@ export default function CPSTestPage() {
             height: '34px',
           }}
         >
-          <span>{soundEnabled ? '🔊 Sound: On' : '🔇 Sound: Off'}</span>
+          <span>{soundEnabled ? tr("🔊 Sound: On") : tr("🔇 Sound: Off")}</span>
         </button>
 
         {/* ── CLICK MODE TOGGLE ── */}
@@ -1936,7 +1936,7 @@ export default function CPSTestPage() {
                 <div
                   className="cps-modal-rank"
                   style={{ fontSize: '2.4rem', fontWeight: 900, color: finalRating.color, textTransform: 'uppercase', margin: '0.1rem 0', lineHeight: 1.1 }}
-                >{finalRating.label}!</div>
+                >{tr(finalRating.label)}!</div>
                 <div style={{ display: 'flex', gap: '3px', marginBottom: '0.5rem' }}>
                   {Array.from({ length: 5 }).map((_, i) => (
                     <span key={i} style={{ fontSize: '1.2rem', color: i < finalRating.stars ? '#F59E0B' : '#D1D5DB' }}>★</span>
@@ -1949,7 +1949,7 @@ export default function CPSTestPage() {
             </div>
 
             <div className="cps-modal-quote" style={{ padding: '0.85rem 1rem', border: '2px solid #000000', borderLeft: `5px solid ${finalRating.color}`, fontStyle: 'italic', fontSize: '0.88rem', fontWeight: 600, textAlign: 'left', marginBottom: '1.25rem', lineHeight: '1.5' }}>
-              "{finalRating.desc}"
+              "{tr(finalRating.desc)}"
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.65rem', marginBottom: '1.5rem' }}>
@@ -1960,7 +1960,7 @@ export default function CPSTestPage() {
               ].map(s => (
                 <div key={s.label} className="cps-modal-stat-card" style={{ border: '2px solid #000000', padding: '0.65rem 0.25rem' }}>
                   <div className="cps-modal-stat-val" style={{ fontSize: '1.3rem', fontWeight: 900 }}>{s.value}</div>
-                  <div className="cps-modal-stat-lbl" style={{ fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px', fontWeight: 800 }}>{s.label}</div>
+                  <div className="cps-modal-stat-lbl" style={{ fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px', fontWeight: 800 }}>{tr(s.label)}</div>
                 </div>
               ))}
             </div>

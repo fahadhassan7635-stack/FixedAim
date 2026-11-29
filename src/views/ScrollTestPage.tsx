@@ -378,7 +378,7 @@ export default function ScrollTestPage() {
             color: soundOn ? 'var(--neon-green, #10b981)' : 'var(--text-secondary)',
             fontWeight: '700', cursor: 'pointer', fontSize: '0.85rem', transition: 'all 0.2s',
           }}
-        >{soundOn ? '🔊 Sound On' : '🔇 Sound Off'}</button>
+        >{soundOn ? tr("🔊 Sound On") : tr("🔇 Sound Off")}</button>
       </div>
 
       {/* Dashboard Stats */}
@@ -391,7 +391,7 @@ export default function ScrollTestPage() {
         ].map(s => (
           <div key={s.label} style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1rem', textAlign: 'center' }}>
             <div style={{ fontSize: '1.75rem', fontWeight: '900', color: s.color, fontVariantNumeric: 'tabular-nums' }}>{s.value}</div>
-            <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem', letterSpacing: '0.05em' }}>{s.label}</div>
+            <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem', letterSpacing: '0.05em' }}>{tr(s.label)}</div>
           </div>
         ))}
       </div>
@@ -547,7 +547,7 @@ export default function ScrollTestPage() {
               borderLeft: `3px solid ${currentRank.color}`, fontStyle: 'italic', color: '#cbd5e1',
               fontSize: '0.88rem', textAlign: 'left', marginBottom: '1.25rem', lineHeight: '1.5'
             }}>
-              {currentRank.desc}
+              {tr(currentRank.desc)}
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.5rem', marginBottom: '1.5rem' }}>
@@ -561,7 +561,7 @@ export default function ScrollTestPage() {
                   border: '1px solid rgba(255,255,255,0.06)',
                 }}>
                   <div style={{ fontSize: '1.2rem', fontWeight: '800', color: s.color }}>{s.value}</div>
-                  <div style={{ fontSize: '0.55rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px' }}>{s.label}</div>
+                  <div style={{ fontSize: '0.55rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px' }}>{tr(s.label)}</div>
                 </div>
               ))}
             </div>
@@ -736,7 +736,7 @@ export default function ScrollTestPage() {
                     }}
                   >
                     <h3 style={{ fontSize: '1rem', fontWeight: 900, margin: 0, textTransform: 'uppercase' }}>
-                      {item.q}
+                      {tr(item.q)}
                     </h3>
                     <svg
                       width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -759,7 +759,7 @@ export default function ScrollTestPage() {
                       style={{ padding: '16px 20px 18px' }}
                     >
                       <p style={{ margin: 0, fontSize: '0.96rem', lineHeight: '1.7', fontWeight: 500 }}>
-                        {item.a}
+                        {tr(item.a)}
                       </p>
                     </div>
                   )}

@@ -2209,8 +2209,8 @@ export default function SniperModePage() {
               { title: 'Privacy First', desc: 'No login required. Your data and stats stay local to your machine.' }
             ].map((feature, i) => (
               <div key={i} style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)', borderRadius: '10px', padding: '1.25rem' }}>
-                <h3 style={{ fontSize: '1.1rem', color: '#4fc3f7', marginBottom: '0.5rem', marginTop: 0 }}>{feature.title}</h3>
-                <p style={{ fontSize: '0.9rem', color: '#2D3436', margin: 0 }}>{feature.desc}</p>
+                <h3 style={{ fontSize: '1.1rem', color: '#4fc3f7', marginBottom: '0.5rem', marginTop: 0 }}>{tr(feature.title)}</h3>
+                <p style={{ fontSize: '0.9rem', color: '#2D3436', margin: 0 }}>{tr(feature.desc)}</p>
               </div>
             ))}
           </div>

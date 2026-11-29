@@ -88,7 +88,7 @@ export default function HomePage() {
               lineHeight: 1.6,
               marginBottom: '2rem',
             }}>
-              {t.hero.desc}
+              {tr(t.hero.desc)}
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -579,8 +579,8 @@ export default function HomePage() {
                     textTransform: 'uppercase',
                     marginBottom: '0.35rem',
                     color: '#000000'
-                  }}>{item.label}</div>
-                  <div className="why-matter-desc" style={{ fontSize: '0.88rem', fontWeight: 600, lineHeight: 1.55 }}>{item.desc}</div>
+                  }}>{tr(item.label)}</div>
+                  <div className="why-matter-desc" style={{ fontSize: '0.88rem', fontWeight: 600, lineHeight: 1.55 }}>{tr(item.desc)}</div>
                 </div>
               ))}
             </div>

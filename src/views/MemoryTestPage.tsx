@@ -276,7 +276,7 @@ export default function MemoryTestPage() {
               title={tr("Toggle Audio Feedback")}
             >
               {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
-              <span>{sound ? 'Sound On' : 'Sound Off'}</span>
+              <span>{sound ? tr("Sound On") : tr("Sound Off")}</span>
             </button>
 
             {/* Reset Button */}
@@ -356,7 +356,7 @@ export default function MemoryTestPage() {
                       {g.name}
                     </h2>
                     <p style={{ margin: '0 0 16px', fontSize: '0.9rem', color: '#555', lineHeight: 1.45 }}>
-                      {g.desc}
+                      {tr(g.desc)}
                     </p>
                   </div>
 
@@ -369,7 +369,7 @@ export default function MemoryTestPage() {
                     marginTop: '8px'
                   }}>
                     <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#333' }}>
-                      {tr("Best (")}{diff}): <strong style={{ color: g.color }}>{bestVal !== undefined ? g.fmt(bestVal) : 'Not played'}</strong>
+                      {tr("Best (")}{diff}): <strong style={{ color: g.color }}>{bestVal !== undefined ? g.fmt(bestVal) : tr("Not played")}</strong>
                     </span>
                     <button
                       style={{
@@ -577,10 +577,10 @@ export default function MemoryTestPage() {
               }}
             >
               <summary style={{ fontWeight: 800, fontSize: '1rem', color: '#111', outline: 'none' }}>
-                {faq.q}
+                {tr(faq.q)}
               </summary>
               <p style={{ margin: '10px 0 0', fontSize: '0.9rem', color: '#444', lineHeight: 1.55 }}>
-                {faq.a}
+                {tr(faq.a)}
               </p>
             </details>
           ))}
@@ -621,7 +621,7 @@ export default function MemoryTestPage() {
               }}
             >
               <div style={{ color: '#000' }}>{tool.icon}</div>
-              <span>{tool.label}</span>
+              <span>{tr(tool.label)}</span>
             </Link>
           ))}
         </div>
@@ -763,7 +763,7 @@ function CardMatchGame({ diff, onFinish, bestScore, playBeep, playSuccess, playE
             {tr("🎉 New Best Record for ")}{diff.toUpperCase()} {tr("mode!\n          ")}</p>
         ) : (
           <p style={{ color: '#555', fontSize: '0.95rem', margin: '0 0 20px' }}>
-            {tr("Best on ")}{diff}: {bestScore !== undefined ? `${bestScore} moves` : 'None'}
+            {tr("Best on ")}{diff}: {bestScore !== undefined ? `${bestScore} moves` : tr("None")}
           </p>
         )}
         <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
@@ -805,7 +805,7 @@ function CardMatchGame({ diff, onFinish, bestScore, playBeep, playSuccess, playE
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', fontWeight: 700, fontSize: '0.95rem' }}>
         <div>{tr("Moves: ")}<span style={{ color: '#6C4AB6', fontWeight: 900 }}>{moves}</span></div>
         <div>{tr("Time: ")}<span style={{ color: '#333', fontWeight: 900 }}>{Math.floor(time / 60)}:{(time % 60).toString().padStart(2, '0')}</span></div>
-        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `${bestScore} moves` : 'None'}</span></div>
+        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `${bestScore} moves` : tr("None")}</span></div>
       </div>
 
       <div style={{
@@ -971,7 +971,7 @@ function PatternEchoGame({ diff, onFinish, bestScore, playBeep, playSuccess, pla
             {tr("🎉 New Best Record for ")}{diff.toUpperCase()} {tr("mode!\n          ")}</p>
         ) : (
           <p style={{ color: '#555', fontSize: '0.95rem', margin: '0 0 20px' }}>
-            {tr("Best on ")}{diff}: {bestScore !== undefined ? `Round ${bestScore}` : 'None'}
+            {tr("Best on ")}{diff}: {bestScore !== undefined ? `Round ${bestScore}` : tr("None")}
           </p>
         )}
         <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
@@ -1012,7 +1012,7 @@ function PatternEchoGame({ diff, onFinish, bestScore, playBeep, playSuccess, pla
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', fontWeight: 700, fontSize: '0.95rem' }}>
         <div>{tr("Current Round: ")}<span style={{ color: '#2B4EDB', fontWeight: 900 }}>{round}</span></div>
-        <div>{tr("Best Record: ")}<span>{bestScore !== undefined ? `Round ${bestScore}` : 'None'}</span></div>
+        <div>{tr("Best Record: ")}<span>{bestScore !== undefined ? `Round ${bestScore}` : tr("None")}</span></div>
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '12px', maxWidth: '340px', margin: '0 auto 16px' }}>
@@ -1165,7 +1165,7 @@ function NumberSpanGame({ diff, onFinish, bestScore, playBeep, playSuccess, play
             {tr("🎉 New Best Record for ")}{diff.toUpperCase()} {tr("mode!\n          ")}</p>
         ) : (
           <p style={{ color: '#555', fontSize: '0.95rem', margin: '0 0 20px' }}>
-            {tr("Best on ")}{diff}: {bestScore !== undefined ? `${bestScore} digits` : 'None'}
+            {tr("Best on ")}{diff}: {bestScore !== undefined ? `${bestScore} digits` : tr("None")}
           </p>
         )}
         <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
@@ -1207,7 +1207,7 @@ function NumberSpanGame({ diff, onFinish, bestScore, playBeep, playSuccess, play
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', fontWeight: 700, fontSize: '0.95rem' }}>
         <div>{tr("Length: ")}<span style={{ color: '#E8577A', fontWeight: 900 }}>{len} {tr("digits")}</span></div>
         <div>{tr("Lives: ")}<span style={{ color: '#E8577A', fontSize: '1.1rem' }}>{'♥'.repeat(Math.max(0, lives))}{'♡'.repeat(3 - Math.max(0, lives))}</span></div>
-        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `${bestScore} digits` : 'None'}</span></div>
+        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `${bestScore} digits` : tr("None")}</span></div>
       </div>
 
       <div style={{
@@ -1433,7 +1433,7 @@ function SpotTheTilesGame({ diff, onFinish, bestScore, playBeep, playSuccess, pl
             {tr("🎉 New Best Record for ")}{diff.toUpperCase()} {tr("mode!\n          ")}</p>
         ) : (
           <p style={{ color: '#555', fontSize: '0.95rem', margin: '0 0 20px' }}>
-            {tr("Best on ")}{diff}: {bestScore !== undefined ? `Level ${bestScore}` : 'None'}
+            {tr("Best on ")}{diff}: {bestScore !== undefined ? `Level ${bestScore}` : tr("None")}
           </p>
         )}
         <div style={{ display: 'flex', gap: '10px', justifyContent: 'center' }}>
@@ -1475,7 +1475,7 @@ function SpotTheTilesGame({ diff, onFinish, bestScore, playBeep, playSuccess, pl
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', fontWeight: 700, fontSize: '0.95rem' }}>
         <div>{tr("Level: ")}<span style={{ color: '#10B981', fontWeight: 900 }}>{level}</span></div>
         <div>{tr("Lives: ")}<span style={{ color: '#E8577A', fontSize: '1.1rem' }}>{'♥'.repeat(Math.max(0, lives))}{'♡'.repeat(3 - Math.max(0, lives))}</span></div>
-        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `Level ${bestScore}` : 'None'}</span></div>
+        <div>{tr("Best: ")}<span>{bestScore !== undefined ? `Level ${bestScore}` : tr("None")}</span></div>
       </div>
 
       <div style={{

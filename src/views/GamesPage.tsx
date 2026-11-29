@@ -132,8 +132,8 @@ export default function GamesPage() {
         {games.map((game) => (
           <Link key={game.to} href={localeHref(game.to)} className="cod-hub-card" style={{ ['--ch-accent' as string]: game.color }}>
             <div>
-              <div className="cod-hub-title" style={{ color: game.color }}>{game.title}</div>
-              <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', lineHeight: '1.6', marginBottom: '1.25rem' }}>{game.desc}</p>
+              <div className="cod-hub-title" style={{ color: game.color }}>{tr(game.title)}</div>
+              <p style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', lineHeight: '1.6', marginBottom: '1.25rem' }}>{tr(game.desc)}</p>
             </div>
             <span className="cod-hub-cta" style={{ color: game.color }}>{tr("Play Now →")}</span>
           </Link>

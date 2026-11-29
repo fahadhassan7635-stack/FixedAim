@@ -333,6 +333,7 @@ const FAQ_ITEMS = [
 ];
 
 const FaqAccordion: React.FC = () => {
+  const { tr } = usePageI18n(pageDict);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
@@ -350,7 +351,7 @@ const FaqAccordion: React.FC = () => {
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
             style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 20px', border: 'none', cursor: 'pointer', fontWeight: 900, fontSize: '1rem', textTransform: 'uppercase', textAlign: 'left', gap: '12px' }}
           >
-            <span>{item.q}</span>
+            <span>{tr(item.q)}</span>
             {openIndex === i ? <ChevronUp size={16} color="#00f0ff" /> : <ChevronDown size={16} color="#6b7280" />}
           </button>
           {openIndex === i && (
@@ -360,7 +361,7 @@ const FaqAccordion: React.FC = () => {
               aria-labelledby={`rush-faq-question-${i}`}
               style={{ padding: '16px 20px 18px' }}
             >
-              <p style={{ margin: 0, lineHeight: '1.7', fontSize: '0.96rem', fontWeight: 500 }}>{item.a}</p>
+              <p style={{ margin: 0, lineHeight: '1.7', fontSize: '0.96rem', fontWeight: 500 }}>{tr(item.a)}</p>
             </div>
           )}
         </div>

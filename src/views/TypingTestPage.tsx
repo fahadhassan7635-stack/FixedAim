@@ -553,7 +553,7 @@ const FaqSection = memo(() => {
                   fontSize: '0.95rem',
                 }}
               >
-                <span>{item.q}</span>
+                <span>{tr(item.q)}</span>
                 {isOpen ? (
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-purple, #a855f7)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                     <polyline points="18 15 12 9 6 15"></polyline>
@@ -572,7 +572,7 @@ const FaqSection = memo(() => {
                   style={{ padding: '16px 20px 18px', backgroundColor: '#FFFFFF' }}
                 >
                   <p style={{ margin: 0, color: '#2D3436', fontSize: '0.96rem', lineHeight: '1.7', fontWeight: 500 }}>
-                    {item.a}
+                    {tr(item.a)}
                   </p>
                 </div>
               )}
@@ -964,7 +964,7 @@ export default function TypingTestPage() {
                 }}
               >
                 <span aria-hidden="true">{m.emoji}</span>
-                {m.label}
+                {tr(m.label)}
               </button>
             ))}
           </div>
@@ -1003,7 +1003,7 @@ export default function TypingTestPage() {
                   transition: 'all 0.2s',
                   opacity: isDiffDisabled ? 0.5 : 1,
                 }}
-              >{d.label}</button>
+              >{tr(d.label)}</button>
             ))}
           </div>
 
@@ -1085,7 +1085,7 @@ export default function TypingTestPage() {
               fontSize: '0.8rem',
               transition: 'all 0.2s',
             }}
-          >{soundOn ? 'Sound ON' : 'Sound OFF'}</button>
+          >{soundOn ? tr("Sound ON") : tr("Sound OFF")}</button>
         </div>
 
         {/* ── Custom Duration Input ───────────────────────────────────────── */}
@@ -1185,7 +1185,7 @@ export default function TypingTestPage() {
                 textTransform: 'uppercase',
                 letterSpacing: '0.1em',
                 marginTop: '0.2rem',
-              }}>{s.label}</div>
+              }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -1220,7 +1220,7 @@ export default function TypingTestPage() {
                 textTransform: 'uppercase',
                 letterSpacing: '0.08em',
                 marginTop: '0.1rem',
-              }}>{s.label}</div>
+              }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -1363,8 +1363,8 @@ export default function TypingTestPage() {
             }}
           >
             {phase === 'idle'
-              ? 'Click here or on the text above and start typing!'
-              : 'Keep typing...'}
+              ? tr("Click here or on the text above and start typing!")
+              : tr("Keep typing...")}
           </div>
         )}
 
@@ -1448,7 +1448,7 @@ export default function TypingTestPage() {
                 color: finalRating.color,
                 fontSize: '0.88rem', fontWeight: '700',
                 marginBottom: '0.45rem',
-              }}>{finalRating.label}</div>
+              }}>{tr(finalRating.label)}</div>
 
               {/* Top 3 stats */}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.2rem', marginBottom: '0.35rem' }}>
@@ -1469,7 +1469,7 @@ export default function TypingTestPage() {
                     <div style={{
                       fontSize: '0.45rem', color: 'var(--text-muted)',
                       textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.04rem',
-                    }}>{s.label}</div>
+                    }}>{tr(s.label)}</div>
                   </div>
                 ))}
               </div>
@@ -1489,7 +1489,7 @@ export default function TypingTestPage() {
                     border: '1px solid rgba(255,255,255,0.08)',
                   }}>
                     <div style={{ fontSize: '0.9rem', fontWeight: '800', color: s.color }}>{s.value}</div>
-                    <div style={{ fontSize: '0.42rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{s.label}</div>
+                    <div style={{ fontSize: '0.42rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{tr(s.label)}</div>
                   </div>
                 ))}
               </div>
@@ -1514,7 +1514,7 @@ export default function TypingTestPage() {
                     borderBottom: '1px solid rgba(255,255,255,0.05)',
                   }}>
                     <span style={{ color: r.color, fontWeight: '600' }}>{r.range} WPM</span>
-                    <span style={{ color: r.color }}>{r.label}</span>
+                    <span style={{ color: r.color }}>{tr(r.label)}</span>
                   </div>
                 ))}
               </div>

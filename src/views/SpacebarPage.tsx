@@ -511,7 +511,7 @@ const ResultModal = memo(({
             <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               {tr("Your Rank is\n            ")}</div>
             <div style={{ fontSize: '2.2rem', fontWeight: '900', color: rating.color, fontStyle: 'italic', margin: '0.1rem 0' }}>
-              {rating.label}!
+              {tr(rating.label)}!
             </div>
             <div
               style={{ display: 'flex', gap: '3px', marginBottom: '0.5rem' }}
@@ -539,7 +539,7 @@ const ResultModal = memo(({
           marginBottom: '1.25rem', lineHeight: '1.5',
           margin: '0 0 1.25rem 0',
         }}>
-          {rating.desc}
+          {tr(rating.desc)}
         </blockquote>
 
         {/* Mini stats */}
@@ -556,7 +556,7 @@ const ResultModal = memo(({
             }}>
               <div style={{ fontSize: '1.2rem', fontWeight: '800', color: s.color }}>{s.value}</div>
               <div style={{ fontSize: '0.55rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px' }}>
-                {s.label}
+                {tr(s.label)}
               </div>
             </div>
           ))}
@@ -1172,7 +1172,7 @@ export default function SpacebarPage() {
             }}
           >
             <span style={{ fontSize: '1rem' }}>{soundOn ? '🔊' : '🔇'}</span>
-            <span>{soundOn ? 'Sound ON' : 'Sound OFF'}</span>
+            <span>{soundOn ? tr("Sound ON") : tr("Sound OFF")}</span>
           </button>
         </div>
 
@@ -1356,7 +1356,7 @@ export default function SpacebarPage() {
                 <span style={{ color: 'var(--text-secondary)' }}>{h.count} {tr("presses")}</span>
                 <span style={{ color: 'var(--text-muted)' }}>{h.duration}s</span>
                 <span style={{ color: getRating(h.sps).color, fontWeight: '600' }}>
-                  {getRating(h.sps).label}
+                  {tr(getRating(h.sps).label)}
                 </span>
               </div>
             ))}

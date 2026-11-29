@@ -650,7 +650,7 @@ const ResultModal = memo(function ResultModal({
           color: rating.color,
           fontSize: '0.88rem', fontWeight: '700',
           marginBottom: '0.45rem',
-        }}>{rating.label}</div>
+        }}>{tr(rating.label)}</div>
 
         {/* Top 3 stats */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.2rem', marginBottom: '0.35rem' }}>
@@ -671,7 +671,7 @@ const ResultModal = memo(function ResultModal({
               <div style={{
                 fontSize: '0.45rem', color: 'var(--text-muted)',
                 textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.04rem',
-              }}>{s.label}</div>
+              }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -691,7 +691,7 @@ const ResultModal = memo(function ResultModal({
               border: '1px solid rgba(255,255,255,0.08)',
             }}>
               <div style={{ fontSize: '0.9rem', fontWeight: '800', color: s.color }}>{s.value}</div>
-              <div style={{ fontSize: '0.42rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{s.label}</div>
+              <div style={{ fontSize: '0.42rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{tr(s.label)}</div>
             </div>
           ))}
         </div>
@@ -765,13 +765,13 @@ const Breadcrumb = memo(function Breadcrumb() {
                   onMouseEnter={e => (e.currentTarget.style.opacity = '0.7')}
                   onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
-                  {c.label}
+                  {tr(c.label)}
                 </a>
                 <span aria-hidden="true">›</span>
               </>
             ) : (
               <span aria-current="page" style={{ color: '#fff', fontWeight: 600 }}>
-                {c.label}
+                {tr(c.label)}
               </span>
             )}
           </li>
@@ -1318,8 +1318,8 @@ export default function AccuracyTestPage() {
             }}
           >
             {state.phase === 'idle'
-              ? '👆 Click here or press any key to start typing!'
-              : '⌨️ Focus on accuracy over speed…'}
+              ? tr("👆 Click here or press any key to start typing!")
+              : tr("⌨️ Focus on accuracy over speed…")}
           </div>
         )}
 

@@ -894,8 +894,8 @@ export default function DeadPixelTestPage() {
           <div className="dpt-faq">
             {FAQS.map((faq, idx) => (
               <details key={idx}>
-                <summary>{faq.q}</summary>
-                <p>{faq.a}</p>
+                <summary>{tr(faq.q)}</summary>
+                <p>{tr(faq.a)}</p>
               </details>
             ))}
           </div>
@@ -926,7 +926,7 @@ export default function DeadPixelTestPage() {
                 }}
               >
                 <div>{t.icon}</div>
-                <span>{t.label}</span>
+                <span>{tr(t.label)}</span>
               </Link>
             ))}
           </div>

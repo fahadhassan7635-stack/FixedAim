@@ -489,7 +489,7 @@ export default function ReactionTimePage() {
               }}
             >
               <span aria-hidden="true">{soundEnabled ? '🔊' : '🔇'}</span>
-              {soundEnabled ? 'Sound On' : 'Sound Off'}
+              {soundEnabled ? tr("Sound On") : tr("Sound Off")}
             </button>
           </div>
         </div>
@@ -572,10 +572,10 @@ export default function ReactionTimePage() {
                 color: getRating(reactionTime).color,
                 fontWeight: '700',
               }}>
-                {getRating(reactionTime).label}
+                {tr(getRating(reactionTime).label)}
               </div>
               <span style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
-                {round >= MAX_ROUNDS ? 'Click to see summary' : `Click for round ${round + 1}`}
+                {round >= MAX_ROUNDS ? tr("Click to see summary") : `Click for round ${round + 1}`}
               </span>
             </>
           )}
@@ -599,7 +599,7 @@ export default function ReactionTimePage() {
             ].map(s => (
               <div key={s.label} style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '1.75rem', fontWeight: '900', color: s.color }}>{s.value}</div>
-                <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem' }}>{s.label}</div>
+                <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginTop: '0.2rem' }}>{tr(s.label)}</div>
               </div>
             ))}
           </div>
@@ -647,7 +647,7 @@ export default function ReactionTimePage() {
                 padding: '0.6rem 0.8rem',
               }}>
                 <div style={{ fontWeight: '700', color: r.color, fontSize: '0.9rem' }}>{r.range}</div>
-                <div style={{ color: 'var(--text-muted)', fontSize: '0.75rem' }}>{r.label}</div>
+                <div style={{ color: 'var(--text-muted)', fontSize: '0.75rem' }}>{tr(r.label)}</div>
               </div>
             ))}
           </div>
@@ -896,7 +896,7 @@ export default function ReactionTimePage() {
                     { title: '🖥️ Monitor Refresh Rate', points: ['60Hz = 16.67ms per frame', '144Hz = 6.94ms per frame', '240Hz = 4.17ms per frame', '360Hz = 2.78ms per frame', 'Higher refresh = earlier stimulus'] },
                   ].map(col => (
                     <div key={col.title} style={{ background: 'rgba(0,0,0,0.2)', borderRadius: '10px', padding: '1rem', border: '1px solid var(--border)' }}>
-                      <div style={{ fontWeight: '700', color: '#fff', marginBottom: '0.5rem' }}>{col.title}</div>
+                      <div style={{ fontWeight: '700', color: '#fff', marginBottom: '0.5rem' }}>{tr(col.title)}</div>
                       <ul style={{ paddingLeft: '1rem', margin: 0, listStyleType: 'disc' }}>
                         {col.points.map(p => <li key={p} style={{ marginBottom: '0.3rem', fontSize: '0.85rem' }}>{p}</li>)}
                       </ul>

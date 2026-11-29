@@ -771,7 +771,7 @@ export default function ApmDrillPage() {
                 transition: 'all 0.15s ease'
               }}
             >
-              {m.label}
+              {tr(m.label)}
             </button>
           ))}
         </div>
@@ -912,7 +912,7 @@ export default function ApmDrillPage() {
               <span><b>{tr("Time is up!")}</b> {tr("Check your results and click Play Again.")}</span>
             ) : status === 'idle' ? (
               <span>
-                <b>{tr("Hit the highlighted ")}{curMode.type === 'grid' ? 'cyan tile' : 'letter'}</b> {tr("to start the ")}{dur}{tr("s clock.\r\n              ")}</span>
+                <b>{tr("Hit the highlighted ")}{curMode.type === 'grid' ? tr("cyan tile") : 'letter'}</b> {tr("to start the ")}{dur}{tr("s clock.\r\n              ")}</span>
             ) : (
               <span>
                 <b>{tr("Keep going!")}</b> {tr("Hit the highlighted ")}{curMode.type === 'grid' ? 'tile' : 'letter'} {tr("as fast as possible.\r\n              ")}</span>
@@ -1047,7 +1047,7 @@ export default function ApmDrillPage() {
               }}>
                 <div style={{ width: 'min(100%, 360px)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px', textAlign: 'center' }}>
                   <p style={{ margin: 0, fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--text-secondary)' }}>
-                    {dur}s · {curMode.label}
+                    {dur}s · {tr(curMode.label)}
                   </p>
                   <p style={{
                     margin: 0,
@@ -1126,7 +1126,7 @@ export default function ApmDrillPage() {
             padding: '16px'
           }}>
             <h2 style={{ margin: '0 0 12px', fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <Trophy size={14} color="var(--neon-cyan)" /> {tr("Your Best · ")}{curMode.label}
+              <Trophy size={14} color="var(--neon-cyan)" /> {tr("Your Best · ")}{tr(curMode.label)}
             </h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: '6px' }}>
               {DURATIONS.map((d) => {
@@ -1170,7 +1170,7 @@ export default function ApmDrillPage() {
                 cursor: 'pointer'
               }}
             >
-              {confirmReset ? 'Click again to confirm' : 'Reset bests for this mode'}
+              {confirmReset ? tr("Click again to confirm") : tr("Reset bests for this mode")}
             </button>
             <p style={{ margin: '8px 0 0', fontSize: '0.72rem', color: 'var(--text-secondary)', textAlign: 'center' }}>
               {tr("Saved locally in this browser.\r\n            ")}</p>
@@ -1389,7 +1389,7 @@ export default function ApmDrillPage() {
                     textAlign: 'left'
                   }}
                 >
-                  <span>{faq.q}</span>
+                  <span>{tr(faq.q)}</span>
                   {isOpen ? <ChevronUp size={18} color="var(--neon-cyan)" /> : <ChevronDown size={18} />}
                 </button>
                 {isOpen && (
@@ -1399,7 +1399,7 @@ export default function ApmDrillPage() {
                     aria-labelledby={`apm-faq-question-${idx}`}
                     style={{ padding: '16px 20px 18px', fontSize: '0.96rem', lineHeight: '1.7', fontWeight: 500 }}
                   >
-                    {faq.a}
+                    {tr(faq.a)}
                   </div>
                 )}
               </div>
