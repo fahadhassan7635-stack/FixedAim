@@ -22,6 +22,9 @@ export const OG_LOCALES: Record<Lang, string> = {
   ru: 'ru_RU',
   ar: 'ar_SA',
   ko: 'ko_KR',
+  it: 'it_IT',
+  tr: 'tr_TR',
+  zh: 'zh_CN',
 };
 
 export type Phase2RouteKey =
@@ -102,6 +105,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '클릭 속도(CPS), 타자 WPM, 반응속도, 에임 정밀도를 무료로 측정하는 최고의 게이밍 플랫폼. 회원가입 없이 브라우저에서 바로 테스트하세요.',
     },
+    it: {
+      title: 'FixedAim - CPS Test, Aim Trainer gratuiti e test di velocità di digitazione online',
+      description:
+        'La piattaforma gratuita definitiva per testare la velocità di clic, la digitazione di WPM, il tempo di reazione e la precisione di mira. Non è necessaria alcuna registrazione. Gioca, prova e migliora istantaneamente.',
+    },
+    tr: {
+      title: 'FixedAim - Ücretsiz CPS Test, Aim Trainer ve Çevrimiçi Yazma Hız Testi',
+      description:
+        'Tıklama hızını, WPM yazmayı, tepki süresini ve nişan alma hassasiyetini test etmek için mükemmel ücretsiz platform. Kayıt olmanıza gerek yok. Anında oynayın, test edin ve geliştirin.',
+    },
+    zh: {
+      title: 'FixedAim - 免费 CPS Test、Aim Trainer 和在线打字速度测试',
+      description:
+        '用于测试点击速度、输入 WPM、反应时间和瞄准精度的终极免费平台。无需注册。立即玩耍、测试和改进。',
+    },
   },
 
   keyboard: {
@@ -154,6 +172,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '키보드 테스트 도구 - WPM, NKRO 및 정확도 | FixedAim',
       description:
         '온라인으로 키보드 성능을 테스트하세요. 무료 타자 속도 WPM 테스트, N-Key Rollover(NKRO) 동시입력 감지기, 스페이스바 카운터 및 정확도 훈련.',
+    },
+    it: {
+      title: 'Strumenti di test della tastiera: WPM, NKRO e precisione | FixedAim',
+      description:
+        'Testa e confronta online le prestazioni della tua tastiera. Test gratuiti di velocità di digitazione, rilevatore di ghosting N-Key Rollover, contatore della barra spaziatrice ed esercizi di precisione.',
+    },
+    tr: {
+      title: 'Klavye Test Araçları - WPM, NKRO ve Doğruluk | FixedAim',
+      description:
+        'Klavye performansınızı çevrimiçi olarak test edin ve karşılaştırın. Ücretsiz yazma hızı testleri, N-Key Rollover gölgelenme dedektörü, boşluk çubuğu sayacı ve doğruluk tatbikatları.',
+    },
+    zh: {
+      title: '键盘测试工具 - WPM、NKRO 和准确性 | FixedAim',
+      description:
+        '在线测试和基准测试您的键盘性能。免费打字速度测试、N-Key Rollover重影检测器、空格键计数器和准确性练习。',
     },
   },
 
@@ -208,6 +241,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '마우스 스위치 지연 시간, 더블클릭 채터링, 스크롤 휠 속도 및 클릭 속도(CPS, Drag Clicking, Jitter Clicking)를 브라우저에서 무료로 진단하세요.',
     },
+    it: {
+      title: 'Strumenti di test del mouse: CPS, scorri e fai doppio clic | FixedAim',
+      description:
+        'Metti alla prova la latenza del cambio del mouse, la vibrazione del doppio clic, la velocità della rotella di scorrimento e la velocità del clic (CPS). Diagnostica del browser gratuita per i giocatori competitivi.',
+    },
+    tr: {
+      title: 'Fare Test Araçları - CPS, Kaydırma ve Çift Tıklama | FixedAim',
+      description:
+        'Fare anahtarı gecikmenizi, çift tıklama sesini, kaydırma tekerleği hızınızı ve tıklama hızınızı (CPS) test edin. Rekabetçi oyuncular için ücretsiz tarayıcı teşhisi.',
+    },
+    zh: {
+      title: '鼠标测试工具 - CPS、滚动和双击 | FixedAim',
+      description:
+        '测试鼠标切换延迟、双击颤动、滚轮速度和单击速度 (CPS)。为竞技游戏玩家提供免费浏览器诊断。',
+    },
   },
 
   aim: {
@@ -260,6 +308,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '에임 및 반응속도 도구 - 무료 반사신경 트레이너 | FixedAim',
       description:
         '무료 브라우저 2D 및 3D 에임 트레이너로 플릭, 트래킹 및 반응속도를 향상시키세요. 다운로드 없이 FPS 반사신경과 정밀도를 측정할 수 있습니다.',
+    },
+    it: {
+      title: 'Strumenti di mira e reazione - Istruttori di riflessi gratuiti | FixedAim',
+      description:
+        'Migliora i tempi di scorrimento, tracciamento e reazione con i trainer gratuiti per la mira del browser. Confronta i tuoi riflessi FPS e la precisione motoria con zero download.',
+    },
+    tr: {
+      title: 'Nişan Alma ve Tepki Araçları - Ücretsiz Refleks Eğitmenleri | FixedAim',
+      description:
+        'Ücretsiz tarayıcı hedefleme eğitmenleriyle kaydırma, takip ve tepki sürelerinizi iyileştirin. Sıfır indirmeyle FPS reflekslerinizi ve motor hassasiyetinizi karşılaştırın.',
+    },
+    zh: {
+      title: '瞄准和反应工具 - 免费反射训练器 | FixedAim',
+      description:
+        '使用免费的浏览器瞄准训练器提高您的滑动、跟踪和反应时间。通过零下载对您的 FPS 反应和运动精度进行基准测试。',
     },
   },
 
@@ -314,6 +377,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         'FixedAim에서 무료 브라우저 아케이드 및 반사신경 게임을 플레이하세요. 회원가입 없이 공간 지각력, 다중 타겟 방어 및 APM을 훈련하세요.',
     },
+    it: {
+      title: 'Giochi di abilità browser gratuiti - Test sui riflessi arcade | FixedAim',
+      description:
+        'Gioca gratuitamente ai giochi arcade e di abilità riflessiva su browser su FixedAim. Sfida la tua consapevolezza spaziale, la difesa multi-bersaglio e la concentrazione senza bisogno di registrazione.',
+    },
+    tr: {
+      title: 'Ücretsiz Tarayıcı Beceri Oyunları - Arcade Refleks Testleri | FixedAim',
+      description:
+        'FixedAim\'te ücretsiz tarayıcı atari ve refleks beceri oyunlarını oynayın. Hiçbir kayıt gerektirmeden mekansal farkındalığınıza, çoklu hedef savunmanıza ve odaklanmanıza meydan okuyun.',
+    },
+    zh: {
+      title: '免费浏览器技能游戏 - 街机反应测试 | FixedAim',
+      description:
+        '在 FixedAim 上玩免费的浏览器街机游戏和反射技能游戏。零注册即可挑战您的空间意识、多目标防御和专注力。',
+    },
   },
 
   benchmark: {
@@ -367,6 +445,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '실시간 다운로드, 업로드, 핑(Ping), 지터(Jitter) 및 패킷 손실 테스트로 인터넷 연결 속도를 측정하세요. 무료이며 회원가입이 필요 없습니다.',
     },
+    it: {
+      title: 'Hub di riferimento – Test della velocità Internet | FixedAim',
+      description:
+        'Confronta la velocità della tua connessione Internet con test di download, caricamento, ping, jitter e perdita di pacchetti in tempo reale. Gratuito, nessuna registrazione richiesta: FixedAim.',
+    },
+    tr: {
+      title: 'Karşılaştırma Merkezi – İnternet Hız Testi | FixedAim',
+      description:
+        'İnternet bağlantı hızınızı gerçek zamanlı indirme, yükleme, ping, titreşim ve paket kaybı testleriyle karşılaştırın. Ücretsiz, kaydolmaya gerek yok — FixedAim.',
+    },
+    zh: {
+      title: 'Benchmark Hub – 互联网速度测试 | FixedAim',
+      description:
+        '通过实时下载、上传、ping、抖动和丢包测试来衡量您的互联网连接速度。免费，无需注册 - FixedAim。',
+    },
   },
 
   device: {
@@ -419,6 +512,21 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '장치 테스트 및 하드웨어 진단 허브 | FixedAim',
       description:
         'PC, 모니터, 노트북 및 스마트폰 하드웨어를 온라인으로 테스트하세요. 화면 주사율(Hz), 불량 화소, 스피커, 마우스, 키보드 무료 진단.',
+    },
+    it: {
+      title: 'Hub di test del dispositivo e diagnostica hardware | FixedAim',
+      description:
+        'Metti alla prova online l\'hardware del tuo PC, monitor, laptop e smartphone. Test gratuiti per frequenza di aggiornamento dello schermo (Hz), pixel morti, altoparlanti, microfono, mouse e tastiera.',
+    },
+    tr: {
+      title: 'Cihaz Testi ve Donanım Tanılama Merkezi | FixedAim',
+      description:
+        'PC\'nizi, monitörünüzü, dizüstü bilgisayarınızı ve akıllı telefon donanımınızı çevrimiçi olarak test edin. Ekran yenileme hızı (Hz), ölü pikseller, hoparlörler, mikrofon, fare ve klavye için ücretsiz testler.',
+    },
+    zh: {
+      title: '设备测试和硬件诊断中心| FixedAim',
+      description:
+        '在线测试您的电脑、显示器、笔记本电脑和智能手机硬件。免费测试屏幕刷新率 (Hz)、坏点、扬声器、麦克风、鼠标和键盘。',
     },
   },
 };

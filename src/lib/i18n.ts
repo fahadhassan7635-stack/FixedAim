@@ -13,7 +13,10 @@ export type Lang =
   | 'id'
   | 'ru'
   | 'ar'
-  | 'ko';
+  | 'ko'
+  | 'it'
+  | 'tr'
+  | 'zh';
 
 export interface LangMeta {
   code: Lang;
@@ -28,14 +31,17 @@ export const LANGS: LangMeta[] = [
   { code: 'pt', label: 'Portuguese', flag: '🇧🇷', nativeLabel: 'Português' },
   { code: 'de', label: 'German',     flag: '🇩🇪', nativeLabel: 'Deutsch' },
   { code: 'fr', label: 'French',     flag: '🇫🇷', nativeLabel: 'Français' },
+  { code: 'it', label: 'Italian',    flag: '🇮🇹', nativeLabel: 'Italiano' },
+  { code: 'tr', label: 'Turkish',    flag: '🇹🇷', nativeLabel: 'Türkçe' },
   { code: 'ja', label: 'Japanese',   flag: '🇯🇵', nativeLabel: '日本語' },
+  { code: 'zh', label: 'Chinese',    flag: '🇨🇳', nativeLabel: '简体中文' },
   { code: 'id', label: 'Indonesian', flag: '🇮🇩', nativeLabel: 'Indonesia' },
   { code: 'ru', label: 'Russian',    flag: '🇷🇺', nativeLabel: 'Русский' },
   { code: 'ar', label: 'Arabic',     flag: '🇸🇦', nativeLabel: 'العربية' },
   { code: 'ko', label: 'Korean',     flag: '🇰🇷', nativeLabel: '한국어' },
 ];
 
-export const NON_DEFAULT_LANGS: Lang[] = ['es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ar', 'ko'];
+export const NON_DEFAULT_LANGS: Lang[] = ['es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ar', 'ko', 'it', 'tr', 'zh'];
 
 export function getLangFromPathname(pathname: string | null | undefined): Lang {
   if (!pathname) return 'en';
@@ -602,6 +608,153 @@ export const translations: Record<Lang, TranslationDict> = {
       games:     { h1: '아케이드 게임', sub: '반응속도와 실력이 필요한 아케이드 게임에 도전하세요' },
       benchmark: { h1: '벤치마크 허브', sub: '네트워크 속도, 핑 지연, 오디오, 화면, 기억력을 실시간으로 측정하세요.' },
       device:    { h1: '장치 및 하드웨어 진단', sub: '모니터 주사율(Hz), 불량 화소, 스피커, 인터넷, 키보드, 마우스를 설치 없이 온라인으로 테스트하세요.' },
+    },
+  },
+
+  it: {
+    nav: {
+      home:      'Home',
+      keyboard:  'Tastiera',
+      mouse:     'Mouse',
+      aim:       'Mira e Riflessi',
+      benchmark: 'Benchmark',
+      games:     'Giochi',
+      blog:      'Blog',
+      device:    'Test Dispositivi',
+    },
+    sidebar: {
+      allTools:        '🛠️ TUTTI GLI STRUMENTI',
+      filterAll:       '⚡ TUTTI (17)',
+      filterMouse:     '🖱️ MOUSE',
+      filterKeyboard:  '⌨️ TASTIERA',
+      filterAim:       '🎯 MIRA E RIFLESSI',
+      filterBenchmark: '🌐 BENCHMARK',
+      filterGames:     '🎮 GIOCHI ARCADE',
+      filterMisc:      '📝 ALTRE SEZIONI',
+    },
+    hero: {
+      badge:     'EST. 2026 // FIXED AIM 2.0',
+      h1Line1:   'CPS TEST GRATUITO,',
+      h1Line2:   'TEST VELOCITÀ DI DIGITAZIONE',
+      h1Line3:   '& AIM TRAINER',
+      desc:      'La piattaforma di benchmark gaming definitiva. 22 strumenti ad alta precisione. Nessuna registrazione. Prestazioni pure.',
+      ctaCps:    '⚡ AVVIA CPS TEST',
+      ctaTyping: '⌨️ TEST DIGITAZIONE',
+      ctaTools:  'VEDI TUTTI I 22 STRUMENTI ↓',
+    },
+    footer: {
+      tagline:  'La piattaforma gratuita definitiva per gamer competitivi e dattilografi per testare, allenarsi e dominare. Nessuna registrazione richiesta.',
+      rights:   'Tutti i diritti riservati.',
+      builtFor: 'Creato per i gamer, dai gamer. ⚡',
+      privacy:  'Privacy Policy',
+      terms:    'Termini di Servizio',
+      contact:  'Contatti',
+    },
+    hubs: {
+      keyboard:  { h1: 'Strumenti Tastiera', sub: 'Padroneggia la velocità di digitazione, la precisione e le abilità con la tastiera' },
+      mouse:     { h1: 'Strumenti Mouse', sub: 'Testa e misura ogni aspetto delle prestazioni del tuo mouse' },
+      aim:       { h1: 'Mira e Riflessi', sub: 'Affina i tuoi riflessi e la precisione per il gaming competitivo' },
+      games:     { h1: 'Giochi Arcade', sub: 'Mettiti alla prova con giochi arcade basati su riflessi e abilità' },
+      benchmark: { h1: 'Hub Benchmark', sub: 'Misura velocità di rete, latenza ping, jitter, audio, schermo e memoria cognitiva in tempo reale.' },
+      device:    { h1: 'Diagnostica Dispositivi e Hardware', sub: 'Testa frequenza Hz del monitor, pixel bruciati, audio, rete, tastiera e mouse online senza scaricare software.' },
+    },
+  },
+
+  tr: {
+    nav: {
+      home:      'Ana Sayfa',
+      keyboard:  'Klavye',
+      mouse:     'Fare',
+      aim:       'Aim ve Tepki',
+      benchmark: 'Benchmark',
+      games:     'Oyunlar',
+      blog:      'Blog',
+      device:    'Cihaz Testi',
+    },
+    sidebar: {
+      allTools:        '🛠️ TÜM ARAÇLAR',
+      filterAll:       '⚡ TÜMÜ (17)',
+      filterMouse:     '🖱️ FARE ARAÇLARI',
+      filterKeyboard:  '⌨️ KLAVYE ARAÇLARI',
+      filterAim:       '🎯 AİM VE TEPKİ',
+      filterBenchmark: '🌐 BENCHMARKLAR',
+      filterGames:     '🎮 ARCADE OYUNLAR',
+      filterMisc:      '📝 DİĞER BÖLÜMLER',
+    },
+    hero: {
+      badge:     'EST. 2026 // FIXED AIM 2.0',
+      h1Line1:   'ÜCRETSİZ CPS TESTİ,',
+      h1Line2:   'HIZLI YAZMA TESTİ',
+      h1Line3:   'VE AİM TRAINER',
+      desc:      'Rekabetçi oyuncular için en kapsamlı benchmark platformu. 22 yüksek hassasiyetli araç. Kayıt gerekmez. Saf performans.',
+      ctaCps:    '⚡ CPS TESTİNİ BAŞLAT',
+      ctaTyping: '⌨️ YAZMA HIZI TESTİ',
+      ctaTools:  '22 ARACIN TÜMÜNÜ GÖR ↓',
+    },
+    footer: {
+      tagline:  'Rekabetçi oyuncuların ve hızlı yazanların test etmesi, antrenman yapması ve ustalaşması için en iyi ücretsiz platform.',
+      rights:   'Tüm hakları saklıdır.',
+      builtFor: 'Oyuncular için oyuncular tarafından yapıldı. ⚡',
+      privacy:  'Gizlilik Politikası',
+      terms:    'Kullanım Şartları',
+      contact:  'İletişim',
+    },
+    hubs: {
+      keyboard:  { h1: 'Klavye Araçları', sub: 'Yazma hızınızda, doğruluğunuzda ve klavye becerilerinizde ustalaşın' },
+      mouse:     { h1: 'Fare Araçları', sub: 'Farenizin performansının her yönünü test edin ve ölçün' },
+      aim:       { h1: 'Aim ve Tepki Süresi', sub: 'Rekabetçi oyunlar için reflekslerinizi ve nişan hassasiyetinizi keskinleştirin' },
+      games:     { h1: 'Arcade Oyunlar', sub: 'Refleks ve beceriye dayalı arcade oyunlarla kendinize meydan okuyun' },
+      benchmark: { h1: 'Benchmark Merkezi', sub: 'İnternet hızınızı, ping gecikmesini, jitter, ses, ekran ve hafızanızı gerçek zamanlı analiz edin.' },
+      device:    { h1: 'Cihaz ve Donanım Testi', sub: 'Monitör Hz yenileme hızı, ölü piksel, hoparlör, ağ, klavye ve farenizi yazılım indirmeden çevrimiçi test edin.' },
+    },
+  },
+
+  zh: {
+    nav: {
+      home:      '首页',
+      keyboard:  '键盘工具',
+      mouse:     '鼠标工具',
+      aim:       '瞄准与反应',
+      benchmark: '基准测试',
+      games:     '小游戏',
+      blog:      '博客',
+      device:    '设备检测',
+    },
+    sidebar: {
+      allTools:        '🛠️ 全部工具',
+      filterAll:       '⚡ 全部 (17)',
+      filterMouse:     '🖱️ 鼠标工具',
+      filterKeyboard:  '⌨️ 键盘工具',
+      filterAim:       '🎯 瞄准与反应',
+      filterBenchmark: '🌐 基准测试',
+      filterGames:     '🎮 街机游戏',
+      filterMisc:      '📝 其他板块',
+    },
+    hero: {
+      badge:     'EST. 2026 // FIXED AIM 2.0',
+      h1Line1:   '免费 CPS 点击测试，',
+      h1Line2:   '打字速度测试',
+      h1Line3:   '与瞄准训练器',
+      desc:      '专为竞技玩家打造的终极性能测试平台。22款高精度在线工具，无需注册，释放纯粹极限性能。',
+      ctaCps:    '⚡ 开始 CPS 测试',
+      ctaTyping: '⌨️ 打字速度测试',
+      ctaTools:  '查看全部 22 款工具 ↓',
+    },
+    footer: {
+      tagline:  '专为竞技玩家和打字高手打造的免费测试与训练平台，助你不断突破极限。无需注册。',
+      rights:   '保留所有权利。',
+      builtFor: '由玩家打造，为玩家服务。⚡',
+      privacy:  '隐私政策',
+      terms:    '服务条款',
+      contact:  '联系我们',
+    },
+    hubs: {
+      keyboard:  { h1: '键盘测试工具', sub: '全面提升你的打字速度、准确率与键盘操作技巧' },
+      mouse:     { h1: '鼠标测试工具', sub: '全方位测试并衡量你的鼠标点击与追踪性能' },
+      aim:       { h1: '瞄准与反应训练', sub: '为竞技 FPS 游戏打磨你的反应速度与瞄准精度' },
+      games:     { h1: '街机反应游戏', sub: '通过考验反应与技巧的街机游戏挑战自我极限' },
+      benchmark: { h1: '综合基准测试中心', sub: '实时检测网络速度、Ping 延迟、Jitter 抖动、音频、屏幕与记忆力。' },
+      device:    { h1: '设备与硬件在线诊断', sub: '无需下载软件，在线检测显示器刷新率 (Hz)、坏点、扬声器、网络、键盘与鼠标。' },
     },
   },
 };
