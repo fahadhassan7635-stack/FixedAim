@@ -16,7 +16,8 @@ export type Lang =
   | 'ko'
   | 'it'
   | 'tr'
-  | 'zh';
+  | 'zh'
+  | 'hi';
 
 export interface LangMeta {
   code: Lang;
@@ -39,9 +40,10 @@ export const LANGS: LangMeta[] = [
   { code: 'ru', label: 'Russian',    flag: '🇷🇺', nativeLabel: 'Русский' },
   { code: 'ar', label: 'Arabic',     flag: '🇸🇦', nativeLabel: 'العربية' },
   { code: 'ko', label: 'Korean',     flag: '🇰🇷', nativeLabel: '한국어' },
+  { code: 'hi', label: 'Hindi',      flag: '🇮🇳', nativeLabel: 'हिन्दी' },
 ];
 
-export const NON_DEFAULT_LANGS: Lang[] = ['es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ar', 'ko', 'it', 'tr', 'zh'];
+export const NON_DEFAULT_LANGS: Lang[] = ['es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ar', 'ko', 'it', 'tr', 'zh', 'hi'];
 
 export function getLangFromPathname(pathname: string | null | undefined): Lang {
   if (!pathname) return 'en';
@@ -755,6 +757,55 @@ export const translations: Record<Lang, TranslationDict> = {
       games:     { h1: '街机反应游戏', sub: '通过考验反应与技巧的街机游戏挑战自我极限' },
       benchmark: { h1: '综合基准测试中心', sub: '实时检测网络速度、Ping 延迟、Jitter 抖动、音频、屏幕与记忆力。' },
       device:    { h1: '设备与硬件在线诊断', sub: '无需下载软件，在线检测显示器刷新率 (Hz)、坏点、扬声器、网络、键盘与鼠标。' },
+    },
+  },
+
+  hi: {
+    nav: {
+      home:      'होम',
+      keyboard:  'कीबोर्ड',
+      mouse:     'माउस',
+      aim:       'ऐम और रिएक्शन',
+      benchmark: 'बेंचमार्क',
+      games:     'गेम्स',
+      blog:      'ब्लॉग',
+      device:    'डिवाइस टेस्ट',
+    },
+    sidebar: {
+      allTools:        '🛠️ सभी टूल्स',
+      filterAll:       '⚡ सभी (17)',
+      filterMouse:     '🖱️ माउस टूल्स',
+      filterKeyboard:  '⌨️ कीबोर्ड टूल्स',
+      filterAim:       '🎯 ऐम और रिएक्शन',
+      filterBenchmark: '🌐 बेंचमार्क',
+      filterGames:     '🎮 आर्केड गेम्स',
+      filterMisc:      '📝 अन्य सेक्शन',
+    },
+    hero: {
+      badge:     'EST. 2026 // FIXED AIM 2.0',
+      h1Line1:   'मुफ़्त CPS टेस्ट,',
+      h1Line2:   'टाइपिंग स्पीड टेस्ट',
+      h1Line3:   'और ऐम ट्रेनर',
+      desc:      'कॉम्पिटिटिव गेमर्स के लिए बेहतरीन गेमिंग बेंचमार्क प्लेटफॉर्म। 22 हाई-प्रिसिजन टूल्स। बिना साइन-अप। प्योर परफॉर्मेंस।',
+      ctaCps:    '⚡ CPS टेस्ट शुरू करें',
+      ctaTyping: '⌨️ टाइपिंग स्पीड',
+      ctaTools:  'सभी 22 टूल्स देखें ↓',
+    },
+    footer: {
+      tagline:  'कॉम्पिटिटिव गेमर्स और टाइपिस्ट के लिए टेस्ट, ट्रेनिंग और बेहतर बनने का सबसे बेहतरीन मुफ़्त प्लेटफॉर्म। बिना साइन-अप।',
+      rights:   'सर्वाधिकार सुरक्षित।',
+      builtFor: 'गेमर्स के लिए, गेमर्स द्वारा बनाया गया। ⚡',
+      privacy:  'गोपनीयता नीति',
+      terms:    'सेवा की शर्तें',
+      contact:  'संपर्क करें',
+    },
+    hubs: {
+      keyboard:  { h1: 'कीबोर्ड टूल्स', sub: 'अपनी टाइपिंग स्पीड, सटीकता और कीबोर्ड कौशल में महारत हासिल करें' },
+      mouse:     { h1: 'माउस टूल्स', sub: 'अपने माउस के हर पहलू और परफॉर्मेंस को टेस्ट और मापें' },
+      aim:       { h1: 'ऐम और रिएक्शन', sub: 'कॉम्पिटिटिव गेमिंग के लिए अपने रिफ्लेक्स और सटीकता को तेज़ करें' },
+      games:     { h1: 'आर्केड गेम्स', sub: 'रिफ्लेक्स और स्किल-आधारित आर्केड गेम्स के साथ खुद को चुनौती दें' },
+      benchmark: { h1: 'बेंचमार्क हब', sub: 'रियल-टाइम एनालिटिक्स के साथ इंटरनेट स्पीड, पिंग लेटेंसी, जिटर, ऑडियो, स्क्रीन और मेमोरी टेस्ट करें।' },
+      device:    { h1: 'डिवाइस और हार्डवेयर डायग्नोस्टिक्स', sub: 'बिना कोई सॉफ्टवेयर डाउनलोड किए ऑनलाइन मॉनिटर Hz, डेड पिक्सल, स्पीकर, नेटवर्क, कीबोर्ड और माउस टेस्ट करें।' },
     },
   },
 };

@@ -25,6 +25,7 @@ export const OG_LOCALES: Record<Lang, string> = {
   it: 'it_IT',
   tr: 'tr_TR',
   zh: 'zh_CN',
+  hi: 'hi_IN',
 };
 
 export type Phase2RouteKey =
@@ -120,6 +121,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '用于测试点击速度、输入 WPM、反应时间和瞄准精度的终极免费平台。无需注册。立即玩耍、测试和改进。',
     },
+    hi: {
+      title: 'FixedAim - मुफ़्त CPS Test, Aim Trainer और टाइपिंग स्पीड टेस्ट ऑनलाइन',
+      description:
+        'क्लिक गति, टाइपिंग WPM, प्रतिक्रिया समय और लक्ष्य परिशुद्धता का परीक्षण करने के लिए अंतिम निःशुल्क प्लेटफ़ॉर्म। किसी साइनअप की आवश्यकता नहीं. खेलें, परीक्षण करें और तुरंत सुधार करें।',
+    },
   },
 
   keyboard: {
@@ -187,6 +193,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '键盘测试工具 - WPM、NKRO 和准确性 | FixedAim',
       description:
         '在线测试和基准测试您的键盘性能。免费打字速度测试、N-Key Rollover重影检测器、空格键计数器和准确性练习。',
+    },
+    hi: {
+      title: 'कीबोर्ड परीक्षण उपकरण - WPM, NKRO और सटीकता | FixedAim',
+      description:
+        'अपने कीबोर्ड के प्रदर्शन का ऑनलाइन परीक्षण और बेंचमार्क करें। नि:शुल्क टाइपिंग गति परीक्षण, एन-की रोलओवर घोस्टिंग डिटेक्टर, स्पेसबार काउंटर और सटीकता अभ्यास।',
     },
   },
 
@@ -256,6 +267,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '测试鼠标切换延迟、双击颤动、滚轮速度和单击速度 (CPS)。为竞技游戏玩家提供免费浏览器诊断。',
     },
+    hi: {
+      title: 'माउस परीक्षण उपकरण - CPS, स्क्रॉल करें और डबल-क्लिक करें | FixedAim',
+      description:
+        'अपने माउस स्विच विलंबता का परीक्षण करें, डबल-क्लिक चैटर, स्क्रॉल व्हील स्पीड और क्लिकिंग स्पीड (CPS) का परीक्षण करें। प्रतिस्पर्धी गेमर्स के लिए निःशुल्क ब्राउज़र डायग्नोस्टिक्स।',
+    },
   },
 
   aim: {
@@ -323,6 +339,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '瞄准和反应工具 - 免费反射训练器 | FixedAim',
       description:
         '使用免费的浏览器瞄准训练器提高您的滑动、跟踪和反应时间。通过零下载对您的 FPS 反应和运动精度进行基准测试。',
+    },
+    hi: {
+      title: 'उद्देश्य एवं प्रतिक्रिया उपकरण - निःशुल्क रिफ्लेक्स प्रशिक्षक | FixedAim',
+      description:
+        'मुफ़्त ब्राउज़र उद्देश्य प्रशिक्षकों के साथ अपने फ़्लिकिंग, ट्रैकिंग और प्रतिक्रिया समय में सुधार करें। शून्य डाउनलोड के साथ अपनी FPS सजगता और मोटर परिशुद्धता को बेंचमार्क करें।',
     },
   },
 
@@ -392,6 +413,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '在 FixedAim 上玩免费的浏览器街机游戏和反射技能游戏。零注册即可挑战您的空间意识、多目标防御和专注力。',
     },
+    hi: {
+      title: 'निःशुल्क ब्राउज़र कौशल खेल - आर्केड रिफ्लेक्स टेस्ट | FixedAim',
+      description:
+        'FixedAim पर निःशुल्क ब्राउज़र आर्केड और रिफ्लेक्स कौशल गेम खेलें। अपनी स्थानिक जागरूकता, बहु-लक्ष्य रक्षा और आवश्यक शून्य साइनअप के साथ फोकस को चुनौती दें।',
+    },
   },
 
   benchmark: {
@@ -460,6 +486,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       description:
         '通过实时下载、上传、ping、抖动和丢包测试来衡量您的互联网连接速度。免费，无需注册 - FixedAim。',
     },
+    hi: {
+      title: 'बेंचमार्क हब - इंटरनेट स्पीड टेस्ट | FixedAim',
+      description:
+        'वास्तविक समय डाउनलोड, अपलोड, पिंग, जिटर और पैकेट हानि परीक्षणों के साथ अपने इंटरनेट कनेक्शन की गति को बेंचमार्क करें। नि:शुल्क, कोई साइन-अप आवश्यक नहीं - FixedAim।',
+    },
   },
 
   device: {
@@ -527,6 +558,11 @@ export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
       title: '设备测试和硬件诊断中心| FixedAim',
       description:
         '在线测试您的电脑、显示器、笔记本电脑和智能手机硬件。免费测试屏幕刷新率 (Hz)、坏点、扬声器、麦克风、鼠标和键盘。',
+    },
+    hi: {
+      title: 'डिवाइस परीक्षण एवं हार्डवेयर डायग्नोस्टिक्स हब | FixedAim',
+      description:
+        'अपने पीसी, मॉनिटर, लैपटॉप और स्मार्टफोन हार्डवेयर का ऑनलाइन परीक्षण करें। स्क्रीन रिफ्रेश रेट (Hz), डेड पिक्सल, स्पीकर, माइक, माउस और कीबोर्ड के लिए निःशुल्क परीक्षण।',
     },
   },
 };

@@ -119,6 +119,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '在线测试您的 CPS（每秒点击次数）。通过自定义计时器、实时分析图表和排名掌握左键单击、蝴蝶、抖动和 Drag Clicking。',
     },
+    hi: {
+      title: 'CPS Test - नि:शुल्क क्लिक स्पीड टेस्ट ऑनलाइन | FixedAim',
+      description:
+        'अपने CPS (प्रति सेकंड क्लिक) का ऑनलाइन परीक्षण करें। कस्टम टाइमर, लाइव एनालिटिक्स ग्राफ और रैंक के साथ मास्टर लेफ्ट क्लिक, बटरफ्लाई, जिटर और Drag Clicking।',
+    },
   },
   'typing-test': {
     en: {
@@ -175,6 +180,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '打字速度测试 - 免费 WPM 在线测试 | FixedAim',
       description:
         '通过我们的免费 WPM 测试找出您的真实打字速度（以每分钟字数为单位）。无需帐户。跟踪准确性、速度并立即提高您的打字技巧。',
+    },
+    hi: {
+      title: 'टाइपिंग स्पीड टेस्ट - मुफ़्त WPM टेस्ट ऑनलाइन | FixedAim',
+      description:
+        'हमारे निःशुल्क WPM परीक्षण के साथ प्रति मिनट शब्दों में अपनी वास्तविक टाइपिंग गति का पता लगाएं। किसी खाते की आवश्यकता नहीं. सटीकता, गति को ट्रैक करें और अपने टाइपिंग कौशल में तुरंत सुधार करें।',
     },
   },
   'reaction-time': {
@@ -233,6 +243,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '你的反应速度有多快？以毫秒为单位测量您的反应时间，多次尝试的平均值，并查看您与人类平均水平的比较。',
     },
+    hi: {
+      title: 'रिएक्शन टाइम टेस्ट - ह्यूमन रिफ्लेक्स स्पीड टेस्ट | FixedAim',
+      description:
+        'आपकी प्रतिक्रियाएँ कितनी तेज़ हैं? अपने प्रतिक्रिया समय को मिलीसेकंड में मापें, कई प्रयासों का औसत, और देखें कि आप मानव औसत से तुलना कैसे करते हैं।',
+    },
   },
   'aim-trainer': {
     en: {
@@ -289,6 +304,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'Aim Trainer - 免费浏览器 FPS 瞄准练习 | FixedAim',
       description:
         '在浏览器中提高您的 FPS 目标 - 无需下载。选择简单、中等、困难或轻拂模式。即时跟踪准确性、连击和个人记录。',
+    },
+    hi: {
+      title: 'Aim Trainer - मुफ़्त ब्राउज़र FPS लक्ष्य अभ्यास | FixedAim',
+      description:
+        'ब्राउज़र में अपना FPS लक्ष्य तेज़ करें - डाउनलोड की आवश्यकता नहीं है। ईज़ी, मीडियम, हार्ड या फ़्लिक मोड चुनें। सटीकता, कॉम्बो और व्यक्तिगत रिकॉर्ड को तुरंत ट्रैक करें।',
     },
   },
   '3d-aim-trainer': {
@@ -347,6 +367,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '在真实的 3D 空间 FPS 环境中在线练习轻弹、跟踪和目标精度。零下载，提升您在 Valorant、CS2 和 Apex 中的目标。',
     },
+    hi: {
+      title: '3D Aim Trainer - मुफ़्त ब्राउज़र FPS लक्ष्य अभ्यास | FixedAim',
+      description:
+        'वास्तविक 3D स्थानिक FPS वातावरण में ऑनलाइन फ़्लिकिंग, ट्रैकिंग और लक्ष्य सटीकता का अभ्यास करें। शून्य डाउनलोड के साथ वैलोरेंट, सीएस2 और एपेक्स में अपना लक्ष्य बढ़ाएं।',
+    },
   },
   'key-visualizer': {
     en: {
@@ -403,6 +428,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'Key Visualizer - 在线实时按键显示 | FixedAim',
       description:
         '使用完整的 104 键键盘、数字键盘和箭头键实时查看可视化的每次击键。非常适合主播、打字员和键盘爱好者。',
+    },
+    hi: {
+      title: 'मुख्य विज़ुअलाइज़र - लाइव कीस्ट्रोक डिस्प्ले ऑनलाइन | FixedAim',
+      description:
+        'पूर्ण 104-कुंजी कीबोर्ड, नमपैड और एरो कुंजियों के साथ वास्तविक समय में देखे गए प्रत्येक कीस्ट्रोक को देखें। स्ट्रीमर, टाइपिस्ट और कीबोर्ड उत्साही लोगों के लिए बिल्कुल सही।',
     },
   },
   'spacebar': {
@@ -461,6 +491,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '在线测试你的空格键速度。掌握蝴蝶空格键敲击、空格键上的抖动点击计数器，并进行 Minecraft、节奏游戏和 FPS 的训练。',
     },
+    hi: {
+      title: 'स्पेसबार काउंटर - निःशुल्क स्पेसबार स्पीड टेस्ट ऑनलाइन | FixedAim',
+      description:
+        'अपनी स्पेसबार गति का ऑनलाइन परीक्षण करें। मास्टर बटरफ्लाई स्पेसबार टैपिंग, स्पेसबार पर जिटर क्लिक काउंटर, और Minecraft, रिदम गेम्स और FPS के लिए प्रशिक्षण।',
+    },
   },
   'double-click': {
     en: {
@@ -517,6 +552,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '鼠标双击测试 - 检测开关颤动 | FixedAim',
       description:
         '测试鼠标开关是否存在意外的双击缺陷。实时检测有故障的微动开关，并通过实时诊断验证去抖时序。',
+    },
+    hi: {
+      title: 'माउस डबल क्लिक टेस्ट - स्विच चैटर का पता लगाएं | FixedAim',
+      description:
+        'आकस्मिक डबल-क्लिक दोषों के लिए अपने माउस स्विच का परीक्षण करें। वास्तविक समय में दोषपूर्ण माइक्रोस्विच का पता लगाएं और लाइव डायग्नोस्टिक्स के साथ डिबाउंस टाइमिंग को सत्यापित करें।',
     },
   },
   'scroll-test': {
@@ -575,6 +615,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '测量鼠标滚轮滚动的速度。检查每秒滚动行数并查看鼠标滚轮是否处于最佳状态。',
     },
+    hi: {
+      title: 'स्क्रॉल स्पीड टेस्ट - माउस व्हील स्पीड चेकर | FixedAim',
+      description:
+        'मापें कि आपका माउस व्हील कितनी तेजी से स्क्रॉल करता है। प्रति सेकंड स्क्रॉल लाइनों की जांच करें और देखें कि आपका माउस व्हील अपना सर्वश्रेष्ठ प्रदर्शन कर रहा है या नहीं।',
+    },
   },
   'mouse-accuracy': {
     en: {
@@ -631,6 +676,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '鼠标精度测试 - 瞄准精度和 DPI 跟踪器 | FixedAim',
       description:
         '测量鼠标跟踪精度、光标颤动和路径效率。发现您理想的 DPI 设置并提高您在线游戏目标的一致性。',
+    },
+    hi: {
+      title: 'माउस सटीकता परीक्षण - लक्ष्य परिशुद्धता और DPI ट्रैकर | FixedAim',
+      description:
+        'अपने माउस ट्रैकिंग परिशुद्धता, कर्सर कंपन और पथ दक्षता को मापें। अपनी आदर्श DPI सेटिंग खोजें और अपने गेमिंग लक्ष्य की निरंतरता को ऑनलाइन बढ़ाएं।',
     },
   },
   'accuracy': {
@@ -689,6 +739,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '使用我们的免费键盘精度测试来测试和提高您的键盘打字精度。跟踪每个键的错误率并通过可操作的数据消除拼写错误。',
     },
+    hi: {
+      title: 'कीबोर्ड सटीकता परीक्षण - टाइपो को रोकें और त्रुटियों को ट्रैक करें | FixedAim',
+      description:
+        'हमारे निःशुल्क कीबोर्ड सटीकता परीक्षण के साथ अपने कीबोर्ड टाइपिंग सटीकता का परीक्षण करें और उसमें सुधार करें। प्रति-कुंजी त्रुटि दरों को ट्रैक करें और कार्रवाई योग्य डेटा के साथ टाइपो को समाप्त करें।',
+    },
   },
   'internet-speed': {
     en: {
@@ -745,6 +800,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '互联网速度测试 – 检查下载、上传和 Ping | FixedAim',
       description:
         '免费互联网速度测试 — 在几秒钟内测量下载、上传、ping、抖动和数据包丢失。无需注册。现在开始在 FixedAim 上进行速度测试。',
+    },
+    hi: {
+      title: 'इंटरनेट स्पीड टेस्ट - डाउनलोड, अपलोड और पिंग की जांच करें | FixedAim',
+      description:
+        'नि:शुल्क इंटरनेट स्पीड परीक्षण - डाउनलोड, अपलोड, पिंग, जिटर और पैकेट हानि को सेकंडों में मापें। किसी साइन-अप की आवश्यकता नहीं है. अपना गति परीक्षण अभी FixedAim पर प्रारंभ करें।',
     },
   },
   'speaker-test': {
@@ -803,6 +863,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '免费在线扬声器测试。检查左右声道、低音、频率扫描、粉红噪声和相位（以秒为单位）。适用于扬声器和耳机。',
     },
+    hi: {
+      title: 'स्पीकर टेस्ट ऑनलाइन - बाएँ, दाएँ, बास और फ़्रीक्वेंसी जाँच | FixedAim',
+      description:
+        'नि:शुल्क ऑनलाइन स्पीकर परीक्षण। सेकंड में बाएँ और दाएँ चैनल, बास, फ़्रीक्वेंसी स्वीप, गुलाबी शोर और चरण की जाँच करें। स्पीकर और हेडफोन के लिए काम करता है।',
+    },
   },
   'dead-pixel-test': {
     en: {
@@ -859,6 +924,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '坏点测试 - 检查卡住、热和坏的屏幕像素 | FixedAim',
       description:
         '针对显示器、笔记本电脑和手机的免费在线坏点测试。使用纯色屏幕和内置像素修复器检查卡住、热点和坏点。',
+    },
+    hi: {
+      title: 'डेड पिक्सेल टेस्ट - रुके हुए, हॉट और डेड स्क्रीन पिक्सेल की जाँच करें | FixedAim',
+      description:
+        'मॉनिटर, लैपटॉप और फ़ोन के लिए निःशुल्क ऑनलाइन डेड पिक्सेल परीक्षण। ठोस रंग स्क्रीन और एक अंतर्निर्मित पिक्सेल फिक्सर के साथ अटके, गर्म और मृत पिक्सेल का निरीक्षण करें।',
     },
   },
   'hz-test': {
@@ -917,6 +987,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '免费在线屏幕刷新率（Hz）测试和页面速度审核。测试监视器 Hz、FPS、输入延迟、反应时间、Core Web Vitals 和 CPU 性能。',
     },
+    hi: {
+      title: 'स्क्रीन रिफ्रेश रेट (Hz) और पेज स्पीड टेस्ट ऑनलाइन | FixedAim',
+      description:
+        'मुफ़्त ऑनलाइन स्क्रीन रिफ्रेश रेट (Hz) टेस्ट और पेज स्पीड ऑडिट। परीक्षण मॉनिटर Hz, FPS, इनपुट विलंब, प्रतिक्रिया समय, कोर वेब वाइटल्स और सीपीयू प्रदर्शन।',
+    },
   },
   'memory-test': {
     en: {
@@ -973,6 +1048,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '免费在线记忆力测试：4 个训练记忆力的脑力游戏 | FixedAim',
       description:
         '进行 FixedAim 上的可用内存测试。玩四种在线记忆游戏：卡片匹配、图案回响、数字跨度和空间回忆。跟踪您的最佳成绩并训练您的注意力。',
+    },
+    hi: {
+      title: 'नि:शुल्क ऑनलाइन मेमोरी टेस्ट: मेमोरी को प्रशिक्षित करने के लिए 4 ब्रेन गेम्स | FixedAim',
+      description:
+        'FixedAim पर निःशुल्क मेमोरी परीक्षण लें। चार ऑनलाइन मेमोरी गेम खेलें: कार्ड मैच, पैटर्न इको, नंबर स्पैन और स्थानिक रिकॉल। अपने सर्वोत्तम स्कोर को ट्रैक करें और अपना ध्यान केंद्रित करें।',
     },
   },
   'space-defense': {
@@ -1031,6 +1111,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '在这款街机射击游戏中，保卫你的宇宙飞船免受流星群的袭击。通过 Boss 战、5 个强化道具和自定义模式来训练你的 CPS、轻弹瞄准和反应能力。',
     },
+    hi: {
+      title: 'अंतरिक्ष रक्षा - उल्का निशानेबाज और CPS लक्ष्य खेल | FixedAim',
+      description:
+        'इस आर्केड शूटर में उल्का झुंड से अपने अंतरिक्ष यान की रक्षा करें। बॉस लड़ाइयों, 5 पावर-अप और कस्टम मोड के साथ अपने CPS, फ्लिक उद्देश्य और सजगता को प्रशिक्षित करें।',
+    },
   },
   'voyager-game': {
     en: {
@@ -1087,6 +1172,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'Voyager Game - 太空耐力街机和 CPS 训练师 | FixedAim',
       description:
         '驾驶航行者号宇宙飞船穿越宇宙小行星带。通过强化道具、Boss 战和可解锁的成就来提高你的 CPS 和反射耐力。',
+    },
+    hi: {
+      title: 'वोयाजर गेम - अंतरिक्ष सहनशक्ति आर्केड और CPS ट्रेनर | FixedAim',
+      description:
+        'ब्रह्मांडीय क्षुद्रग्रह क्षेत्रों के माध्यम से वोयाजर अंतरिक्ष यान को नेविगेट करें। पावर-अप, बॉस लड़ाइयों और अनलॉक करने योग्य उपलब्धियों के साथ अपने CPS और रिफ्लेक्स सहनशक्ति को बढ़ाएं।',
     },
   },
   'f1-reaction': {
@@ -1145,6 +1235,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '模拟真实的 F1 熄灯比赛开始。像真正的一级方程式赛车手一样以毫秒为单位测量您的反应时间。',
     },
+    hi: {
+      title: 'F1 रिएक्शन टेस्ट - फॉर्मूला 1 रेस स्टार्ट सिम्युलेटर | FixedAim',
+      description:
+        'एक प्रामाणिक F1 लाइट-आउट रेस प्रारंभ का अनुकरण करें। वास्तविक फ़ॉर्मूला 1 ड्राइवर की तरह अपने प्रतिक्रिया समय को मिलीसेकंड में मापें।',
+    },
   },
   'cps-rush': {
     en: {
@@ -1201,6 +1296,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'CPS Rush - 点击速度平台游戏 | FixedAim',
       description:
         '在线玩 CPS Rush — 使用 CPS 增强跑步者的速度和跳跃高度。在这款激烈的点击速度游戏中掌握抖动点击和蝴蝶点击。',
+    },
+    hi: {
+      title: 'CPS रश - क्लिक स्पीड प्लेटफ़ॉर्मर गेम | FixedAim',
+      description:
+        'CPS रश ऑनलाइन खेलें - अपने CPS के साथ अपने धावक की गति और कूद की ऊंचाई को बढ़ाएं। इस गहन क्लिक स्पीड गेम में मास्टर जिटर क्लिकिंग और बटरफ्लाई क्लिकिंग।',
     },
   },
   'apm-drill': {
@@ -1259,6 +1359,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '以外科手术般的精确度测量您每分钟的动作。免费在线 APM 速度测试和练习，具有实时分析、网格模式和键盘速度训练器。',
     },
+    hi: {
+      title: 'APM ड्रिल - क्रियाएँ प्रति मिनट गति परीक्षण ऑनलाइन | FixedAim',
+      description:
+        'सर्जिकल परिशुद्धता के साथ प्रति मिनट अपने कार्यों को मापें। रीयल-टाइम एनालिटिक्स, ग्रिड मोड और कीबोर्ड स्पीड ट्रेनर के साथ मुफ्त ऑनलाइन APM स्पीड टेस्ट और ड्रिल।',
+    },
   },
   'space-waves': {
     en: {
@@ -1315,6 +1420,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'Space Waves - 街机躲避和计时游戏| Space Waves FixedAim',
       description:
         '在线玩《Space Waves》——一款快节奏的几何躲避街机游戏。计算你的波频率和高度，以穿越具有挑战性的宇宙障碍。',
+    },
+    hi: {
+      title: 'स्पेस वेव्स - आर्केड डॉज और टाइमिंग गेम | FixedAim',
+      description:
+        'स्पेस वेव्स ऑनलाइन खेलें - एक तेज़ गति वाला ज्यामितीय चकमा देने वाला आर्केड गेम। चुनौतीपूर्ण ब्रह्मांडीय बाधाओं के माध्यम से नेविगेट करने के लिए अपनी तरंग आवृत्ति और ऊंचाई का समय निर्धारित करें।',
     },
   },
   'blog': {
@@ -1373,6 +1483,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '探索职业游戏指南、反射改进策略、硬件校准技巧以及来自 FixedAim 电子竞技工程团队的基准更新。',
     },
+    hi: {
+      title: 'FixedAim ब्लॉग - गेमिंग गाइड, रिफ्लेक्स टिप्स और बेंचमार्क अपडेट',
+      description:
+        'FixedAim पर ईस्पोर्ट्स इंजीनियरिंग टीम से प्रो गेमिंग गाइड, रिफ्लेक्स सुधार रणनीतियाँ, हार्डवेयर कैलिब्रेशन टिप्स और बेंचमार्क अपडेट देखें।',
+    },
   },
   'contact': {
     en: {
@@ -1429,6 +1544,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '联系我们 - 反馈、查询和支持 | FixedAim',
       description:
         '有问题、建议或错误报告吗？联系 FixedAim 团队以获得支持、分享反馈或询问我们的免费游戏基准套件。',
+    },
+    hi: {
+      title: 'हमसे संपर्क करें - प्रतिक्रिया, पूछताछ और सहायता | FixedAim',
+      description:
+        'क्या आपके पास प्रश्न, सुझाव या बग रिपोर्ट हैं? समर्थन प्राप्त करने, फीडबैक साझा करने या हमारे निःशुल्क गेमिंग बेंचमार्क सूट के बारे में पूछताछ करने के लिए FixedAim टीम से संपर्क करें।',
     },
   },
   'privacy-policy': {
@@ -1487,6 +1607,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description:
         '阅读 FixedAim 隐私政策，了解我们如何在我们的免费游戏基准测试和反射测试平台上收集、使用和保护您的信息。',
     },
+    hi: {
+      title: 'गोपनीयता नीति - डेटा सुरक्षा एवं सुरक्षा | FixedAim',
+      description:
+        'यह समझने के लिए कि हम अपने मुफ़्त गेमिंग बेंचमार्क और रिफ्लेक्स टेस्ट प्लेटफ़ॉर्म पर आपकी जानकारी कैसे एकत्र करते हैं, उपयोग करते हैं और उसकी सुरक्षा कैसे करते हैं, FixedAim गोपनीयता नीति पढ़ें।',
+    },
   },
   'terms': {
     en: {
@@ -1543,6 +1668,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: '服务条款 - 用户协议和规则 | FixedAim',
       description:
         '阅读 FixedAim 服务条款。了解管理我们免费在线游戏基准工具的规则、用户协议和可接受的使用政策。',
+    },
+    hi: {
+      title: 'सेवा की शर्तें - उपयोगकर्ता अनुबंध और नियम | FixedAim',
+      description:
+        'FixedAim सेवा की शर्तें पढ़ें। हमारे मुफ़्त ऑनलाइन गेमिंग बेंचमार्क टूल को नियंत्रित करने वाले नियमों, उपयोगकर्ता समझौतों और स्वीकार्य उपयोग नीतियों को समझें।',
     },
   },
 };
