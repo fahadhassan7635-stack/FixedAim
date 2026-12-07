@@ -10,6 +10,7 @@ const tools = [
   { to: '/aim-trainer', title: '2D Aim Trainer', desc: 'Click moving targets as fast as possible. Track your hits, misses, and accuracy.', color: '#ef4444', tag: '' },
   { to: '/3d-aim-trainer', title: '3D Aim Trainer', desc: 'Step into a first-person shooting range and sharpen your mouse accuracy. Track moving targets and dominate your aim game.', color: '#4fc3f7', tag: 'FPS Trainer' },
   { to: '/f1-reaction', title: 'F1 Reaction Test', desc: 'Test your visual reflexes with the Formula 1 lights-out sequence.', color: '#dc2626', tag: 'New' },
+  { to: '/edpi-calculator', title: 'eDPI Calculator', desc: 'Calculate eDPI and cm/360, convert sensitivity between FPS games, and compare setups.', color: '#2447f0', tag: 'New' },
 ];
 
 export default function AimPage() {

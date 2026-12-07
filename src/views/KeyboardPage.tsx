@@ -9,6 +9,7 @@ const tools = [
   { to: '/key-visualizer', title: 'Key Visualizer', desc: 'See every keystroke light up on a real-time keyboard display. Track your key usage patterns.', color: '#a855f7', tag: '' },
   { to: '/spacebar', title: 'Spacebar Counter', desc: 'Hit that spacebar as fast as you can. Great for clicking speed warm-ups.', color: '#4ade80', tag: '' },
   { to: '/accuracy', title: 'Accuracy Test', desc: 'Type provided text as accurately as possible. Focus on precision, not just speed.', color: '#fb923c', tag: '' },
+  { to: '/keyboard-latency', title: 'Keyboard Latency Test', desc: 'Check input lag, key hold time, tap speed, chatter, and rollover right in your browser.', color: '#ffb547', tag: 'New' },
 ];
 
 export default function KeyboardPage() {

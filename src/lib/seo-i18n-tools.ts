@@ -11,12 +11,15 @@ export type ToolAndEditorialRouteKey =
   | 'cps-test'
   | 'dead-pixel-test'
   | 'double-click'
+  | 'edpi-calculator'
   | 'f1-reaction'
   | 'hz-test'
   | 'internet-speed'
   | 'key-visualizer'
+  | 'keyboard-latency'
   | 'memory-test'
   | 'mouse-accuracy'
+  | 'mouse-sensitivity'
   | 'privacy-policy'
   | 'reaction-time'
   | 'scroll-test'
@@ -39,12 +42,15 @@ export const TOOL_EDITORIAL_ROUTE_PATHS: Record<ToolAndEditorialRouteKey, string
   'cps-test': '/cps-test',
   'dead-pixel-test': '/dead-pixel-test',
   'double-click': '/double-click',
+  'edpi-calculator': '/edpi-calculator',
   'f1-reaction': '/f1-reaction',
   'hz-test': '/hz-test',
   'internet-speed': '/internet-speed',
   'key-visualizer': '/key-visualizer',
+  'keyboard-latency': '/keyboard-latency',
   'memory-test': '/memory-test',
   'mouse-accuracy': '/mouse-accuracy',
+  'mouse-sensitivity': '/mouse-sensitivity',
   'privacy-policy': '/privacy-policy',
   'reaction-time': '/reaction-time',
   'scroll-test': '/scroll-test',
@@ -1673,6 +1679,222 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'सेवा की शर्तें - उपयोगकर्ता अनुबंध और नियम | FixedAim',
       description:
         'FixedAim सेवा की शर्तें पढ़ें। हमारे मुफ़्त ऑनलाइन गेमिंग बेंचमार्क टूल को नियंत्रित करने वाले नियमों, उपयोगकर्ता समझौतों और स्वीकार्य उपयोग नीतियों को समझें।',
+    },
+  },
+  'edpi-calculator': {
+    en: {
+      title: 'eDPI Calculator & Sensitivity Converter | FixedAim',
+      description:
+        'Calculate eDPI and cm/360, convert sensitivity between FPS games, compare setups and find the sens for any DPI.',
+    },
+    es: {
+      title: 'eDPI Calculadora y conversor de sensibilidad | FixedAim',
+      description:
+        'Calcule eDPI y cm/360, convierta la sensibilidad entre juegos FPS, compare configuraciones y encuentre la sensibilidad para cualquier DPI.',
+    },
+    pt: {
+      title: 'eDPI Calculadora e Conversor de Sensibilidade | FixedAim',
+      description:
+        'Calcule eDPI e cm/360, converta a sensibilidade entre jogos FPS, compare configurações e encontre a sensibilidade para qualquer DPI.',
+    },
+    de: {
+      title: 'eDPI Rechner und Empfindlichkeitsumrechner | FixedAim',
+      description:
+        'Berechnen Sie eDPI und cm/360, konvertieren Sie die Empfindlichkeit zwischen FPS-Spielen, vergleichen Sie Setups und ermitteln Sie die Empfindlichkeit für jedes DPI.',
+    },
+    fr: {
+      title: 'eDPI Calculatrice et convertisseur de sensibilité | FixedAim',
+      description:
+        'Calculez eDPI et cm/360, convertissez la sensibilité entre les jeux FPS, comparez les configurations et trouvez le sens de n\'importe quel DPI.',
+    },
+    ja: {
+      title: 'eDPI 計算機＆感度コンバーター | FixedAim',
+      description:
+        'eDPI と cm/360 を計算し、FPS ゲーム間の感度を変換し、セットアップを比較して、DPI の感度を見つけます。',
+    },
+    id: {
+      title: 'eDPI Kalkulator & Konverter Sensitivitas | FixedAim',
+      description:
+        'Hitung eDPI dan cm/360, konversi sensitivitas antara game FPS, bandingkan pengaturan, dan temukan sen untuk DPI mana pun.',
+    },
+    ru: {
+      title: 'eDPI Калькулятор и конвертер чувствительности | [Х0Х]',
+      description:
+        'Рассчитайте eDPI и cm/360, преобразуйте чувствительность между играми FPS, сравните настройки и найдите чувствительность для любого DPI.',
+    },
+    ar: {
+      title: 'eDPI الآلة الحاسبة ومحول الحساسية | FixedAim',
+      description:
+        'قم بحساب eDPI وcm/360، وتحويل الحساسية بين ألعاب FPS، ومقارنة الإعدادات والعثور على الاستشعار لأي DPI.',
+    },
+    ko: {
+      title: 'eDPI 계산기 및 감도 변환기 | FixedAim',
+      description:
+        'eDPI 및 cm/360를 계산하고, FPS 게임 간의 감도를 변환하고, 설정을 비교하고, DPI에 대한 감도를 찾습니다.',
+    },
+    it: {
+      title: 'eDPI Calcolatrice e convertitore di sensibilità | FixedAim',
+      description:
+        'Calcola eDPI e cm/360, converti la sensibilità tra i giochi FPS, confronta le configurazioni e trova la sensibilità per qualsiasi DPI.',
+    },
+    tr: {
+      title: 'eDPI Hesap Makinesi ve Hassasiyet Dönüştürücü | FixedAim',
+      description:
+        'eDPI ve cm/360\'i hesaplayın, FPS oyunlar arasındaki hassasiyeti dönüştürün, ayarları karşılaştırın ve herhangi bir DPI için duyarlılığı bulun.',
+    },
+    zh: {
+      title: 'eDPI 计算器和灵敏度转换器 | FixedAim',
+      description:
+        '计算 eDPI 和 cm/360，转换 FPS 游戏之间的灵敏度，比较设置并找到任何 DPI 的灵敏度。',
+    },
+    hi: {
+      title: 'eDPI कैलकुलेटर और संवेदनशीलता कनवर्टर | FixedAim',
+      description:
+        'eDPI और cm/360 की गणना करें, FPS गेम्स के बीच संवेदनशीलता को परिवर्तित करें, सेटअप की तुलना करें और किसी भी DPI के लिए सेंस ढूंढें।',
+    },
+  },
+  'keyboard-latency': {
+    en: {
+      title: 'Keyboard Latency Test – Check Input Lag & Key Response Time Online | FixedAim',
+      description:
+        'Free online keyboard latency test. Check input lag, key hold time, reaction time, tap speed, chatter and rollover right in your browser. No downloads.',
+    },
+    es: {
+      title: 'Prueba de latencia del teclado: compruebe el retraso de entrada y el tiempo de respuesta de las teclas en línea | FixedAim',
+      description:
+        'Prueba de latencia de teclado online gratuita. Verifique el retraso de entrada, el tiempo de pulsación de tecla, el tiempo de reacción, la velocidad de pulsación, la conversación y el desplazamiento directamente en su navegador. Sin descargas.',
+    },
+    pt: {
+      title: 'Teste de latência do teclado – Verifique o atraso de entrada e o tempo de resposta das teclas online | FixedAim',
+      description:
+        'Teste online gratuito de latência do teclado. Verifique o atraso de entrada, o tempo de espera da tecla, o tempo de reação, a velocidade do toque, a vibração e o rollover diretamente no seu navegador. Sem downloads.',
+    },
+    de: {
+      title: 'Tastaturlatenztest – Eingabeverzögerung und Tastenreaktionszeit online prüfen | FixedAim',
+      description:
+        'Kostenloser Online-Tastaturlatenztest. Überprüfen Sie Eingabeverzögerung, Tastenhaltezeit, Reaktionszeit, Tippgeschwindigkeit, Chatter und Rollover direkt in Ihrem Browser. Keine Downloads.',
+    },
+    fr: {
+      title: 'Test de latence du clavier – Vérifiez le décalage d\'entrée et le temps de réponse des touches en ligne | FixedAim',
+      description:
+        'Test de latence du clavier en ligne gratuit. Vérifiez le décalage d\'entrée, le temps de maintien des touches, le temps de réaction, la vitesse de frappe, le bavardage et le survol directement dans votre navigateur. Aucun téléchargement.',
+    },
+    ja: {
+      title: 'キーボード遅延テスト - 入力遅延とキー応答時間をオンラインでチェック | FixedAim',
+      description:
+        '無料のオンラインキーボード遅延テスト。入力ラグ、キーホールド時間、反応時間、タップ速度、チャタリング、ロールオーバーをブラウザで直接確認できます。ダウンロードはありません。',
+    },
+    id: {
+      title: 'Tes Latensi Keyboard – Periksa Jeda Input & Waktu Respons Tombol Online | FixedAim',
+      description:
+        'Tes latensi keyboard online gratis. Periksa jeda input, waktu tahan tombol, waktu reaksi, kecepatan ketuk, obrolan, dan rollover langsung di browser Anda. Tidak ada unduhan.',
+    },
+    ru: {
+      title: 'Тест задержки клавиатуры – проверьте задержку ввода и время отклика клавиш онлайн | [Х0Х]',
+      description:
+        'Бесплатный онлайн-тест задержки клавиатуры. Проверьте задержку ввода, время удержания клавиш, время реакции, скорость нажатия, болтовню и опрокидывание прямо в браузере. Никаких загрузок.',
+    },
+    ar: {
+      title: 'اختبار زمن وصول لوحة المفاتيح – التحقق من تأخر الإدخال ووقت استجابة المفتاح عبر الإنترنت | FixedAim',
+      description:
+        'اختبار زمن وصول لوحة المفاتيح مجانًا عبر الإنترنت. تحقق من تأخر الإدخال، ووقت تعليق المفتاح، ووقت رد الفعل، وسرعة النقر، والدردشة، والتمرير مباشرة في متصفحك. لا التنزيلات.',
+    },
+    ko: {
+      title: '키보드 대기 시간 테스트 – 온라인으로 입력 지연 및 키 응답 시간 확인 | FixedAim',
+      description:
+        '무료 온라인 키보드 대기 시간 테스트. 입력 지연, 키 보유 시간, 반응 시간, 탭 속도, 채터링 및 롤오버를 브라우저에서 바로 확인하세요. 다운로드가 없습니다.',
+    },
+    it: {
+      title: 'Test di latenza della tastiera: verifica online il ritardo di input e il tempo di risposta dei tasti | FixedAim',
+      description:
+        'Test online gratuito della latenza della tastiera. Controlla il ritardo di input, il tempo di attesa dei tasti, il tempo di reazione, la velocità del tocco, le chiacchiere e il rollover direttamente nel tuo browser. Nessun download.',
+    },
+    tr: {
+      title: 'Klavye Gecikme Testi – Giriş Gecikmesini ve Anahtar Tepki Süresini Çevrimiçi Kontrol Edin | FixedAim',
+      description:
+        'Ücretsiz çevrimiçi klavye gecikme testi. Giriş gecikmesini, tuş tutma süresini, tepki süresini, dokunma hızını, sohbeti ve rollover\'ı doğrudan tarayıcınızdan kontrol edin. İndirme yok.',
+    },
+    zh: {
+      title: '键盘延迟测试 – 在线检查输入延迟和按键响应时间 | FixedAim',
+      description:
+        '免费在线键盘延迟测试。直接在浏览器中检查输入延迟、按键保持时间、反应时间、点击速度、颤动和翻转。没有下载。',
+    },
+    hi: {
+      title: 'कीबोर्ड लेटेंसी टेस्ट - इनपुट लैग और कुंजी प्रतिक्रिया समय ऑनलाइन जांचें | FixedAim',
+      description:
+        'मुफ़्त ऑनलाइन कीबोर्ड विलंबता परीक्षण. सीधे अपने ब्राउज़र में इनपुट लैग, कुंजी पकड़ने का समय, प्रतिक्रिया समय, टैप गति, चैटर और रोलओवर की जांच करें। कोई डाउनलोड नहीं.',
+    },
+  },
+  'mouse-sensitivity': {
+    en: {
+      title: 'Mouse Sensitivity Converter: Keep Your Aim Consistent Across Every Game | FixedAim',
+      description:
+        'Free mouse sensitivity converter. Transfer your exact aim settings between Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 and PUBG using cm/360 and eDPI.',
+    },
+    es: {
+      title: 'Convertidor de sensibilidad del mouse: mantenga su puntería constante en todos los juegos | FixedAim',
+      description:
+        'Conversor gratuito de sensibilidad del ratón. Transfiera su configuración de puntería exacta entre Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 y PUBG usando cm/360 y eDPI.',
+    },
+    pt: {
+      title: 'Conversor de sensibilidade do mouse: mantenha sua mira consistente em todos os jogos | FixedAim',
+      description:
+        'Conversor gratuito de sensibilidade do mouse. Transfira suas configurações exatas de mira entre Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 e PUBG usando cm/360 e eDPI.',
+    },
+    de: {
+      title: 'Maus-Empfindlichkeitskonverter: Halten Sie Ihr Ziel in jedem Spiel konstant | FixedAim',
+      description:
+        'Kostenloser Konverter für die Mausempfindlichkeit. Übertragen Sie Ihre genauen Zieleinstellungen zwischen Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 und PUBG mit cm/360 und eDPI.',
+    },
+    fr: {
+      title: 'Convertisseur de sensibilité de la souris : gardez votre objectif cohérent à chaque jeu | FixedAim',
+      description:
+        'Convertisseur gratuit de sensibilité de la souris. Transférez vos paramètres de visée exacts entre Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 et PUBG en utilisant cm/360 et eDPI.',
+    },
+    ja: {
+      title: 'Mouse Sensitivity Converter: Keep Your Aim Consistent Across Every Game | FixedAim',
+      description:
+        '無料のマウス感度コンバーター。 cm/360 と eDPI を使用して、Valorant、CS2、Apex、Fortnite、Warzone、Overwatch 2、Rainbow Six Siege、Destiny 2、PUBG の間で正確な照準設定を転送します。',
+    },
+    id: {
+      title: 'Konverter Sensitivitas Mouse: Jaga Bidikan Anda Konsisten di Setiap Game | FixedAim',
+      description:
+        'Konverter sensitivitas mouse gratis. Transfer pengaturan bidikan tepat Anda antara Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 dan PUBG menggunakan cm/360 dan eDPI.',
+    },
+    ru: {
+      title: 'Конвертер чувствительности мыши: сохраняйте постоянство прицеливания в каждой игре | [Х0Х]',
+      description:
+        'Бесплатный конвертер чувствительности мыши. Перенесите точные настройки прицеливания между Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 и PUBG с помощью cm/360 и eDPI.',
+    },
+    ar: {
+      title: 'محول حساسية الماوس: حافظ على ثبات هدفك في كل لعبة | FixedAim',
+      description:
+        'محول حساسية الماوس مجانا. انقل إعدادات التصويب الدقيقة بين Valorant وCS2 وApex وFortnite وWarzone وOverwatch 2 وRainbow Six Siege وDestiny 2 وPUBG باستخدام cm/360 وeDPI.',
+    },
+    ko: {
+      title: '마우스 감도 변환기: 모든 게임에서 일관성 있는 조준 유지 | FixedAim',
+      description:
+        '무료 마우스 감도 변환기. cm/360 및 eDPI를 사용하여 Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 및 PUBG 간에 정확한 조준 설정을 전송합니다.',
+    },
+    it: {
+      title: 'Convertitore di sensibilità del mouse: mantieni la mira coerente in ogni gioco | FixedAim',
+      description:
+        'Convertitore gratuito della sensibilità del mouse. Trasferisci le tue esatte impostazioni di mira tra Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 e PUBG utilizzando cm/360 e eDPI.',
+    },
+    tr: {
+      title: 'Fare Hassasiyeti Dönüştürücü: Her Oyunda Hedefinizi Tutarlı Tutun | FixedAim',
+      description:
+        'Ücretsiz fare duyarlılığı dönüştürücü. Tam hedef ayarlarınızı cm/360 ve eDPI kullanarak Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 ve PUBG arasında aktarın.',
+    },
+    zh: {
+      title: '鼠标灵敏度转换器：在每场游戏中保持目标一致 | FixedAim',
+      description:
+        '免费鼠标灵敏度转换器。使用 cm/360 和 eDPI 在 Valorant、CS2、Apex、Fortnite、Warzone、Overwatch 2、Rainbow Six Siege、Destiny 2 和 PUBG 之间传输精确的目标设置。',
+    },
+    hi: {
+      title: 'माउस संवेदनशीलता कनवर्टर: प्रत्येक गेम में अपना लक्ष्य एक समान रखें | FixedAim',
+      description:
+        'मुफ़्त माउस संवेदनशीलता कनवर्टर। cm/360 और eDPI का उपयोग करके अपनी सटीक लक्ष्य सेटिंग को Valorant, CS2, एपेक्स, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 और PUBG के बीच स्थानांतरित करें।',
     },
   },
 };

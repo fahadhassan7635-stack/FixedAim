@@ -29,6 +29,9 @@ const tools = [
   { to: '/dead-pixel-test', icon: '🟦', name: 'Dead Pixel Test', tag: 'Screen Check', accent: 'var(--neon-red)' },
   { to: '/internet-speed', icon: '🌐', name: 'Internet Speed', tag: 'Ping & Mbps', accent: 'var(--neon-green)' },
   { to: '/memory-test', icon: '🧠', name: 'Memory Test', tag: 'Brain Games', accent: 'var(--neon-purple)' },
+  { to: '/mouse-sensitivity', icon: '🎚️', name: 'Mouse Sensitivity', tag: 'Sens Converter', accent: 'var(--neon-cyan)' },
+  { to: '/keyboard-latency', icon: '⏱️', name: 'Keyboard Latency', tag: 'Input Lag', accent: 'var(--neon-orange)' },
+  { to: '/edpi-calculator', icon: '🧮', name: 'eDPI Calculator', tag: 'cm/360 & eDPI', accent: 'var(--neon-green)' },
 ];
 
 export default function HomePage() {

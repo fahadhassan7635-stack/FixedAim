@@ -84,7 +84,8 @@ export default function Footer() {
               { to: '/typing-test', label: 'Typing Speed Test' },
               { to: '/key-visualizer', label: 'Key Visualizer' },
               { to: '/spacebar', label: 'Spacebar Counter' },
-              { to: '/accuracy', label: 'Accuracy Test' }
+              { to: '/accuracy', label: 'Accuracy Test' },
+              { to: '/keyboard-latency', label: 'Keyboard Latency Test' }
             ].map(l => (
               <li key={l.to}><Link href={localeHref(l.to)} className="footer-link">{l.label}</Link></li>
             ))}
@@ -101,6 +102,7 @@ export default function Footer() {
               { to: '/double-click', label: 'Double Click Test' },
               { to: '/scroll-test', label: 'Scroll Wheel Test' },
               { to: '/mouse-accuracy', label: 'Mouse Accuracy' },
+              { to: '/mouse-sensitivity', label: 'Mouse Sensitivity' },
               { to: '/cps-rush', label: 'CPS Rush' }
             ].map(l => (
               <li key={l.to}><Link href={localeHref(l.to)} className="footer-link">{l.label}</Link></li>
@@ -117,7 +119,8 @@ export default function Footer() {
               { to: '/aim-trainer', label: '2D Aim Trainer' },
               { to: '/3d-aim-trainer', label: '3D Aim Trainer' },
               { to: '/reaction-time', label: 'Reaction Time Test' },
-              { to: '/f1-reaction', label: 'F1 Reaction Test' }
+              { to: '/f1-reaction', label: 'F1 Reaction Test' },
+              { to: '/edpi-calculator', label: 'eDPI Calculator' }
             ].map(l => (
               <li key={l.to}><Link href={localeHref(l.to)} className="footer-link">{l.label}</Link></li>
             ))}

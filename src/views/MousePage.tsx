@@ -9,6 +9,7 @@ const tools = [
   { to: '/double-click', title: 'Double Click Test', desc: 'Measure the interval between double-clicks. Test your mouse double-click speed.', color: '#00f5ff', tag: '' },
   { to: '/scroll-test', title: 'Scroll Wheel Test', desc: 'Test your scroll wheel speed and sensitivity. Count scrolls per second in both directions.', color: '#fb923c', tag: '' },
   { to: '/mouse-accuracy', title: 'Mouse Accuracy', desc: 'Click targets of varying sizes to test your mouse precision. Smaller targets earn more points.', color: '#a855f7', tag: '' },
+  { to: '/mouse-sensitivity', title: 'Mouse Sensitivity Converter', desc: 'Convert your exact mouse sensitivity between FPS games using cm/360 and eDPI.', color: '#6cb6ff', tag: 'New' },
 ];
 
 export default function MousePage() {
