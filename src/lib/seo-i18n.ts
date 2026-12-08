@@ -581,6 +581,8 @@ export function buildHreflangLanguages(path: string): Record<string, string> {
   return languages;
 }
 
+const INDEXABLE_ROUTES = new Set<RouteKey>(['home', 'key-visualizer']);
+
 export function buildLocalizedMetadata(routeKey: RouteKey, lang: Lang): Metadata {
   const path = ALL_ROUTE_PATHS[routeKey];
   const meta = ALL_LOCALIZED_META[routeKey][lang] ?? ALL_LOCALIZED_META[routeKey].en;
@@ -589,6 +591,26 @@ export function buildLocalizedMetadata(routeKey: RouteKey, lang: Lang): Metadata
   return {
     title: meta.title,
     description: meta.description,
+    robots: INDEXABLE_ROUTES.has(routeKey)
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            'max-video-preview': -1,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+          },
+        }
+      : {
+          index: false,
+          follow: true,
+          googleBot: {
+            index: false,
+            follow: true,
+          },
+        },
     alternates: {
       canonical: canonicalUrl,
       languages: buildHreflangLanguages(path),
