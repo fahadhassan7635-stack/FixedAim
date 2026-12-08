@@ -650,7 +650,7 @@ const aimTrainerHTML = `<!DOCTYPE html>
   <button class="btn-secondary" id="btn-restart">Restart</button>
   <button class="btn-secondary" id="btn-pause-menu" style="margin-top: 14px;">MENU</button>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
 <script>
 "use strict";
 const IS_TOUCH = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
@@ -1095,9 +1095,12 @@ try {
   if (sv && typeof sv === 'object') ch = Object.assign({}, CH_DEFAULT, sv);
 } catch (e) {}
 function saveCH() { try { localStorage.setItem('aimTrainerCrosshair', JSON.stringify(ch)); } catch (e) {} }
+function safeColor(col) {
+  return typeof col === 'string' && /^#[0-9a-fA-F]{3,8}$/.test(col) ? col : '#00ff66';
+}
 function crosshairSVG(c) {
-  const S = c.size, h = S / 2, t = c.thickness;
-  const g = Math.min(c.gap, h - 2);
+  const S = Math.max(8, Math.min(60, Number(c.size) || 20)), h = S / 2, t = Math.max(1, Math.min(8, Number(c.thickness) || 2));
+  const g = Math.max(0, Math.min(Number(c.gap) || 0, h - 2));
   const arm = Math.max(1, h - g);
   const hasArms = c.style === 'cross' || c.style === 'crossdot' || c.style === 'tshape';
   const hasDot = c.style === 'crossdot' || c.style === 'dot' || c.style === 'circledot';
@@ -1121,7 +1124,7 @@ function crosshairSVG(c) {
     return s;
   }
   return '<svg xmlns="http://www.w3.org/2000/svg" width="' + S + '" height="' + S + '" viewBox="0 0 ' + S + ' ' + S + '">' +
-    (c.outline ? pass(1, '#000000') : '') + pass(0, c.color) + '</svg>';
+    (c.outline ? pass(1, '#000000') : '') + pass(0, safeColor(c.color)) + '</svg>';
 }
 function applyCrosshair() {
   const el = document.getElementById('crosshair');
@@ -2098,6 +2101,7 @@ export default function SniperModePage() {
             display: 'block',
           }}
           allow="fullscreen; autoplay"
+          sandbox="allow-scripts allow-same-origin allow-pointer-lock"
           title={tr("3D Aim Trainer")}
         />
           <div style={{ position: 'absolute', top: '16px', left: '20px', zIndex: 100, pointerEvents: 'none' }}>

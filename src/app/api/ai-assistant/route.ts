@@ -93,6 +93,7 @@ async function checkRateLimit(ip: string): Promise<RateLimitResult> {
           ['INCR', key],
           ['TTL', key],
         ]),
+        signal: AbortSignal.timeout(4000),
       });
 
       if (pipelineRes.ok) {
@@ -104,6 +105,7 @@ async function checkRateLimit(ip: string): Promise<RateLimitResult> {
           // Set TTL of 60 seconds on first actuation
           await fetch(`${upstashUrl}/expire/${key}/60`, {
             headers: { Authorization: `Bearer ${upstashToken}` },
+            signal: AbortSignal.timeout(4000),
           });
           ttl = 60;
         }
@@ -126,6 +128,10 @@ async function checkRateLimit(ip: string): Promise<RateLimitResult> {
 
   // 2. In-memory sliding window fallback (process-level)
   cleanupInMemoryStore();
+  if (inMemoryStore.size >= 5000) {
+    const oldestKey = inMemoryStore.keys().next().value;
+    if (oldestKey) inMemoryStore.delete(oldestKey);
+  }
   const now = Date.now();
   const record = inMemoryStore.get(ip);
 
@@ -288,8 +294,8 @@ export async function POST(request: Request) {
     }
 
     const fullPrompt = context
-      ? `User context / active topic: ${context}\n\nUser Question: ${prompt}`
-      : prompt;
+      ? `<context>${context}</context>\n\n<user_question>${prompt}</user_question>`
+      : `<user_question>${prompt}</user_question>`;
 
     // 7. Invoke Gemini API
     const response = await fetch(
@@ -297,6 +303,7 @@ export async function POST(request: Request) {
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        signal: AbortSignal.timeout(15000),
         body: JSON.stringify({
           system_instruction: {
             parts: [{ text: SYSTEM_INSTRUCTION }],
