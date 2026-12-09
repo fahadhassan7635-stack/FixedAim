@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import ThemeToggle from './ThemeToggle';
+import RouteJsonLd from './RouteJsonLd';
 import { useLang } from '../contexts/LanguageContext';
 import { stripLocale, type Lang } from '../lib/i18n';
 
@@ -549,6 +550,7 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
         {/* MAIN CONTENT */}
         <main className="main-content" style={{ flex: 1, minWidth: 0, padding: '2rem 1.5rem', width: '100%', boxSizing: 'border-box' }}>
+          <RouteJsonLd />
           {children}
         </main>
       </div>

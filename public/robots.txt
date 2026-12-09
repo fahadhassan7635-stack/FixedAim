@@ -1,8 +1,26 @@
 # robots.txt for fixedaim.com
 
 # ==========================================
-# ALL BOTS ALLOWED (search engines, AI search, social previews)
+# SEARCH & AI SEARCH CRAWLERS ALLOWED
 # ==========================================
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
 
 User-agent: *
 Allow: /

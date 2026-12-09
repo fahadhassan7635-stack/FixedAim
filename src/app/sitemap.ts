@@ -3,9 +3,21 @@ import { withLangPath } from '@/lib/i18n';
 import { ALL_LANGS, buildHreflangLanguages, SITE_URL } from '@/lib/seo-i18n';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date('2026-11-27');
+  const dates = {
+    home: new Date('2026-12-08'),
+    newTools: new Date('2026-12-07'),
+    coreTools: new Date('2026-11-30'),
+    hubs: new Date('2026-11-27'),
+    editorial: new Date('2026-11-20'),
+  };
 
-  const highPriorityTools = [
+  const newTools = [
+    '/edpi-calculator',
+    '/keyboard-latency',
+    '/mouse-sensitivity',
+  ];
+
+  const coreTools = [
     '/cps-test',
     '/typing-test',
     '/reaction-time',
@@ -22,9 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/dead-pixel-test',
     '/hz-test',
     '/memory-test',
-    '/edpi-calculator',
-    '/keyboard-latency',
-    '/mouse-sensitivity',
     '/space-defense',
     '/voyager-game',
     '/f1-reaction',
@@ -42,34 +51,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/benchmark',
   ];
 
-  const editorialPages: Array<{
-    path: string;
-    changeFrequency: 'weekly' | 'monthly';
-    priorityEn: number;
-    priorityLocalized: number;
-  }> = [
-    { path: '/blog', changeFrequency: 'weekly', priorityEn: 0.7, priorityLocalized: 0.65 },
-    { path: '/contact', changeFrequency: 'monthly', priorityEn: 0.4, priorityLocalized: 0.35 },
-    { path: '/privacy-policy', changeFrequency: 'monthly', priorityEn: 0.3, priorityLocalized: 0.25 },
-    { path: '/terms', changeFrequency: 'monthly', priorityEn: 0.3, priorityLocalized: 0.25 },
+  const editorialPages = [
+    '/blog',
+    '/contact',
+    '/privacy-policy',
+    '/terms',
   ];
 
   const localizedHomeEntries: MetadataRoute.Sitemap = ALL_LANGS.map((lang) => ({
     url: `${SITE_URL}${withLangPath('/', lang)}`,
-    lastModified: now,
-    changeFrequency: 'daily',
-    priority: lang === 'en' ? 1.0 : 0.9,
+    lastModified: dates.home,
     alternates: {
       languages: buildHreflangLanguages('/'),
     },
   }));
 
-  const localizedToolEntries: MetadataRoute.Sitemap = highPriorityTools.flatMap((path) =>
+  const localizedNewToolEntries: MetadataRoute.Sitemap = newTools.flatMap((path) =>
     ALL_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
-      lastModified: now,
-      changeFrequency: 'weekly' as const,
-      priority: lang === 'en' ? 0.9 : 0.85,
+      lastModified: dates.newTools,
+      alternates: {
+        languages: buildHreflangLanguages(path),
+      },
+    }))
+  );
+
+  const localizedCoreToolEntries: MetadataRoute.Sitemap = coreTools.flatMap((path) =>
+    ALL_LANGS.map((lang) => ({
+      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      lastModified: dates.coreTools,
       alternates: {
         languages: buildHreflangLanguages(path),
       },
@@ -79,31 +89,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localizedHubEntries: MetadataRoute.Sitemap = hubPages.flatMap((path) =>
     ALL_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
-      lastModified: now,
-      changeFrequency: 'weekly' as const,
-      priority: lang === 'en' ? 0.8 : 0.75,
+      lastModified: dates.hubs,
       alternates: {
         languages: buildHreflangLanguages(path),
       },
     }))
   );
 
-  const localizedEditorialEntries: MetadataRoute.Sitemap = editorialPages.flatMap(
-    ({ path, changeFrequency, priorityEn, priorityLocalized }) =>
-      ALL_LANGS.map((lang) => ({
-        url: `${SITE_URL}${withLangPath(path, lang)}`,
-        lastModified: now,
-        changeFrequency,
-        priority: lang === 'en' ? priorityEn : priorityLocalized,
-        alternates: {
-          languages: buildHreflangLanguages(path),
-        },
-      }))
+  const localizedEditorialEntries: MetadataRoute.Sitemap = editorialPages.flatMap((path) =>
+    ALL_LANGS.map((lang) => ({
+      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      lastModified: dates.editorial,
+      alternates: {
+        languages: buildHreflangLanguages(path),
+      },
+    }))
   );
 
   return [
     ...localizedHomeEntries,
-    ...localizedToolEntries,
+    ...localizedNewToolEntries,
+    ...localizedCoreToolEntries,
     ...localizedHubEntries,
     ...localizedEditorialEntries,
   ];

@@ -388,7 +388,7 @@ export default function MouseButtonTestPage() {
 
         {/* Event log */}
         <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '16px', padding: '1.25rem' }}>
-          <h3 style={{ margin: '0 0 0.75rem', fontSize: '0.85rem', fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{tr("Event Log")}</h3>
+          <h2 style={{ margin: '0 0 0.75rem', fontSize: '0.85rem', fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{tr("Event Log")}</h2>
           {log.length === 0 ? (
             <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', margin: 0 }}>{tr("No events yet — click or scroll in the pad above.")}</p>
           ) : (

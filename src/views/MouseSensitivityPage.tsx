@@ -311,7 +311,7 @@ export default function MouseSensitivityPage() {
         <section className="fa-ms-panel">
           <div className="fa-ms-grid fa-ms-conv">
             <div className="fa-ms-col">
-              <h3>{tr('Convert from')}</h3>
+              <h2 style={{ fontSize: '1.1rem', margin: '0 0 10px', color: 'var(--ms-accent)' }}>{tr('Convert from')}</h2>
               <label htmlFor="fromGame">{tr('Game')}</label>
               <select id="fromGame" value={fromGame} onChange={(e) => setFromGame(e.target.value)}>
                 {GAMES.map((g) => (
@@ -339,7 +339,7 @@ export default function MouseSensitivityPage() {
             </button>
 
             <div className="fa-ms-col">
-              <h3>{tr('Convert to')}</h3>
+              <h2 style={{ fontSize: '1.1rem', margin: '0 0 10px', color: 'var(--ms-accent)' }}>{tr('Convert to')}</h2>
               <label htmlFor="toGame">{tr('Game')}</label>
               <select id="toGame" value={toGame} onChange={(e) => setToGame(e.target.value)}>
                 {GAMES.map((g) => (

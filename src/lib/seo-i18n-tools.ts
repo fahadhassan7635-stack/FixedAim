@@ -1685,7 +1685,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     en: {
       title: 'eDPI Calculator & Sensitivity Converter | FixedAim',
       description:
-        'Calculate eDPI and cm/360, convert sensitivity between FPS games, compare setups and find the sens for any DPI.',
+        'Calculate your exact eDPI and cm/360, convert mouse sensitivity between FPS games, compare two setups, and keep the same aim feel at any DPI.',
     },
     es: {
       title: 'eDPI Calculadora y conversor de sensibilidad | FixedAim',
@@ -1755,7 +1755,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
   },
   'keyboard-latency': {
     en: {
-      title: 'Keyboard Latency Test – Check Input Lag & Key Response Time Online | FixedAim',
+      title: 'Keyboard Latency Test - Check Input Lag Online | FixedAim',
       description:
         'Free online keyboard latency test. Check input lag, key hold time, reaction time, tap speed, chatter and rollover right in your browser. No downloads.',
     },
@@ -1827,9 +1827,9 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
   },
   'mouse-sensitivity': {
     en: {
-      title: 'Mouse Sensitivity Converter: Keep Your Aim Consistent Across Every Game | FixedAim',
+      title: 'Mouse Sensitivity Converter for FPS Games | FixedAim',
       description:
-        'Free mouse sensitivity converter. Transfer your exact aim settings between Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 and PUBG using cm/360 and eDPI.',
+        'Free mouse sensitivity converter for Valorant, CS2, Apex Legends, Fortnite, Warzone, Overwatch 2, and PUBG using exact cm/360 and eDPI.',
     },
     es: {
       title: 'Convertidor de sensibilidad del mouse: mantenga su puntería constante en todos los juegos | FixedAim',
@@ -1852,7 +1852,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
         'Convertisseur gratuit de sensibilité de la souris. Transférez vos paramètres de visée exacts entre Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 et PUBG en utilisant cm/360 et eDPI.',
     },
     ja: {
-      title: 'Mouse Sensitivity Converter: Keep Your Aim Consistent Across Every Game | FixedAim',
+      title: 'Mouse Sensitivity Converter for FPS Games | FixedAim',
       description:
         '無料のマウス感度コンバーター。 cm/360 と eDPI を使用して、Valorant、CS2、Apex、Fortnite、Warzone、Overwatch 2、Rainbow Six Siege、Destiny 2、PUBG の間で正確な照準設定を転送します。',
     },

@@ -77,7 +77,7 @@ export default function Footer() {
 
         {/* 1. KEYBOARD */}
         <div>
-          <h4 className="footer-col-title">KEYBOARD</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>KEYBOARD</p>
           <ul className="footer-col-list">
             {[
               { to: '/keyboard', label: 'All Keyboard Tools' },
@@ -94,7 +94,7 @@ export default function Footer() {
 
         {/* 2. MOUSE */}
         <div>
-          <h4 className="footer-col-title">MOUSE</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>MOUSE</p>
           <ul className="footer-col-list">
             {[
               { to: '/mouse', label: 'All Mouse Tools' },
@@ -112,7 +112,7 @@ export default function Footer() {
 
         {/* 3. AIM & REACTION */}
         <div>
-          <h4 className="footer-col-title">AIM &amp; REACTION</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>AIM &amp; REACTION</p>
           <ul className="footer-col-list">
             {[
               { to: '/aim', label: 'Aim & Reflex Hub' },
@@ -129,7 +129,7 @@ export default function Footer() {
 
         {/* 4. GAMES */}
         <div>
-          <h4 className="footer-col-title">GAMES</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>GAMES</p>
           <ul className="footer-col-list">
             {[
               { to: '/games', label: 'All Games Center' },
@@ -145,7 +145,7 @@ export default function Footer() {
 
         {/* 5. BENCHMARK */}
         <div>
-          <h4 className="footer-col-title">BENCHMARK</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>BENCHMARK</p>
           <ul className="footer-col-list">
             {[
               { to: '/benchmark', label: 'Benchmark Hub' },
@@ -160,7 +160,7 @@ export default function Footer() {
 
         {/* 6. DEVICE TEST */}
         <div>
-          <h4 className="footer-col-title">DEVICE TEST</h4>
+          <p className="footer-col-title" style={{ marginTop: 0 }}>DEVICE TEST</p>
           <ul className="footer-col-list">
             {[
               { to: '/device', label: 'Device Test Hub' },

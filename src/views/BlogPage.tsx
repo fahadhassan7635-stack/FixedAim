@@ -1480,7 +1480,7 @@ export default function BlogPage() {
                 <span>•</span>
                 <span>{tr("Updated ")}{p.updatedAt}</span>
               </div>
-              <h3
+              <h2
                 style={{
                   fontWeight: 900,
                   fontSize: '1.05rem',
@@ -1491,7 +1491,7 @@ export default function BlogPage() {
                 }}
               >
                 {tr(p.title)}
-              </h3>
+              </h2>
               <p style={{ color: '#2D3436', fontSize: '0.88rem', fontWeight: 500, lineHeight: '1.6' }}>
                 {p.excerpt}
               </p>
