@@ -165,8 +165,8 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       description: 'Узнайте свою реальную скорость печати в WPM с бесплатным тестом. Без регистрации. Отслеживайте точность и улучшайте навык.',
     },
     ar: {
-      title: 'اختبار سرعة الكتابة - اختبار WPM مجاني أونلاين | FixedAim',
-      description: 'اكتشف سرعتك الحقيقية في الكتابة بالكلمة في الدقيقة (WPM) مجاناً وبدون تسجيل. تتبع الدقة والسرعة وطوّر مهاراتك فوراً.',
+      title: 'اختبار سرعة الكتابة WPM مجاني أونلاين | FixedAim',
+      description: 'اختبر سرعة الكتابة (WPM) والدقة مجاناً أونلاين مع مؤقتات متعددة وإحصائيات فورية بدون تسجيل.',
     },
     ko: {
       title: '타자 속도 테스트 - 무료 온라인 WPM 측정 | FixedAim',
@@ -320,7 +320,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
   '3d-aim-trainer': {
     en: {
       title: '3D Aim Trainer - Free Browser FPS Aim Practice | FixedAim',
-      description: 'Practice flicking, tracking, and target precision in a true 3D spatial FPS environment online. Boost your aim in Valorant, CS2, and Apex with zero download.',
+      description: 'Play our free 3D aim trainer in browser with no download. Practice flicking, tracking, and crosshair placement for CS2, Valorant, and Apex Legends.',
     },
     es: {
       title: '3D Aim Trainer - Práctica de Puntería FPS en 3D Gratis | FixedAim',
@@ -381,8 +381,8 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
   },
   'key-visualizer': {
     en: {
-      title: 'Key Visualizer - Live Keystroke Display Online | FixedAim',
-      description: 'See every keystroke visualised in real time with full 104-key keyboard, Numpad, and Arrow keys. Perfect for streamers, typists, and keyboard enthusiasts.',
+      title: 'Keyboard Visualizer & Keystroke Viewer Online | FixedAim',
+      description: 'Free online keyboard visualizer, keystroke viewer, and live keyboard tracker. Display pressed keys on screen for OBS streaming, gaming, and key testing—no download.',
     },
     es: {
       title: 'Visualizador de Teclas - Teclado en Vivo Online | FixedAim',
@@ -1852,7 +1852,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
         'Convertisseur gratuit de sensibilité de la souris. Transférez vos paramètres de visée exacts entre Valorant, CS2, Apex, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 et PUBG en utilisant cm/360 et eDPI.',
     },
     ja: {
-      title: 'Mouse Sensitivity Converter for FPS Games | FixedAim',
+      title: 'FPS用マウス感度コンバーター | FixedAim',
       description:
         '無料のマウス感度コンバーター。 cm/360 と eDPI を使用して、Valorant、CS2、Apex、Fortnite、Warzone、Overwatch 2、Rainbow Six Siege、Destiny 2、PUBG の間で正確な照準設定を転送します。',
     },

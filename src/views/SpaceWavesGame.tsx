@@ -1089,6 +1089,34 @@ export default function SpaceWavesGame() {
           {tr("How to Play Space Waves\n        ")}</h2>
         <p style={{ marginBottom: '1.25rem', color: '#9ca3af' }}>
           {tr("Space Waves is a rhythm-based geometry dodging game that tests your click timing and obstacle avoidance skills. Navigate your ship through increasingly difficult waves of barriers by clicking to change direction. This game is perfect for improving your click timing, patience, and visual processing speed under pressure.\n        ")}</p>
+
+        <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1.15rem', fontWeight: '700', margin: '1.5rem 0 0.5rem' }}>
+          {tr("Controls & Gameplay Mechanics")}
+        </h3>
+        <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.25rem', color: '#9ca3af' }}>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Hold to Ascend:")}</strong> {tr("Hold Left Click, Spacebar, or Up Arrow (or touch and hold on mobile) to angle your wave ship upward at a 45-degree trajectory.")}</li>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Release to Descend:")}</strong> {tr("Let go of the button to dive downward smoothly. Feathering rapid micro-clicks lets you fly straight through tight horizontal corridors.")}</li>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Avoid Barriers & Rotators:")}</strong> {tr("Touching neon walls, spike blocks, or spinning hazards resets your run from 0%. Stay focused on upcoming gaps rather than staring only at your ship.")}</li>
+        </ul>
+
+        <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1.15rem', fontWeight: '700', margin: '1.5rem 0 0.5rem' }}>
+          {tr("Pro Tips to Clear 100%")}
+        </h3>
+        <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.25rem', color: '#9ca3af' }}>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Look Ahead:")}</strong> {tr("Keep your eyes focused on the right side of the viewport so you can anticipate ceiling drops and tight wave tunnels early.")}</li>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Master Micro-Taps:")}</strong> {tr("Short, rhythmic taps keep your ship level in narrow passages instead of over-correcting into the top or bottom border.")}</li>
+          <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Practice in Shorter Sessions:")}</strong> {tr("If you struggle with rapid click timing, warm up on our Spacebar Counter or CPS Test before attempting harder Space Waves levels.")}</li>
+        </ul>
+
+        <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1.15rem', fontWeight: '700', margin: '1.5rem 0 0.5rem' }}>
+          {tr("Frequently Asked Questions")}
+        </h3>
+        <p style={{ marginBottom: '0.75rem', color: '#9ca3af' }}>
+          <strong>{tr("Is Space Waves free to play in the browser?")}</strong> {tr("Yes, Space Waves runs 100% free in any modern desktop or mobile browser with zero downloads or sign-ups required.")}
+        </p>
+        <p style={{ marginBottom: '0.75rem', color: '#9ca3af' }}>
+          <strong>{tr("What skills does Space Waves improve?")}</strong> {tr("Regular practice sharpens reaction speed, click-release rhythm, peripheral vision, and hand-eye coordination for rhythm and FPS games.")}
+        </p>
       </section>
     </article>
       </div>

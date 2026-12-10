@@ -1933,9 +1933,7 @@ const BreadcrumbSchema = Object.freeze({
 // SEO ARTICLE
 // ─────────────────────────────────────────────────────────────────────────────
 
-const ArticleSection = lazy(() =>
-  Promise.resolve({
-    default: memo(function ArticleSection() {
+const ArticleSection = memo(function ArticleSection() {
   const { tr } = usePageI18n(pageDict);
       const h2Style: CSSProperties = {
         color: 'var(--neon-green, #00ff88)',
@@ -2087,9 +2085,7 @@ const ArticleSection = lazy(() =>
             {tr("Keep your peripherals in pristine condition with FixedAim&apos;s full-size Key Visualizer. Test individual switches, verify multi-key rollover (NKRO), explore our 100+ shortcuts database, and diagnose hardware chatter before jumping into competitive ranked gaming or professional typing workflows.\n          ")}</p>
         </article>
       );
-    }),
-  })
-);
+    });
 
 // ─────────────────────────────────────────────────────────────────────────────
 // MAIN PAGE COMPONENT
@@ -2233,12 +2229,7 @@ export default function KeyVisualizerPage() {
 
         {/* Article section */}
         <KeyVisualizerErrorBoundary label="Article section">
-          <Suspense fallback={
-            <div aria-label={tr("Loading article content")} style={{ color: 'var(--text-muted)', padding: '2rem', textAlign: 'center' }}>
-              {tr("Loading…\n            ")}</div>
-          }>
-            <ArticleSection />
-          </Suspense>
+          <ArticleSection />
         </KeyVisualizerErrorBoundary>
 
         {/* Keyboard Discover Card */}

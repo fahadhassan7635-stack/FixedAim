@@ -1433,16 +1433,7 @@ export default function SpacebarPage() {
         </section>
 
         {/* ── SEO Article ── */}
-        <Suspense fallback={
-          <div style={{
-            background: 'var(--bg-card)', border: '1px solid var(--border)',
-            borderRadius: '16px', padding: '2rem',
-            textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.9rem',
-          }}>
-            {tr("Loading…\n          ")}</div>
-        }>
-          <SpacebarArticleContent />
-        </Suspense>
+        <SpacebarArticleContent />
 
       </main>
     </>
