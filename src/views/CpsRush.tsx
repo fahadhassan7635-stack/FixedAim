@@ -720,7 +720,6 @@ export default function CpsRush() {
   // ─────────────────────────────────────────────────────────────────────────
   return (
     <>
-      <SEOHead />
       <div style={{ width: '100%', color: '#ffffff' }}>
         <div style={{ maxWidth: '840px', margin: '0 auto', paddingBottom: '4rem', paddingLeft: '1rem', paddingRight: '1rem' }}>
 

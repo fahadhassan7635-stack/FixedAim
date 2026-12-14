@@ -902,34 +902,6 @@ export default function F1ReactionTimePage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Aim & Reaction', item: 'https://fixedaim.com/aim' },
-              { '@type': 'ListItem', position: 3, name: 'F1 Reaction Test', item: 'https://fixedaim.com/f1-reaction' },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'SoftwareApplication',
-            name: 'F1 Reaction Test - Formula 1 Race Start Simulator',
-            operatingSystem: 'Any',
-            applicationCategory: 'GameApplication',
-            url: 'https://fixedaim.com/f1-reaction',
-            description: 'Simulate an authentic F1 lights-out race start. Measure your reaction time in milliseconds like a real Formula 1 driver.',
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'FAQPage',
             mainEntity: FAQ_ITEMS.map((f) => ({
               '@type': 'Question',

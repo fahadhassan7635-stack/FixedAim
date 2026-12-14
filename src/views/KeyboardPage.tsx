@@ -17,19 +17,6 @@ export default function KeyboardPage() {
   const { t, localeHref } = useLang();
   return (
     <div style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem 1.5rem' }}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Keyboard Tools', item: 'https://fixedaim.com/keyboard' },
-            ],
-          }),
-        }}
-      />
       <style>{`
   @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap');
     .cod-hub-card {

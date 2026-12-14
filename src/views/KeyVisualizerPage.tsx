@@ -2093,7 +2093,6 @@ const ArticleSection = memo(function ArticleSection() {
 
 export default function KeyVisualizerPage() {
   const { tr } = usePageI18n(pageDict);
-  useDocumentMeta();
 
   const [sound, setSound]   = useState<SoundSettings>({ enabled: true, volume: 0.5 });
   const [repeat, setRepeat] = useState<RepeatSettings>({ blockRepeats: false });

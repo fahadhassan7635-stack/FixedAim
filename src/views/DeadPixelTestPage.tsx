@@ -522,33 +522,12 @@ export default function DeadPixelTestPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': 'WebApplication',
-                name: 'Dead Pixel Test Online',
-                url: SITE_URL,
-                applicationCategory: 'UtilityApplication',
-                operatingSystem: 'Any',
-                offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-                description: 'Free online dead pixel test. Spot stuck, hot, and dead pixels with solid color screens, subpixel checks, and interactive stuck pixel fixer.',
-              },
-              {
-                '@type': 'BreadcrumbList',
-                itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-                  { '@type': 'ListItem', position: 2, name: 'Benchmark', item: 'https://fixedaim.com/benchmark' },
-                  { '@type': 'ListItem', position: 3, name: 'Dead Pixel Test', item: SITE_URL },
-                ],
-              },
-              {
-                '@type': 'FAQPage',
-                mainEntity: FAQS.map((f) => ({
-                  '@type': 'Question',
-                  name: f.q,
-                  acceptedAnswer: { '@type': 'Answer', text: f.a },
-                })),
-              },
-            ],
+            '@type': 'FAQPage',
+            mainEntity: FAQS.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
           }),
         }}
       />

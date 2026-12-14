@@ -499,34 +499,12 @@ export default function SpeakerTestPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': 'WebApplication',
-                name: 'Speaker Test Online',
-                url: SITE_URL,
-                applicationCategory: 'MultimediaApplication',
-                operatingSystem: 'Any',
-                browserRequirements: 'Requires a browser with Web Audio API support',
-                offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-                description: 'Free online speaker test for left and right channels, bass, frequency sweep, noise, stereo pan and phase.',
-              },
-              {
-                '@type': 'BreadcrumbList',
-                itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-                  { '@type': 'ListItem', position: 2, name: 'Benchmark', item: 'https://fixedaim.com/benchmark' },
-                  { '@type': 'ListItem', position: 3, name: 'Speaker Test', item: SITE_URL },
-                ],
-              },
-              {
-                '@type': 'FAQPage',
-                mainEntity: FAQS.map((f) => ({
-                  '@type': 'Question',
-                  name: f.q,
-                  acceptedAnswer: { '@type': 'Answer', text: f.a },
-                })),
-              },
-            ],
+            '@type': 'FAQPage',
+            mainEntity: FAQS.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
           }),
         }}
       />

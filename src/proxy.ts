@@ -3,6 +3,15 @@ import type { NextRequest } from 'next/server';
 
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
+  const host = (req.headers.get('host') || '').toLowerCase();
+  const isVercelPreview = host.endsWith('.vercel.app');
+
+  const withRobotsHeader = (res: NextResponse) => {
+    if (isVercelPreview) {
+      res.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    }
+    return res;
+  };
 
   // Skip Next internals, API routes, and static files with extensions
   if (
@@ -10,7 +19,7 @@ export function proxy(req: NextRequest) {
     pathname.startsWith('/api') ||
     /\.[a-zA-Z0-9]+$/.test(pathname)
   ) {
-    return NextResponse.next();
+    return withRobotsHeader(NextResponse.next());
   }
 
   const parts = pathname.split('/');
@@ -21,10 +30,10 @@ export function proxy(req: NextRequest) {
     const rest = '/' + parts.slice(2).join('/');
     const url = req.nextUrl.clone();
     url.pathname = rest === '' ? '/' : rest;
-    return NextResponse.redirect(url, 301);
+    return withRobotsHeader(NextResponse.redirect(url, 301));
   }
 
-  return NextResponse.next();
+  return withRobotsHeader(NextResponse.next());
 }
 
 export const config = {

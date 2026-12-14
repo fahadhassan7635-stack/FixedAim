@@ -626,33 +626,12 @@ export default function HzTestPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': 'WebApplication',
-                name: 'Page Speed & Screen Refresh Rate (Hz) Test',
-                url: SITE_URL,
-                applicationCategory: 'UtilitiesApplication',
-                operatingSystem: 'Any',
-                offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-                description: 'Free online page speed test and screen refresh rate (Hz) test by FixedAim. Check Core Web Vitals, FPS, input delay, reaction time and CPU speed instantly in your browser.',
-              },
-              {
-                '@type': 'BreadcrumbList',
-                itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-                  { '@type': 'ListItem', position: 2, name: 'Device Test', item: 'https://fixedaim.com/device' },
-                  { '@type': 'ListItem', position: 3, name: 'Hz & Speed Test', item: SITE_URL },
-                ],
-              },
-              {
-                '@type': 'FAQPage',
-                mainEntity: FAQS.map((f) => ({
-                  '@type': 'Question',
-                  name: f.q,
-                  acceptedAnswer: { '@type': 'Answer', text: f.a },
-                })),
-              },
-            ],
+            '@type': 'FAQPage',
+            mainEntity: FAQS.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
           }),
         }}
       />

@@ -1162,36 +1162,6 @@ export default function InternetSpeedPage() {
 
   return (
     <div ref={containerRef} style={{ maxWidth: '920px', margin: '0 auto', padding: '1.5rem 1rem 4rem', color: 'var(--text-primary)' }}>
-      {/* Schemas */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Benchmark', item: 'https://fixedaim.com/benchmark' },
-              { '@type': 'ListItem', position: 3, name: 'Internet Speed Test', item: SITE_URL },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'WebApplication',
-            name: 'FixedAim Internet Speed Test',
-            applicationCategory: 'UtilitiesApplication',
-            operatingSystem: 'Any',
-            url: SITE_URL,
-            description: 'Free internet speed test by FixedAim: measure your download speed, upload speed, ping, jitter and packet loss in seconds.',
-          }),
-        }}
-      />
-
       {/* Embedded CSS for Exact Original Features */}
       <style dangerouslySetInnerHTML={{ __html: `
         :root {

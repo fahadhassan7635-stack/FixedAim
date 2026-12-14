@@ -476,26 +476,25 @@ const FaqSection = memo(() => {
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000000" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><polyline points="6 9 12 15 18 9"></polyline></svg>
                 )}
               </button>
-              {isOpen && (
-                <div
-                  id={`faq-answer-${i}`}
-                  role="region"
-                  aria-labelledby={`faq-question-${i}`}
-                  style={{ padding: '16px 20px 18px', backgroundColor: '#FFFFFF' }}
+              <div
+                id={`faq-answer-${i}`}
+                role="region"
+                aria-labelledby={`faq-question-${i}`}
+                hidden={!isOpen}
+                style={{ display: isOpen ? 'block' : 'none', padding: '16px 20px 18px', backgroundColor: '#FFFFFF' }}
+              >
+                <p
+                  style={{
+                    color: '#2D3436',
+                    fontSize: '0.96rem',
+                    lineHeight: '1.7',
+                    margin: 0,
+                    fontWeight: 500,
+                  }}
                 >
-                  <p
-                    style={{
-                      color: '#2D3436',
-                      fontSize: '0.96rem',
-                      lineHeight: '1.7',
-                      margin: 0,
-                      fontWeight: 500,
-                    }}
-                  >
-                    {tr(faq.a)}
-                  </p>
-                </div>
-              )}
+                  {tr(faq.a)}
+                </p>
+              </div>
             </div>
           );
         })}

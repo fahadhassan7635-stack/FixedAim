@@ -795,7 +795,6 @@ export default function SpaceWavesGame() {
 
   return (
     <>
-      <SEOHead />
       <div className="relative flex flex-col items-center">
         <style>{`
           @keyframes countdownPop {

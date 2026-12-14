@@ -280,34 +280,6 @@ export default function DoubleClickPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fixedaim.com/' },
-              { '@type': 'ListItem', position: 2, name: 'Mouse', item: 'https://fixedaim.com/mouse' },
-              { '@type': 'ListItem', position: 3, name: 'Double Click Test', item: 'https://fixedaim.com/double-click' },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'SoftwareApplication',
-            name: 'Mouse Double Click Test - Detect Switch Chatter',
-            operatingSystem: 'Any',
-            applicationCategory: 'UtilityApplication',
-            url: 'https://fixedaim.com/double-click',
-            description: 'Test your mouse switches for accidental double-clicking defects. Detect faulty microswitches in real time and verify debounce timings with live diagnostics.',
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'FAQPage',
             mainEntity: FAQ_ITEMS.map((f) => ({
               '@type': 'Question',
