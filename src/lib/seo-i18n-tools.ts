@@ -92,7 +92,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'CPSテスト - 無料クリック速度測定ツール | FixedAim',
-      description: '1秒あたりのクリック数（CPS）をオンラインで測定。Butterfly、Jitter、Drag Clickingに対応し、リアルタイムグラフとランク評価を表示。',
+      description: '1秒あたりのクリック数（CPS）をオンラインで測定。Butterfly、Jitter、Drag Clickingに対応し、リアルタイムグラフとランク評価を表示。リアルタイムのクリック テレメトリ、一貫性グラフ、e スポーツ グレードのハードウェア診断をブラウザで即座に表示します。',
     },
     id: {
       title: 'Tes CPS - Tes Kecepatan Klik Online Gratis | FixedAim',
@@ -108,7 +108,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: 'CPS 테스트 - 무료 온라인 클릭 속도 측정 | FixedAim',
-      description: '온라인에서 초당 클릭 수(CPS)를 측정하세요. Butterfly, Jitter, Drag Clicking을 지원하며 실시간 그래프와 랭크를 제공합니다.',
+      description: '온라인에서 초당 클릭 수(CPS)를 측정하세요. Butterfly, Jitter, Drag Clicking을 지원하며 실시간 그래프와 랭크를 제공합니다. 실시간 클릭 원격 분석, 일관성 그래프, e스포츠 등급 하드웨어 진단을 브라우저에서 즉시 확인하세요.',
     },
     it: {
       title: 'CPS Test - Test online gratuito della velocità dei clic | FixedAim',
@@ -123,7 +123,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'CPS Test - 免费在线点击速度测试 | FixedAim',
       description:
-        '在线测试您的 CPS（每秒点击次数）。通过自定义计时器、实时分析图表和排名掌握左键单击、蝴蝶、抖动和 Drag Clicking。',
+        '在线测试您的 CPS（每秒点击次数）。通过自定义计时器、实时分析图表和排名掌握左键单击、蝴蝶、抖动和 Drag Clicking。在浏览器中立即查看实时点击遥测、一致性图表和电子竞技级硬件诊断。测量毫秒响应，及早检测硬件故障，并免费在线测试您的游戏鼠标性能。',
     },
     hi: {
       title: 'CPS Test - नि:शुल्क क्लिक स्पीड टेस्ट ऑनलाइन | FixedAim',
@@ -154,7 +154,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'タイピング速度テスト - 無料WPM測定オンライン | FixedAim',
-      description: '無料のWPMテストで正確なタイピング速度を測定。アカウント登録不要で正確率やスピードをリアルタイムに分析。',
+      description: '無料のWPMテストで正確なタイピング速度を測定。アカウント登録不要で正確率やスピードをリアルタイムに分析。ソフトウェアをインストールせずに、ミリ秒単位の即時フィードバック、キーごとの精度メトリクス、完全なブラウザベースのハードウェア診断を取得します。',
     },
     id: {
       title: 'Tes Kecepatan Mengetik - Tes WPM Online Gratis | FixedAim',
@@ -166,11 +166,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار سرعة الكتابة WPM مجاني أونلاين | FixedAim',
-      description: 'اختبر سرعة الكتابة (WPM) والدقة مجاناً أونلاين مع مؤقتات متعددة وإحصائيات فورية بدون تسجيل.',
+      description: 'اختبر سرعة الكتابة (WPM) والدقة مجاناً أونلاين مع مؤقتات متعددة وإحصائيات فورية بدون تسجيل. مقاييس ضغط المفاتيح في الوقت الفعلي بدون تثبيت.',
     },
     ko: {
       title: '타자 속도 테스트 - 무료 온라인 WPM 측정 | FixedAim',
-      description: '무료 WPM 테스트로 정확한 분당 타자 속도를 확인하세요. 가입 없이 정확도와 속도를 측정하고 실력을 향상시키세요.',
+      description: '무료 WPM 테스트로 정확한 분당 타자 속도를 확인하세요. 가입 없이 정확도와 속도를 측정하고 실력을 향상시키세요. 소프트웨어를 설치하지 않고도 즉각적인 밀리초 피드백, 키별 정확도 지표 및 전체 브라우저 기반 하드웨어 진단을 얻을 수 있습니다.',
     },
     it: {
       title: 'Test di velocità di digitazione - Test gratuito WPM online | FixedAim',
@@ -185,7 +185,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '打字速度测试 - 免费 WPM 在线测试 | FixedAim',
       description:
-        '通过我们的免费 WPM 测试找出您的真实打字速度（以每分钟字数为单位）。无需帐户。跟踪准确性、速度并立即提高您的打字技巧。',
+        '通过我们的免费 WPM 测试找出您的真实打字速度（以每分钟字数为单位）。无需帐户。跟踪准确性、速度并立即提高您的打字技巧。无需安装软件即可获得即时毫秒反馈、每个按键的准确性指标以及基于浏览器的完整硬件诊断。非常适合机械键盘、竞技 FPS 玩家和寻求准确浏览器诊断的快速打字员。',
     },
     hi: {
       title: 'टाइपिंग स्पीड टेस्ट - मुफ़्त WPM टेस्ट ऑनलाइन | FixedAim',
@@ -204,7 +204,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Teste de Tempo de Reação - Teste de Reflexos | FixedAim',
-      description: 'Quão rápidos são seus reflexos? Meça seu tempo de reação em milissegundos, veja sua média e compare com a média humana.',
+      description: 'Quão rápidos são seus reflexos? Meça seu tempo de reação em milissegundos, veja sua média e compare com a média humana. Treine a memória muscular FPS com precisão.',
     },
     de: {
       title: 'Reaktionszeittest - Menschlicher Reflex-Test Online | FixedAim',
@@ -216,7 +216,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: '反応速度テスト - 反射神経スピード測定 | FixedAim',
-      description: 'あなたの反射神経の速さは？ミリ秒単位で反応時間を測定し、複数回の平均スコアを人間の平均値と比較しましょう。',
+      description: 'あなたの反射神経の速さは？ミリ秒単位で反応時間を測定し、複数回の平均スコアを人間の平均値と比較しましょう。カスタマイズ可能なターゲット、ミリ秒単位の高精度トラッキング、インスタント セッション分析により、信頼性の高い FPS マッスル メモリーを構築します。',
     },
     id: {
       title: 'Tes Waktu Reaksi - Uji Kecepatan Refleks Manusia | FixedAim',
@@ -228,11 +228,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار وقت رد الفعل - قياس سرعة الاستجابة | FixedAim',
-      description: 'ما مدى سرعة ردود أفعالك؟ قس وقت رد فعلك بالمللي ثانية عبر عدة محاولات وقارن متوسطك بالمعدل البشري.',
+      description: 'ما مدى سرعة ردود أفعالك؟ قس وقت رد فعلك بالمللي ثانية عبر عدة محاولات وقارن متوسطك بالمعدل البشري. تدريب ذاكرة العضلات FPS بدقة مللي ثانية.',
     },
     ko: {
       title: '반응 속도 테스트 - 반사 신경 속도 측정 | FixedAim',
-      description: '당신의 반사 신경은 얼마나 빠를까요? 밀리초 단위로 반응 시간을 측정하고 여러 시도의 평균을 인간 평균과 비교하세요.',
+      description: '당신의 반사 신경은 얼마나 빠를까요? 밀리초 단위로 반응 시간을 측정하고 여러 시도의 평균을 인간 평균과 비교하세요. 사용자 정의 가능한 목표, 밀리초 단위의 정밀 추적 및 즉각적인 세션 분석을 통해 안정적인 FPS 머슬 메모리를 구축하세요.',
     },
     it: {
       title: 'Test del tempo di reazione - Test della velocità dei riflessi umani | FixedAim',
@@ -247,7 +247,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '反应时间测试-人体反应速度测试| FixedAim',
       description:
-        '你的反应速度有多快？以毫秒为单位测量您的反应时间，多次尝试的平均值，并查看您与人类平均水平的比较。',
+        '你的反应速度有多快？以毫秒为单位测量您的反应时间，多次尝试的平均值，并查看您与人类平均水平的比较。通过可自定义的难度模式、毫秒精度指标和即时浏览器性能，锐化十字准线位置、滑动速度和目标跟踪。优化灵敏度，比较反应百分位数，并在浏览器中每天练习，无需下载。',
     },
     hi: {
       title: 'रिएक्शन टाइम टेस्ट - ह्यूमन रिफ्लेक्स स्पीड टेस्ट | FixedAim',
@@ -278,7 +278,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'エイムトレーナー - 無料ブラウザFPSエイム練習 | FixedAim',
-      description: 'ダウンロード不要でブラウザ上でFPSエイムを練習。Easy・Medium・Hard・Flickモードで命中率とコンボ、自己ベストを記録。',
+      description: 'ダウンロード不要でブラウザ上でFPSエイムを練習。Easy・Medium・Hard・Flickモードで命中率とコンボ、自己ベストを記録。カスタマイズ可能なターゲット、ミリ秒単位の高精度トラッキング、インスタント セッション分析により、信頼性の高い FPS マッスル メモリーを構築します。',
     },
     id: {
       title: 'Aim Trainer - Latihan Aim FPS Gratis di Browser | FixedAim',
@@ -294,7 +294,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: '에임 트레이너 - 무료 브라우저 FPS 에임 연습 | FixedAim',
-      description: '다운로드 없이 브라우저에서 FPS 에임을 연마하세요. 쉬움, 보통, 어려움, Flick 모드로 정확도와 개인 기록을 즉시 확인하세요.',
+      description: '다운로드 없이 브라우저에서 FPS 에임을 연마하세요. 쉬움, 보통, 어려움, Flick 모드로 정확도와 개인 기록을 즉시 확인하세요. 사용자 정의 가능한 목표, 밀리초 단위의 정밀 추적 및 즉각적인 세션 분석을 통해 안정적인 FPS 머슬 메모리를 구축하세요.',
     },
     it: {
       title: 'Aim Trainer - Browser gratuito FPS Pratica di mira | FixedAim',
@@ -309,7 +309,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'Aim Trainer - 免费浏览器 FPS 瞄准练习 | FixedAim',
       description:
-        '在浏览器中提高您的 FPS 目标 - 无需下载。选择简单、中等、困难或轻拂模式。即时跟踪准确性、连击和个人记录。',
+        '在浏览器中提高您的 FPS 目标 - 无需下载。选择简单、中等、困难或轻拂模式。即时跟踪准确性、连击和个人记录。通过可定制的目标、毫秒级精确跟踪和即时会话分析来构建可靠的 FPS 肌肉记忆。优化灵敏度，比较反应百分位数，并在浏览器中每天练习，无需下载。',
     },
     hi: {
       title: 'Aim Trainer - मुफ़्त ब्राउज़र FPS लक्ष्य अभ्यास | FixedAim',
@@ -340,7 +340,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: '3Dエイムトレーナー - 無料ブラウザ3D FPS練習 | FixedAim',
-      description: '本格的な3D空間のFPS環境でフリック、トラッキング、精密射撃を練習。Valorant、CS2、Apexのエイム向上に最適。',
+      description: '本格的な3D空間のFPS環境でフリック、トラッキング、精密射撃を練習。Valorant、CS2、Apexのエイム向上に最適。カスタマイズ可能なターゲット、ミリ秒単位の高精度トラッキング、インスタント セッション分析により、信頼性の高い FPS マッスル メモリーを構築します。',
     },
     id: {
       title: '3D Aim Trainer - Latihan Aim FPS 3D Gratis Online | FixedAim',
@@ -356,7 +356,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: '3D 에임 트레이너 - 무료 브라우저 3D FPS 연습 | FixedAim',
-      description: '실제 3D 공간 FPS 환경에서 플리킹, 트래킹, 정밀 조준을 연습하세요. 다운로드 없이 Valorant, CS2, Apex 에임을 향상시키세요.',
+      description: '실제 3D 공간 FPS 환경에서 플리킹, 트래킹, 정밀 조준을 연습하세요. 다운로드 없이 Valorant, CS2, Apex 에임을 향상시키세요. 사용자 정의 가능한 목표, 밀리초 단위의 정밀 추적 및 즉각적인 세션 분석을 통해 안정적인 FPS 머슬 메모리를 구축하세요.',
     },
     it: {
       title: '3D Aim Trainer - Browser gratuito FPS Pratica di mira | FixedAim',
@@ -371,7 +371,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '3D Aim Trainer - 免费浏览器 FPS 瞄准练习 | FixedAim',
       description:
-        '在真实的 3D 空间 FPS 环境中在线练习轻弹、跟踪和目标精度。零下载，提升您在 Valorant、CS2 和 Apex 中的目标。',
+        '在真实的 3D 空间 FPS 环境中在线练习轻弹、跟踪和目标精度。零下载，提升您在 Valorant、CS2 和 Apex 中的目标。通过可定制的目标、毫秒级精确跟踪和即时会话分析来构建可靠的 FPS 肌肉记忆。优化灵敏度，比较反应百分位数，并在浏览器中每天练习，无需下载。',
     },
     hi: {
       title: '3D Aim Trainer - मुफ़्त ब्राउज़र FPS लक्ष्य अभ्यास | FixedAim',
@@ -402,7 +402,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'キービジュアライザー - リアルタイムキー入力表示 | FixedAim',
-      description: 'フル104キー配列・テンキー・矢印キーの打鍵をリアルタイム表示。配信者やタイピスト、NKROテストに最適。',
+      description: 'フル104キー配列・テンキー・矢印キーの打鍵をリアルタイム表示。配信者やタイピスト、NKROテストに最適。ソフトウェアをインストールせずに、ミリ秒単位の即時フィードバック、キーごとの精度メトリクス、完全なブラウザベースのハードウェア診断を取得します。',
     },
     id: {
       title: 'Visualisasi Tombol - Tampilan Keyboard Langsung | FixedAim',
@@ -414,11 +414,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'عارض المفاتيح - عرض ضغطات لوحة المفاتيح مباشرة | FixedAim',
-      description: 'شاهد كل ضغطة مفتاح في الوقت الفعلي على لوحة مفاتيح كاملة من 104 مفاتيح. مثالي للبث المباشر واختبار NKRO.',
+      description: 'شاهد كل ضغطة مفتاح في الوقت الفعلي على لوحة مفاتيح كاملة من 104 مفاتيح. مثالي للبث المباشر واختبار NKRO. مقاييس ضغط المفاتيح في الوقت الفعلي بدون تثبيت.',
     },
     ko: {
       title: '키 비주얼라이저 - 실시간 키보드 입력 표시 | FixedAim',
-      description: '104키 풀배열 키보드와 숫자패드 입력을 실시간으로 시각화합니다. 스트리머와 NKRO 테스트에 완벽합니다.',
+      description: '104키 풀배열 키보드와 숫자패드 입력을 실시간으로 시각화합니다. 스트리머와 NKRO 테스트에 완벽합니다. 소프트웨어를 설치하지 않고도 즉각적인 밀리초 피드백, 키별 정확도 지표 및 전체 브라우저 기반 하드웨어 진단을 얻을 수 있습니다.',
     },
     it: {
       title: 'Visualizzatore tasti - Visualizzazione in tempo reale della sequenza di tasti | FixedAim',
@@ -433,7 +433,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'Key Visualizer - 在线实时按键显示 | FixedAim',
       description:
-        '使用完整的 104 键键盘、数字键盘和箭头键实时查看可视化的每次击键。非常适合主播、打字员和键盘爱好者。',
+        '使用完整的 104 键键盘、数字键盘和箭头键实时查看可视化的每次击键。非常适合主播、打字员和键盘爱好者。无需安装软件即可获得即时毫秒反馈、每个按键的准确性指标以及基于浏览器的完整硬件诊断。非常适合机械键盘、竞技 FPS 玩家和寻求准确浏览器诊断的快速打字员。',
     },
     hi: {
       title: 'मुख्य विज़ुअलाइज़र - लाइव कीस्ट्रोक डिस्प्ले ऑनलाइन | FixedAim',
@@ -452,7 +452,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Contador de Barra de Espaço - Teste de Velocidade | FixedAim',
-      description: 'Teste sua velocidade na barra de espaço online. Domine butterfly e jitter tapping para Minecraft, jogos de ritmo e FPS.',
+      description: 'Teste sua velocidade na barra de espaço online. Domine butterfly e jitter tapping para Minecraft, jogos de ritmo e FPS. Métricas de pressionamento de tecla em tempo.',
     },
     de: {
       title: 'Leertasten-Zähler - Kostenloser Spacebar Speed Test | FixedAim',
@@ -464,7 +464,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'スペースバー連打カウンター - 無料連打速度テスト | FixedAim',
-      description: 'スペースバーの連打速度をオンライン測定。Minecraftや音ゲー、FPS向けのバタフライ・ジッター連打をトレーニング。',
+      description: 'スペースバーの連打速度をオンライン測定。Minecraftや音ゲー、FPS向けのバタフライ・ジッター連打をトレーニング。ソフトウェアをインストールせずに、ミリ秒単位の即時フィードバック、キーごとの精度メトリクス、完全なブラウザベースのハードウェア診断を取得します。',
     },
     id: {
       title: 'Penghitung Spasi - Tes Kecepatan Spacebar Online | FixedAim',
@@ -472,15 +472,15 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ru: {
       title: 'Счётчик Пробела - Бесплатный Тест Скорости Пробела | FixedAim',
-      description: 'Проверьте скорость нажатия пробела онлайн. Тренируйте баттерфляй и джиттер для Minecraft, ритм-игр и FPS.',
+      description: 'Проверьте скорость нажатия пробела онлайн. Тренируйте баттерфляй и джиттер для Minecraft, ритм-игр и FPS. Показатели нажатия клавиш в реальном времени без установки.',
     },
     ar: {
       title: 'عداد زر المسافة - اختبار سرعة Spacebar مجاناً | FixedAim',
-      description: 'اختبر سرعة الضغط على زر المسافة أونلاين. تدرّب على Butterfly و Jitter لألعاب Minecraft وألعاب الإيقاع و FPS.',
+      description: 'اختبر سرعة الضغط على زر المسافة أونلاين. تدرّب على Butterfly و Jitter لألعاب Minecraft وألعاب الإيقاع و FPS. مقاييس ضغط المفاتيح في الوقت الفعلي بدون تثبيت.',
     },
     ko: {
       title: '스페이스바 카운터 - 무료 스페이스바 속도 테스트 | FixedAim',
-      description: '온라인에서 스페이스바 연타 속도를 측정하세요. 마인크래프트, 리듬 게임, FPS를 위한 버터플라이 및 지터 연타를 연습하세요.',
+      description: '온라인에서 스페이스바 연타 속도를 측정하세요. 마인크래프트, 리듬 게임, FPS를 위한 버터플라이 및 지터 연타를 연습하세요. 소프트웨어를 설치하지 않고도 즉각적인 밀리초 피드백, 키별 정확도 지표 및 전체 브라우저 기반 하드웨어 진단을 얻을 수 있습니다.',
     },
     it: {
       title: 'Contatore barra spaziatrice: test online gratuito della velocità della barra spaziatrice | FixedAim',
@@ -495,7 +495,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '空格键计数器 - 免费在线空格键速度测试 | FixedAim',
       description:
-        '在线测试你的空格键速度。掌握蝴蝶空格键敲击、空格键上的抖动点击计数器，并进行 Minecraft、节奏游戏和 FPS 的训练。',
+        '在线测试你的空格键速度。掌握蝴蝶空格键敲击、空格键上的抖动点击计数器，并进行 Minecraft、节奏游戏和 FPS 的训练。无需安装软件即可获得即时毫秒反馈、每个按键的准确性指标以及基于浏览器的完整硬件诊断。非常适合机械键盘、竞技 FPS 玩家和寻求准确浏览器诊断的快速打字员。',
     },
     hi: {
       title: 'स्पेसबार काउंटर - निःशुल्क स्पेसबार स्पीड टेस्ट ऑनलाइन | FixedAim',
@@ -526,7 +526,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'マウスチャタリングテスト - ダブルクリック故障診断 | FixedAim',
-      description: 'マウスのスイッチに意図しないダブルクリック（チャタリング）が発生していないかリアルタイム診断。デバウンス間隔も検証可能。',
+      description: 'マウスのスイッチに意図しないダブルクリック（チャタリング）が発生していないかリアルタイム診断。デバウンス間隔も検証可能。リアルタイムのクリック テレメトリ、一貫性グラフ、e スポーツ グレードのハードウェア診断をブラウザで即座に表示します。',
     },
     id: {
       title: 'Tes Double Click Mouse - Deteksi Kerusakan Switch | FixedAim',
@@ -538,11 +538,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار النقر المزدوج للفأرة - كشف أعطال السويتش | FixedAim',
-      description: 'افحص أزرار الفأرة لاكتشاف النقر المزدوج العرضي (Switch Chatter) وفحص أزمنة Debounce بتشخيص مباشر.',
+      description: 'افحص أزرار الفأرة لاكتشاف النقر المزدوج العرضي (Switch Chatter) وفحص أزمنة Debounce بتشخيص مباشر. القياس الفوري للماوس في الوقت الفعلي بدون أي تنزيلات.',
     },
     ko: {
       title: '마우스 더블클릭 테스트 - 스위치 채터링 진단 | FixedAim',
-      description: '마우스 스위치의 의도치 않은 더블클릭 불량을 실시간으로 확인하세요. 마이크로스위치 결함과 디바운스 간격을 정밀 진단합니다.',
+      description: '마우스 스위치의 의도치 않은 더블클릭 불량을 실시간으로 확인하세요. 마이크로스위치 결함과 디바운스 간격을 정밀 진단합니다. 실시간 클릭 원격 분석, 일관성 그래프, e스포츠 등급 하드웨어 진단을 브라우저에서 즉시 확인하세요.',
     },
     it: {
       title: 'Test del doppio clic del mouse: rileva le vibrazioni dell\'interruttore | FixedAim',
@@ -557,7 +557,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '鼠标双击测试 - 检测开关颤动 | FixedAim',
       description:
-        '测试鼠标开关是否存在意外的双击缺陷。实时检测有故障的微动开关，并通过实时诊断验证去抖时序。',
+        '测试鼠标开关是否存在意外的双击缺陷。实时检测有故障的微动开关，并通过实时诊断验证去抖时序。通过实时遥测图表、即时个人最佳跟踪和零下载来分析开关反跳时序、轮询稳定性和点击一致性。测量毫秒响应，及早检测硬件故障，并免费在线测试您的游戏鼠标性能。',
     },
     hi: {
       title: 'माउस डबल क्लिक टेस्ट - स्विच चैटर का पता लगाएं | FixedAim',
@@ -572,23 +572,23 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     es: {
       title: 'Test de Velocidad de Scroll - Rueda del Ratón | FixedAim',
-      description: 'Mide qué tan rápido desplaza la rueda de tu ratón. Comprueba líneas por segundo y evalúa el rendimiento de tu scroll.',
+      description: 'Mide qué tan rápido desplaza la rueda de tu ratón. Comprueba líneas por segundo y evalúa el rendimiento de tu scroll. Telemetría instantánea del mouse en tiempo.',
     },
     pt: {
       title: 'Teste de Velocidade de Scroll - Roda do Mouse | FixedAim',
-      description: 'Meça a velocidade da roda de rolagem do seu mouse. Verifique linhas por segundo e avalie o desempenho do scroll.',
+      description: 'Meça a velocidade da roda de rolagem do seu mouse. Verifique linhas por segundo e avalie o desempenho do scroll. Telemetria instantânea do mouse em tempo real com.',
     },
     de: {
       title: 'Scroll-Geschwindigkeitstest - Mausrad Tester Online | FixedAim',
-      description: 'Miss, wie schnell dein Mausrad scrollt. Prüfe Scroll-Zeilen pro Sekunde und teste die Präzision deines Mausrads.',
+      description: 'Miss, wie schnell dein Mausrad scrollt. Prüfe Scroll-Zeilen pro Sekunde und teste die Präzision deines Mausrads. Sofortige Echtzeit-Maustelemetrie ohne Downloads.',
     },
     fr: {
       title: 'Test de Vitesse de Défilement - Molette de Souris | FixedAim',
-      description: 'Mesurez la vitesse de défilement de votre molette de souris. Vérifiez les lignes par seconde et testez sa réactivité.',
+      description: 'Mesurez la vitesse de défilement de votre molette de souris. Vérifiez les lignes par seconde et testez sa réactivité. Télémétrie instantanée de la souris en temps.',
     },
     ja: {
       title: 'スクロール速度テスト - マウスホイール計測 | FixedAim',
-      description: 'マウスホイールのスクロール速度を測定。1秒あたりのスクロール量やホイールの反応状態をチェックできます。',
+      description: 'マウスホイールのスクロール速度を測定。1秒あたりのスクロール量やホイールの反応状態をチェックできます。スイッチのデバウンス タイミング、ポーリングの安定性、およびクリックの一貫性をリアルタイム テレメトリ チャート、瞬時の自己ベスト追跡、ゼロ ダウンロードで分析します。',
     },
     id: {
       title: 'Tes Kecepatan Scroll - Penguji Roda Mouse | FixedAim',
@@ -596,15 +596,15 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ru: {
       title: 'Тест Скорости Скролла - Проверка Колесика Мыши | FixedAim',
-      description: 'Измерьте скорость прокрутки колесика мыши. Проверьте количество строк в секунду и оцените работу энкодера.',
+      description: 'Измерьте скорость прокрутки колесика мыши. Проверьте количество строк в секунду и оцените работу энкодера. Мгновенная телеметрия мыши в реальном времени без.',
     },
     ar: {
       title: 'اختبار سرعة التمرير - فحص عجلة الفأرة | FixedAim',
-      description: 'قس سرعة تمرير عجلة الفأرة لديك. تحقق من عدد الأسطر في الثانية وتأكد من كفاءة أداء عجلة الفأرة.',
+      description: 'قس سرعة تمرير عجلة الفأرة لديك. تحقق من عدد الأسطر في الثانية وتأكد من كفاءة أداء عجلة الفأرة. القياس الفوري للماوس في الوقت الفعلي بدون أي تنزيلات.',
     },
     ko: {
       title: '스크롤 속도 테스트 - 마우스 휠 속도 측정기 | FixedAim',
-      description: '마우스 휠의 스크롤 속도를 측정하세요. 초당 스크롤 라인 수와 휠 인코더 성능을 바로 확인할 수 있습니다.',
+      description: '마우스 휠의 스크롤 속도를 측정하세요. 초당 스크롤 라인 수와 휠 인코더 성능을 바로 확인할 수 있습니다. 실시간 원격 측정 차트, 즉각적인 개인 최고 기록 및 제로 다운로드를 통해 스위치 디바운스 타이밍, 폴링 안정성 및 클릭 일관성을 분석합니다.',
     },
     it: {
       title: 'Test della velocità di scorrimento: controllo della velocità della rotellina del mouse | FixedAim',
@@ -619,7 +619,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '滚动速度测试 - 鼠标滚轮速度检查器 | FixedAim',
       description:
-        '测量鼠标滚轮滚动的速度。检查每秒滚动行数并查看鼠标滚轮是否处于最佳状态。',
+        '测量鼠标滚轮滚动的速度。检查每秒滚动行数并查看鼠标滚轮是否处于最佳状态。通过实时遥测图表、即时个人最佳跟踪和零下载来分析开关反跳时序、轮询稳定性和点击一致性。测量毫秒响应，及早检测硬件故障，并免费在线测试您的游戏鼠标性能。',
     },
     hi: {
       title: 'स्क्रॉल स्पीड टेस्ट - माउस व्हील स्पीड चेकर | FixedAim',
@@ -638,35 +638,35 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Teste de Precisão do Mouse - Mira e Rastreador DPI | FixedAim',
-      description: 'Meça a precisão de rastreamento do mouse, tremor do cursor e eficiência de trajeto. Descubra seu DPI ideal online.',
+      description: 'Meça a precisão de rastreamento do mouse, tremor do cursor e eficiência de trajeto. Descubra seu DPI ideal online. Telemetria instantânea do mouse em tempo real com.',
     },
     de: {
       title: 'Maus-Genauigkeitstest - Aim-Präzision & DPI-Check | FixedAim',
-      description: 'Miss deine Maus-Tracking-Präzision, Cursor-Ruhigkeit und Pfadeffizienz. Finde deine ideale DPI-Einstellung online.',
+      description: 'Miss deine Maus-Tracking-Präzision, Cursor-Ruhigkeit und Pfadeffizienz. Finde deine ideale DPI-Einstellung online. Sofortige Echtzeit-Maustelemetrie ohne Downloads.',
     },
     fr: {
       title: 'Test de Précision Souris - Suivi de Visée et DPI | FixedAim',
-      description: 'Mesurez la précision de suivi de votre souris, la stabilité du curseur et trouvez votre DPI idéal en ligne.',
+      description: 'Mesurez la précision de suivi de votre souris, la stabilité du curseur et trouvez votre DPI idéal en ligne. Télémétrie instantanée de la souris en temps réel sans.',
     },
     ja: {
       title: 'マウス精度テスト - エイム正確性＆DPIチェック | FixedAim',
-      description: 'マウスのトラッキング精度、カーソルのブレ、移動効率を測定。最適なDPI設定を見つけてエイム安定性を高めましょう。',
+      description: 'マウスのトラッキング精度、カーソルのブレ、移動効率を測定。最適なDPI設定を見つけてエイム安定性を高めましょう。スイッチのデバウンス タイミング、ポーリングの安定性、およびクリックの一貫性をリアルタイム テレメトリ チャート、瞬時の自己ベスト追跡、ゼロ ダウンロードで分析します。',
     },
     id: {
       title: 'Tes Akurasi Mouse - Presisi Aim & Pelacak DPI | FixedAim',
-      description: 'Ukur presisi pelacakan mouse, kestabilan kursor, dan efisiensi jalur. Temukan pengaturan DPI ideal Anda secara online.',
+      description: 'Ukur presisi pelacakan mouse, kestabilan kursor, dan efisiensi jalur. Temukan pengaturan DPI ideal Anda secara online. Telemetri mouse real-time instan tanpa unduhan.',
     },
     ru: {
       title: 'Тест Точности Мыши - Контроль Курсора и DPI | FixedAim',
-      description: 'Измерьте точность ведения мыши, дрожание курсора и эффективность траектории. Подберите идеальный DPI онлайн.',
+      description: 'Измерьте точность ведения мыши, дрожание курсора и эффективность траектории. Подберите идеальный DPI онлайн. Мгновенная телеметрия мыши в реальном времени без.',
     },
     ar: {
       title: 'اختبار دقة الفأرة - تتبع التصويب و DPI | FixedAim',
-      description: 'قس دقة تتبع الفأرة وثبات المؤشر وكفاءة المسار. اكتشف إعداد DPI المثالي وارفع ثبات تصويبك أونلاين.',
+      description: 'قس دقة تتبع الفأرة وثبات المؤشر وكفاءة المسار. اكتشف إعداد DPI المثالي وارفع ثبات تصويبك أونلاين. القياس الفوري للماوس في الوقت الفعلي بدون أي تنزيلات.',
     },
     ko: {
       title: '마우스 정확도 테스트 - 에임 정밀도 및 DPI 측정 | FixedAim',
-      description: '마우스 트래킹 정밀도, 커서 떨림, 경로 효율성을 측정하세요. 이상적인 DPI 설정을 찾고 에임 일관성을 높이세요.',
+      description: '마우스 트래킹 정밀도, 커서 떨림, 경로 효율성을 측정하세요. 이상적인 DPI 설정을 찾고 에임 일관성을 높이세요. 실시간 클릭 원격 분석, 일관성 그래프, e스포츠 등급 하드웨어 진단을 브라우저에서 즉시 확인하세요.',
     },
     it: {
       title: 'Test di precisione del mouse: precisione di mira e tracker DPI | FixedAim',
@@ -681,7 +681,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '鼠标精度测试 - 瞄准精度和 DPI 跟踪器 | FixedAim',
       description:
-        '测量鼠标跟踪精度、光标颤动和路径效率。发现您理想的 DPI 设置并提高您在线游戏目标的一致性。',
+        '测量鼠标跟踪精度、光标颤动和路径效率。发现您理想的 DPI 设置并提高您在线游戏目标的一致性。通过实时遥测图表、即时个人最佳跟踪和零下载来分析开关反跳时序、轮询稳定性和点击一致性。测量毫秒响应，及早检测硬件故障，并免费在线测试您的游戏鼠标性能。',
     },
     hi: {
       title: 'माउस सटीकता परीक्षण - लक्ष्य परिशुद्धता और DPI ट्रैकर | FixedAim',
@@ -700,11 +700,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Teste de Precisão do Teclado - Reduza Erros | FixedAim',
-      description: 'Teste e melhore sua precisão de digitação gratuitamente. Acompanhe taxas de erro por tecla e elimine erros.',
+      description: 'Teste e melhore sua precisão de digitação gratuitamente. Acompanhe taxas de erro por tecla e elimine erros. Diagnóstico de navegador rápido e gratuito com.',
     },
     de: {
       title: 'Tastatur-Genauigkeitstest - Tippfehler Analysieren | FixedAim',
-      description: 'Teste und verbessere deine Tippgenauigkeit kostenlos. Erkenne Fehlerquoten pro Taste und reduziere Tippfehler gezielt.',
+      description: 'Teste und verbessere deine Tippgenauigkeit kostenlos. Erkenne Fehlerquoten pro Taste und reduziere Tippfehler gezielt. Schnelle, kostenlose Browserdiagnose mit.',
     },
     fr: {
       title: 'Test de Précision Clavier - Suivi des Erreurs | FixedAim',
@@ -712,11 +712,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'キーボード正確性テスト - タイプミス分析 | FixedAim',
-      description: '無料のキーボード正確性テストでタイピング精度を向上。キーごとのエラー率を把握してタイプミスを減らしましょう。',
+      description: '無料のキーボード正確性テストでタイピング精度を向上。キーごとのエラー率を把握してタイプミスを減らしましょう。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Tes Akurasi Keyboard - Kurangi Salah Ketik | FixedAim',
-      description: 'Uji dan tingkatkan presisi mengetik Anda dengan tes gratis ini. Lacak tingkat kesalahan per tombol dan kurangi typo.',
+      description: 'Uji dan tingkatkan presisi mengetik Anda dengan tes gratis ini. Lacak tingkat kesalahan per tombol dan kurangi typo. Diagnostik browser yang cepat dan gratis dengan.',
     },
     ru: {
       title: 'Тест Точности Клавиатуры - Анализ Опечаток | FixedAim',
@@ -724,11 +724,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار دقة لوحة المفاتيح - تقليل الأخطاء الإملائية | FixedAim',
-      description: 'اختبر وحسّن دقة الكتابة مجاناً. تتبع نسبة الأخطاء لكل مفتاح وتخلص من الأخطاء ببيانات دقيقة.',
+      description: 'اختبر وحسّن دقة الكتابة مجاناً. تتبع نسبة الأخطاء لكل مفتاح وتخلص من الأخطاء ببيانات دقيقة. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '키보드 정확도 테스트 - 오타 방지 및 오류 추적 | FixedAim',
-      description: '무료 키보드 정확도 테스트로 타이핑 정밀도를 높이세요. 키별 오류율을 추적해 오타를 효과적으로 줄일 수 있습니다.',
+      description: '무료 키보드 정확도 테스트로 타이핑 정밀도를 높이세요. 키별 오류율을 추적해 오타를 효과적으로 줄일 수 있습니다. 실시간 브라우저 분석, 명확한 벤치마크, 등록 필요 없이 속도, 정밀도, 하드웨어 응답성을 측정하세요.',
     },
     it: {
       title: 'Test di precisione della tastiera: interrompi errori di battitura e traccia errori | FixedAim',
@@ -743,7 +743,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '键盘准确性测试 - 停止拼写错误和跟踪错误 | FixedAim',
       description:
-        '使用我们的免费键盘精度测试来测试和提高您的键盘打字精度。跟踪每个键的错误率并通过可操作的数据消除拼写错误。',
+        '使用我们的免费键盘精度测试来测试和提高您的键盘打字精度。跟踪每个键的错误率并通过可操作的数据消除拼写错误。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'कीबोर्ड सटीकता परीक्षण - टाइपो को रोकें और त्रुटियों को ट्रैक करें | FixedAim',
@@ -762,11 +762,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Teste de Velocidade da Internet – Download, Upload e Ping | FixedAim',
-      description: 'Teste de velocidade grátis: meça download, upload, ping, jitter e perda de pacotes em segundos sem cadastro.',
+      description: 'Teste de velocidade grátis: meça download, upload, ping, jitter e perda de pacotes em segundos sem cadastro. Diagnóstico preciso do navegador com métricas de.',
     },
     de: {
       title: 'Internet Speed Test – Download, Upload & Ping Prüfen | FixedAim',
-      description: 'Kostenloser Internet-Speedtest: Miss Download, Upload, Ping, Jitter und Paketverlust in Sekunden ohne Anmeldung.',
+      description: 'Kostenloser Internet-Speedtest: Miss Download, Upload, Ping, Jitter und Paketverlust in Sekunden ohne Anmeldung. Präzise Browserdiagnose mit Live-Stabilitätsmetriken.',
     },
     fr: {
       title: 'Test de Débit Internet – Download, Upload et Ping | FixedAim',
@@ -774,23 +774,23 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'インターネット速度テスト – 下り・上り・Ping測定 | FixedAim',
-      description: '無料の回線速度テスト。ダウンロード、アップロード、Ping、Jitter、パケットロスを数秒で計測。登録不要。',
+      description: '無料の回線速度テスト。ダウンロード、アップロード、Ping、Jitter、パケットロスを数秒で計測。登録不要。ライブメトリクス、安定性グラフ、ゼロダウンロードを使用して、ブラウザベースの正確なハードウェアおよびネットワーク診断を実行します。',
     },
     id: {
       title: 'Tes Kecepatan Internet – Cek Download, Upload & Ping | FixedAim',
-      description: 'Tes kecepatan internet gratis — ukur download, upload, ping, jitter & packet loss dalam hitungan detik tanpa daftar.',
+      description: 'Tes kecepatan internet gratis — ukur download, upload, ping, jitter & packet loss dalam hitungan detik tanpa daftar. Diagnostik browser yang akurat dengan metrik.',
     },
     ru: {
       title: 'Тест Скорости Интернета – Скачивание, Отдача и Пинг | FixedAim',
-      description: 'Бесплатный спидтест: измерьте скорость загрузки, отдачи, пинг, джиттер и потерю пакетов за секунды без регистрации.',
+      description: 'Бесплатный спидтест: измерьте скорость загрузки, отдачи, пинг, джиттер и потерю пакетов за секунды без регистрации. Точная диагностика браузера с использованием.',
     },
     ar: {
       title: 'اختبار سرعة الإنترنت – فحص التحميل والرفع و Ping | FixedAim',
-      description: 'اختبار سرعة إنترنت مجاني — قس التحميل والرفع و Ping و Jitter وفقدان الحزم في ثوانٍ بدون تسجيل.',
+      description: 'اختبار سرعة إنترنت مجاني — قس التحميل والرفع و Ping و Jitter وفقدان الحزم في ثوانٍ بدون تسجيل. تشخيصات دقيقة للمتصفح باستخدام مقاييس الاستقرار المباشرة.',
     },
     ko: {
       title: '인터넷 속도 테스트 – 다운로드, 업로드 및 Ping 측정 | FixedAim',
-      description: '무료 인터넷 속도 측정기 — 다운로드, 업로드, Ping, Jitter, 패킷 손실을 가입 없이 몇 초 만에 확인하세요.',
+      description: '무료 인터넷 속도 측정기 — 다운로드, 업로드, Ping, Jitter, 패킷 손실을 가입 없이 몇 초 만에 확인하세요. 실시간 지표, 안정성 그래프, 다운로드 제로를 통해 정확한 브라우저 기반 하드웨어 및 네트워크 진단을 실행하세요.',
     },
     it: {
       title: 'Test velocità Internet: controlla download, caricamento e ping | FixedAim',
@@ -805,7 +805,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '互联网速度测试 – 检查下载、上传和 Ping | FixedAim',
       description:
-        '免费互联网速度测试 — 在几秒钟内测量下载、上传、ping、抖动和数据包丢失。无需注册。现在开始在 FixedAim 上进行速度测试。',
+        '免费互联网速度测试 — 在几秒钟内测量下载、上传、ping、抖动和数据包丢失。无需注册。现在开始在 FixedAim 上进行速度测试。通过实时指标、稳定性图表和零下载运行准确的基于浏览器的硬件和网络诊断。立即免费检测任何台式机、笔记本电脑或移动设备上的瓶颈、坏点或抖动。',
     },
     hi: {
       title: 'इंटरनेट स्पीड टेस्ट - डाउनलोड, अपलोड और पिंग की जांच करें | FixedAim',
@@ -836,7 +836,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'スピーカーテスト – 左右チャンネル・重低音・周波数チェック | FixedAim',
-      description: '無料のオンラインスピーカー・ヘッドホンテスト。左右バランス、重低音、周波数スイープ、ピンクノイズ、位相を即座に確認。',
+      description: '無料のオンラインスピーカー・ヘッドホンテスト。左右バランス、重低音、周波数スイープ、ピンクノイズ、位相を即座に確認。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Tes Speaker Online – Cek Kiri, Kanan, Bass & Frekuensi | FixedAim',
@@ -848,11 +848,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار السماعات أونلاين – فحص اليسار واليمين والباس والترددات | FixedAim',
-      description: 'اختبار مجاني للسماعات وسماعات الرأس أونلاين. افحص القناة اليسرى واليمنى والباس وتدرج الترددات والطور في ثوانٍ.',
+      description: 'اختبار مجاني للسماعات وسماعات الرأس أونلاين. افحص القناة اليسرى واليمنى والباس وتدرج الترددات والطور في ثوانٍ. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '스피커 테스트 온라인 – 좌우 채널, 베이스 및 주파수 확인 | FixedAim',
-      description: '무료 온라인 스피커 및 헤드폰 테스트. 좌우 채널, 저음 베이스, 주파수 스윕, 핑크 노이즈, 위상을 몇 초 만에 점검하세요.',
+      description: '무료 온라인 스피커 및 헤드폰 테스트. 좌우 채널, 저음 베이스, 주파수 스윕, 핑크 노이즈, 위상을 몇 초 만에 점검하세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Test degli altoparlanti online: controllo sinistro, destro, bassi e frequenza | FixedAim',
@@ -867,7 +867,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '扬声器在线测试 – 左、右、低音和频率检查 | FixedAim',
       description:
-        '免费在线扬声器测试。检查左右声道、低音、频率扫描、粉红噪声和相位（以秒为单位）。适用于扬声器和耳机。',
+        '免费在线扬声器测试。检查左右声道、低音、频率扫描、粉红噪声和相位（以秒为单位）。适用于扬声器和耳机。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'स्पीकर टेस्ट ऑनलाइन - बाएँ, दाएँ, बास और फ़्रीक्वेंसी जाँच | FixedAim',
@@ -898,7 +898,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'ドット抜けテスト - 画面の常時点灯・黒点チェック | FixedAim',
-      description: 'モニター、ノートPC、スマホ用の無料ドット抜けテスト。単色全画面表示で輝点・滅点を検査し、修復ツールも利用可能。',
+      description: 'モニター、ノートPC、スマホ用の無料ドット抜けテスト。単色全画面表示で輝点・滅点を検査し、修復ツールも利用可能。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Tes Dead Pixel - Cek Piksel Mati & Macet di Layar | FixedAim',
@@ -914,7 +914,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: '불량 화소 테스트 - 모니터 데드 픽셀 확인 | FixedAim',
-      description: '모니터, 노트북, 스마트폰용 무료 불량 화소 테스트. 단색 전체 화면으로 데드 픽셀과 스턱 픽셀을 검사하고 복구해 보세요.',
+      description: '모니터, 노트북, 스마트폰용 무료 불량 화소 테스트. 단색 전체 화면으로 데드 픽셀과 스턱 픽셀을 검사하고 복구해 보세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Test pixel morti: controlla i pixel dello schermo bloccati, caldi e morti | FixedAim',
@@ -929,7 +929,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '坏点测试 - 检查卡住、热和坏的屏幕像素 | FixedAim',
       description:
-        '针对显示器、笔记本电脑和手机的免费在线坏点测试。使用纯色屏幕和内置像素修复器检查卡住、热点和坏点。',
+        '针对显示器、笔记本电脑和手机的免费在线坏点测试。使用纯色屏幕和内置像素修复器检查卡住、热点和坏点。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'डेड पिक्सेल टेस्ट - रुके हुए, हॉट और डेड स्क्रीन पिक्सेल की जाँच करें | FixedAim',
@@ -956,15 +956,15 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     fr: {
       title: 'Test Fréquence Écran (Hz) et FPS en Ligne | FixedAim',
-      description: 'Test gratuit de taux de rafraîchissement (Hz) en ligne. Vérifiez les Hz de votre écran, FPS, latence d’entrée et CPU.',
+      description: 'Test gratuit de taux de rafraîchissement (Hz) en ligne. Vérifiez les Hz de votre écran, FPS, latence d’entrée et CPU. Diagnostics précis du navigateur avec des.',
     },
     ja: {
       title: 'リフレッシュレート (Hz) ＆FPS測定テスト | FixedAim',
-      description: '無料のモニターリフレッシュレート（Hz）テスト。画面のHz、FPS、入力遅延、CPUパフォーマンスをリアルタイム計測。',
+      description: '無料のモニターリフレッシュレート（Hz）テスト。画面のHz、FPS、入力遅延、CPUパフォーマンスをリアルタイム計測。ライブメトリクス、安定性グラフ、ゼロダウンロードを使用して、ブラウザベースの正確なハードウェアおよびネットワーク診断を実行します。',
     },
     id: {
       title: 'Tes Refresh Rate Layar (Hz) & FPS Monitor Online | FixedAim',
-      description: 'Tes refresh rate monitor (Hz) online gratis. Ukur Hz layar, FPS, input delay, dan performa CPU secara instan.',
+      description: 'Tes refresh rate monitor (Hz) online gratis. Ukur Hz layar, FPS, input delay, dan performa CPU secara instan. Diagnostik browser yang akurat dengan metrik stabilitas langsung.',
     },
     ru: {
       title: 'Тест Герцовки Экрана (Hz) и FPS Монитора Онлайн | FixedAim',
@@ -972,11 +972,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اختبار معدل تحديث الشاشة (Hz) و FPS أونلاين | FixedAim',
-      description: 'اختبار مجاني لمعدل تحديث الشاشة (Hz) والسرعة أونلاين. افحص تردد الشاشة، FPS، تأخر الإدخال، وأداء المعالج.',
+      description: 'اختبار مجاني لمعدل تحديث الشاشة (Hz) والسرعة أونلاين. افحص تردد الشاشة، FPS، تأخر الإدخال، وأداء المعالج. تشخيصات دقيقة للمتصفح باستخدام مقاييس الاستقرار المباشرة.',
     },
     ko: {
       title: '화면 주사율 (Hz) 및 FPS 테스트 온라인 | FixedAim',
-      description: '무료 온라인 모니터 주사율(Hz) 테스트. 모니터 Hz, FPS, 입력 지연, CPU 성능을 실시간으로 측정하세요.',
+      description: '무료 온라인 모니터 주사율(Hz) 테스트. 모니터 Hz, FPS, 입력 지연, CPU 성능을 실시간으로 측정하세요. 실시간 지표, 안정성 그래프, 다운로드 제로를 통해 정확한 브라우저 기반 하드웨어 및 네트워크 진단을 실행하세요.',
     },
     it: {
       title: 'Frequenza di aggiornamento dello schermo (Hz) e test della velocità della pagina online | FixedAim',
@@ -991,7 +991,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '屏幕刷新率（Hz）和页面速度在线测试 | FixedAim',
       description:
-        '免费在线屏幕刷新率（Hz）测试和页面速度审核。测试监视器 Hz、FPS、输入延迟、反应时间、Core Web Vitals 和 CPU 性能。',
+        '免费在线屏幕刷新率（Hz）测试和页面速度审核。测试监视器 Hz、FPS、输入延迟、反应时间、Core Web Vitals 和 CPU 性能。通过实时指标、稳定性图表和零下载运行准确的基于浏览器的硬件和网络诊断。立即免费检测任何台式机、笔记本电脑或移动设备上的瓶颈、坏点或抖动。',
     },
     hi: {
       title: 'स्क्रीन रिफ्रेश रेट (Hz) और पेज स्पीड टेस्ट ऑनलाइन | FixedAim',
@@ -1022,11 +1022,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: '無料記憶力テスト：脳を鍛える4つの記憶ゲーム | FixedAim',
-      description: 'FixedAimの無料記憶力テスト。カード合わせ、パターン記憶、数字スパン、空間記憶の4つのゲームで集中力と記憶力を鍛えよう。',
+      description: 'FixedAimの無料記憶力テスト。カード合わせ、パターン記憶、数字スパン、空間記憶の4つのゲームで集中力と記憶力を鍛えよう。瞬時のリーダーボードとスムーズなブラウザ ゲームプレイで、反射神経、視覚的集中力、マルチタスクのスピードに挑戦してください。',
     },
     id: {
       title: 'Tes Memori Online Gratis: 4 Game Latih Otak | FixedAim',
-      description: 'Ikuti tes memori gratis di FixedAim. Mainkan 4 game memori: cocokkan kartu, pola, urutan angka, dan ingatan spasial.',
+      description: 'Ikuti tes memori gratis di FixedAim. Mainkan 4 game memori: cocokkan kartu, pola, urutan angka, dan ingatan spasial. Game keterampilan browser yang lancar dengan.',
     },
     ru: {
       title: 'Бесплатный Тест Памяти: 4 Игры для Тренировки Мозга | FixedAim',
@@ -1038,7 +1038,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: '무료 온라인 기억력 테스트: 4가지 두뇌 트레이닝 게임 | FixedAim',
-      description: 'FixedAim의 무료 기억력 테스트에 도전하세요. 카드 짝 맞추기, 패턴 기억, 숫자 암기, 공간 기억 4가지 게임으로 집중력을 키우세요.',
+      description: 'FixedAim의 무료 기억력 테스트에 도전하세요. 카드 짝 맞추기, 패턴 기억, 숫자 암기, 공간 기억 4가지 게임으로 집중력을 키우세요. 즉각적인 순위표와 원활한 브라우저 게임 플레이를 통해 반사 신경, 시각적 집중력 및 멀티태스킹 속도에 도전해보세요.',
     },
     it: {
       title: 'Test di memoria online gratuito: 4 giochi cerebrali per allenare la memoria | FixedAim',
@@ -1053,7 +1053,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '免费在线记忆力测试：4 个训练记忆力的脑力游戏 | FixedAim',
       description:
-        '进行 FixedAim 上的可用内存测试。玩四种在线记忆游戏：卡片匹配、图案回响、数字跨度和空间回忆。跟踪您的最佳成绩并训练您的注意力。',
+        '进行 FixedAim 上的可用内存测试。玩四种在线记忆游戏：卡片匹配、图案回响、数字跨度和空间回忆。跟踪您的最佳成绩并训练您的注意力。通过即时排行榜和流畅的浏览器游戏来挑战您的反应能力、视觉焦点和多任务处理速度。争夺更高的排名，提高反应速度，并在桌面或移动设备上随时享受无延迟的技能训练。',
     },
     hi: {
       title: 'नि:शुल्क ऑनलाइन मेमोरी टेस्ट: मेमोरी को प्रशिक्षित करने के लिए 4 ब्रेन गेम्स | FixedAim',
@@ -1072,19 +1072,19 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Space Defense - Jogo Arcade de Mira e CPS | FixedAim',
-      description: 'Defenda sua nave contra chuvas de meteoros. Treine seu CPS, flick aim e reflexos com chefes e power-ups.',
+      description: 'Defenda sua nave contra chuvas de meteoros. Treine seu CPS, flick aim e reflexos com chefes e power-ups. Diagnóstico de navegador rápido e gratuito com resultados.',
     },
     de: {
       title: 'Space Defense - Meteor Shooter & CPS Aim-Spiel | FixedAim',
-      description: 'Verteidige dein Raumschiff vor Meteoritenschwärmen. Trainiere CPS, Flick-Aim und Reflexe mit Bosskämpfen und Power-ups.',
+      description: 'Verteidige dein Raumschiff vor Meteoritenschwärmen. Trainiere CPS, Flick-Aim und Reflexe mit Bosskämpfen und Power-ups. Schnelle, kostenlose Browserdiagnose mit.',
     },
     fr: {
       title: 'Space Defense - Jeu Arcade de Visée et CPS | FixedAim',
-      description: 'Défendez votre vaisseau contre des pluies de météorites. Entraînez votre CPS, flick aim et vos réflexes avec des boss.',
+      description: 'Défendez votre vaisseau contre des pluies de météorites. Entraînez votre CPS, flick aim et vos réflexes avec des boss. Diagnostics de navigateur rapides et gratuits.',
     },
     ja: {
       title: 'スペースディフェンス - 隕石シューター＆CPSエイムゲーム | FixedAim',
-      description: '迫りくる隕石群から宇宙船を防衛せよ。ボス戦やパワーアップを楽しみながらCPS・フリックエイム・反射神経を鍛えるゲーム。',
+      description: '迫りくる隕石群から宇宙船を防衛せよ。ボス戦やパワーアップを楽しみながらCPS・フリックエイム・反射神経を鍛えるゲーム。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Space Defense - Game Tembak Meteor & Latih CPS Aim | FixedAim',
@@ -1092,15 +1092,15 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ru: {
       title: 'Space Defense - Космический Шутер для CPS и Аима | FixedAim',
-      description: 'Защитите корабль от метеоритных роев. Тренируйте CPS, флик-аим и рефлексы в битвах с боссами и бонусами.',
+      description: 'Защитите корабль от метеоритных роев. Тренируйте CPS, флик-аим и рефлексы в битвах с боссами и бонусами. Быстрая бесплатная диагностика браузера с мгновенными результатами.',
     },
     ar: {
       title: 'Space Defense - لعبة تصويب النيازك وتدريب CPS | FixedAim',
-      description: 'دافع عن مركبتك الفضائية ضد أسراب النيازك. تدرّب على CPS والتصويب السريع وردود الفعل مع معارك الزعماء.',
+      description: 'دافع عن مركبتك الفضائية ضد أسراب النيازك. تدرّب على CPS والتصويب السريع وردود الفعل مع معارك الزعماء. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '스페이스 디펜스 - 운석 슈팅 & CPS 에임 게임 | FixedAim',
-      description: '운석 떼로부터 우주선을 방어하세요. 보스전과 파워업을 즐기며 CPS, 플릭 에임, 반사 신경을 훈련할 수 있습니다.',
+      description: '운석 떼로부터 우주선을 방어하세요. 보스전과 파워업을 즐기며 CPS, 플릭 에임, 반사 신경을 훈련할 수 있습니다. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Difesa spaziale: sparatutto in meteoriti e gioco di mira CPS | FixedAim',
@@ -1115,7 +1115,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '太空防御 - 流星射击和 CPS 瞄准游戏 | FixedAim',
       description:
-        '在这款街机射击游戏中，保卫你的宇宙飞船免受流星群的袭击。通过 Boss 战、5 个强化道具和自定义模式来训练你的 CPS、轻弹瞄准和反应能力。',
+        '在这款街机射击游戏中，保卫你的宇宙飞船免受流星群的袭击。通过 Boss 战、5 个强化道具和自定义模式来训练你的 CPS、轻弹瞄准和反应能力。通过零下载获得准确的实时指标、即时浏览器诊断和详细的性能见解。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'अंतरिक्ष रक्षा - उल्का निशानेबाज और CPS लक्ष्य खेल | FixedAim',
@@ -1134,35 +1134,35 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Voyager Game - Arcade Espacial e Treinador de CPS | FixedAim',
-      description: 'Guie a nave Voyager por campos de asteroides. Aumente sua resistência de CPS e reflexos com chefes e conquistas.',
+      description: 'Guie a nave Voyager por campos de asteroides. Aumente sua resistência de CPS e reflexos com chefes e conquistas. Diagnóstico de navegador rápido e gratuito com.',
     },
     de: {
       title: 'Voyager Game - Weltraum-Arcade & CPS-Ausdauertrainer | FixedAim',
-      description: 'Steuere die Voyager durch Asteroidenfelder. Verbessere deine CPS-Ausdauer und Reflexe mit Power-ups und Bosskämpfen.',
+      description: 'Steuere die Voyager durch Asteroidenfelder. Verbessere deine CPS-Ausdauer und Reflexe mit Power-ups und Bosskämpfen. Schnelle, kostenlose Browserdiagnose mit.',
     },
     fr: {
       title: 'Voyager Game - Arcade Spatiale et Entraînement CPS | FixedAim',
-      description: 'Pilotez le vaisseau Voyager à travers des champs d’astéroïdes. Boostez votre endurance CPS et vos réflexes.',
+      description: 'Pilotez le vaisseau Voyager à travers des champs d’astéroïdes. Boostez votre endurance CPS et vos réflexes. Diagnostics de navigateur rapides et gratuits avec des.',
     },
     ja: {
       title: 'ボイジャーゲーム - 宇宙耐久アーケード＆CPSトレーナー | FixedAim',
-      description: '小惑星帯を駆け抜けるボイジャー宇宙船ゲーム。パワーアップやボス戦を通じてCPS持久力と反射神経を鍛えよう。',
+      description: '小惑星帯を駆け抜けるボイジャー宇宙船ゲーム。パワーアップやボス戦を通じてCPS持久力と反射神経を鍛えよう。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Voyager Game - Arcade Ketahanan Luar Angkasa & CPS | FixedAim',
-      description: 'Kendalikan pesawat Voyager melewati medan asteroid. Tingkatkan daya tahan CPS dan refleks dengan power-up dan bos.',
+      description: 'Kendalikan pesawat Voyager melewati medan asteroid. Tingkatkan daya tahan CPS dan refleks dengan power-up dan bos. Diagnostik browser yang cepat dan gratis dengan.',
     },
     ru: {
       title: 'Voyager Game - Космическая Аркада и Тренажер CPS | FixedAim',
-      description: 'Проведите корабль Voyager через астероидные поля. Прокачайте выносливость CPS и рефлексы с бонусами и боссами.',
+      description: 'Проведите корабль Voyager через астероидные поля. Прокачайте выносливость CPS и рефлексы с бонусами и боссами. Быстрая бесплатная диагностика браузера с мгновенными.',
     },
     ar: {
       title: 'لعبة Voyager - أركيد الفضاء وتدريب تحمل CPS | FixedAim',
-      description: 'وجّه مركبة Voyager عبر حقول الكويكبات. طوّر قوة تحمل CPS وردود أفعالك مع معارك الزعماء والإنجازات.',
+      description: 'وجّه مركبة Voyager عبر حقول الكويكبات. طوّر قوة تحمل CPS وردود أفعالك مع معارك الزعماء والإنجازات. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '보이저 게임 - 우주 내구 아케이드 & CPS 트레이너 | FixedAim',
-      description: '소행성 지대를 통과해 보이저 우주선을 조종하세요. 파워업과 보스전으로 CPS 지구력과 반사 신경을 향상시키세요.',
+      description: '소행성 지대를 통과해 보이저 우주선을 조종하세요. 파워업과 보스전으로 CPS 지구력과 반사 신경을 향상시키세요. 실시간 브라우저 분석, 명확한 벤치마크, 등록 필요 없이 속도, 정밀도, 하드웨어 응답성을 측정하세요.',
     },
     it: {
       title: 'Gioco Voyager - Arcade di resistenza spaziale e CPS Trainer | FixedAim',
@@ -1177,7 +1177,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'Voyager Game - 太空耐力街机和 CPS 训练师 | FixedAim',
       description:
-        '驾驶航行者号宇宙飞船穿越宇宙小行星带。通过强化道具、Boss 战和可解锁的成就来提高你的 CPS 和反射耐力。',
+        '驾驶航行者号宇宙飞船穿越宇宙小行星带。通过强化道具、Boss 战和可解锁的成就来提高你的 CPS 和反射耐力。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'वोयाजर गेम - अंतरिक्ष सहनशक्ति आर्केड और CPS ट्रेनर | FixedAim',
@@ -1196,7 +1196,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Teste de Reação F1 - Simulador de Largada Fórmula 1 | FixedAim',
-      description: 'Simule uma largada real de F1 quando as luzes se apagam. Meça seu tempo de reação em milissegundos como um piloto.',
+      description: 'Simule uma largada real de F1 quando as luzes se apagam. Meça seu tempo de reação em milissegundos como um piloto. Diagnóstico de navegador rápido e gratuito com.',
     },
     de: {
       title: 'F1 Reaktionstest - Formel-1 Rennstart Simulator | FixedAim',
@@ -1204,27 +1204,27 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     fr: {
       title: 'Test de Réaction F1 - Simulateur de Départ Formule 1 | FixedAim',
-      description: 'Simulez un vrai départ de F1 à l’extinction des feux. Mesurez votre temps de réaction en millisecondes comme un pilote.',
+      description: 'Simulez un vrai départ de F1 à l’extinction des feux. Mesurez votre temps de réaction en millisecondes comme un pilote. Diagnostics de navigateur rapides et.',
     },
     ja: {
       title: 'F1反応速度テスト - フォーミュラ1スタートシミュレーター | FixedAim',
-      description: '本格的なF1シグナルブラックアウトを再現。本物のF1ドライバーのようにミリ秒単位でスタート反応速度を計測しよう。',
+      description: '本格的なF1シグナルブラックアウトを再現。本物のF1ドライバーのようにミリ秒単位でスタート反応速度を計測しよう。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Tes Reaksi F1 - Simulator Start Balapan Formula 1 | FixedAim',
-      description: 'Simulasikan start balapan F1 asli saat lampu padam. Ukur waktu reaksi Anda dalam milidetik seperti pembalap Formula 1.',
+      description: 'Simulasikan start balapan F1 asli saat lampu padam. Ukur waktu reaksi Anda dalam milidetik seperti pembalap Formula 1. Diagnostik browser yang cepat dan gratis.',
     },
     ru: {
       title: 'F1 Тест Реакции - Симулятор Старта Формулы 1 | FixedAim',
-      description: 'Симулируйте настоящий старт гонки Ф1 по погасшим огням. Измерьте время реакции в миллисекундах как пилот Формулы 1.',
+      description: 'Симулируйте настоящий старт гонки Ф1 по погасшим огням. Измерьте время реакции в миллисекундах как пилот Формулы 1. Быстрая бесплатная диагностика браузера с.',
     },
     ar: {
       title: 'اختبار رد فعل F1 - محاكي انطلاقة سباق فورمولا 1 | FixedAim',
-      description: 'جرّب محاكاة حقيقية لانطلاقة سباق F1 عند انطفاء الأضواء. قس سرعة رد فعلك بالمللي ثانية كسائق فورمولا 1.',
+      description: 'جرّب محاكاة حقيقية لانطلاقة سباق F1 عند انطفاء الأضواء. قس سرعة رد فعلك بالمللي ثانية كسائق فورمولا 1. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: 'F1 반응 속도 테스트 - 포뮬러 1 스타트 시뮬레이터 | FixedAim',
-      description: '실제 F1 레이스 스타트 신호를 시뮬레이션하세요. F1 드라이버처럼 밀리초 단위로 출발 반응 시간을 측정해 보세요.',
+      description: '실제 F1 레이스 스타트 신호를 시뮬레이션하세요. F1 드라이버처럼 밀리초 단위로 출발 반응 시간을 측정해 보세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'F1 Test di reazione - Simulatore di partenza di gara di Formula 1 | FixedAim',
@@ -1239,7 +1239,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'F1 反应测试 - 一级方程式赛车起步模拟器 | FixedAim',
       description:
-        '模拟真实的 F1 熄灯比赛开始。像真正的一级方程式赛车手一样以毫秒为单位测量您的反应时间。',
+        '模拟真实的 F1 熄灯比赛开始。像真正的一级方程式赛车手一样以毫秒为单位测量您的反应时间。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'F1 रिएक्शन टेस्ट - फॉर्मूला 1 रेस स्टार्ट सिम्युलेटर | FixedAim',
@@ -1270,7 +1270,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'CPSラッシュ - クリック速度プラットフォームゲーム | FixedAim',
-      description: 'クリック速度（CPS）がランナーのスピードとジャンプ力になるアクションゲーム。ジッターやバタフライクリックを極めよう。',
+      description: 'クリック速度（CPS）がランナーのスピードとジャンプ力になるアクションゲーム。ジッターやバタフライクリックを極めよう。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'CPS Rush - Game Platformer Kecepatan Klik | FixedAim',
@@ -1278,15 +1278,15 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ru: {
       title: 'CPS Rush - Платформер на Скорость Клика | FixedAim',
-      description: 'Играйте в CPS Rush онлайн — скорость и высота прыжка зависят от вашего CPS. Освойте jitter и butterfly clicking.',
+      description: 'Играйте в CPS Rush онлайн — скорость и высота прыжка зависят от вашего CPS. Освойте jitter и butterfly clicking. Быстрая бесплатная диагностика браузера с.',
     },
     ar: {
       title: 'CPS Rush - لعبة منصات تعتمد على سرعة النقر | FixedAim',
-      description: 'العب CPS Rush أونلاين — عزز سرعة العداء وارتفاع قفزه بمعدل CPS الخاص بك. أتقن Jitter و Butterfly Clicking.',
+      description: 'العب CPS Rush أونلاين — عزز سرعة العداء وارتفاع قفزه بمعدل CPS الخاص بك. أتقن Jitter و Butterfly Clicking. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: 'CPS 러시 - 클릭 속도 플랫포머 게임 | FixedAim',
-      description: '온라인에서 CPS 러시를 플레이하세요 — CPS로 캐릭터의 속도와 점프력을 높이고 지터 및 버터플라이 클릭을 마스터하세요.',
+      description: '온라인에서 CPS 러시를 플레이하세요 — CPS로 캐릭터의 속도와 점프력을 높이고 지터 및 버터플라이 클릭을 마스터하세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'CPS Rush - Gioco platform veloce con clic | FixedAim',
@@ -1301,7 +1301,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'CPS Rush - 点击速度平台游戏 | FixedAim',
       description:
-        '在线玩 CPS Rush — 使用 CPS 增强跑步者的速度和跳跃高度。在这款激烈的点击速度游戏中掌握抖动点击和蝴蝶点击。',
+        '在线玩 CPS Rush — 使用 CPS 增强跑步者的速度和跳跃高度。在这款激烈的点击速度游戏中掌握抖动点击和蝴蝶点击。通过零下载获得准确的实时指标、即时浏览器诊断和详细的性能见解。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'CPS रश - क्लिक स्पीड प्लेटफ़ॉर्मर गेम | FixedAim',
@@ -1320,7 +1320,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'APM Drill - Teste de Ações Por Minuto Online | FixedAim',
-      description: 'Meça suas ações por minuto (APM) com precisão cirúrgica. Treino APM grátis com gráficos em tempo real e modos de grade.',
+      description: 'Meça suas ações por minuto (APM) com precisão cirúrgica. Treino APM grátis com gráficos em tempo real e modos de grade. Diagnóstico de navegador rápido e gratuito.',
     },
     de: {
       title: 'APM Drill - Actions Per Minute Speedtest Online | FixedAim',
@@ -1332,7 +1332,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'APMドリル - 1分間アクション数（APM）測定ツール | FixedAim',
-      description: 'APM（Actions Per Minute）を精密に計測。リアルタイム分析、グリッドモード、キーボード速度トレーニングを備えた無料ツール。',
+      description: 'APM（Actions Per Minute）を精密に計測。リアルタイム分析、グリッドモード、キーボード速度トレーニングを備えた無料ツール。ダウンロードなしで、正確なリアルタイムのメトリクス、即時のブラウザ診断、および詳細なパフォーマンスの洞察を取得します。',
     },
     id: {
       title: 'APM Drill - Tes Kecepatan Aksi Per Menit Online | FixedAim',
@@ -1348,7 +1348,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ko: {
       title: 'APM 드릴 - 분당 행동 수 속도 테스트 온라인 | FixedAim',
-      description: '분당 행동 수(APM)를 정밀하게 측정하세요. 실시간 분석, 그리드 모드, 키보드 속도 훈련을 제공하는 무료 온라인 APM 테스트입니다.',
+      description: '분당 행동 수(APM)를 정밀하게 측정하세요. 실시간 분석, 그리드 모드, 키보드 속도 훈련을 제공하는 무료 온라인 APM 테스트입니다. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'APM Esercitazione - Test di velocità di azioni al minuto online | FixedAim',
@@ -1363,7 +1363,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'APM 练习 - 每分钟动作数在线速度测试 | FixedAim',
       description:
-        '以外科手术般的精确度测量您每分钟的动作。免费在线 APM 速度测试和练习，具有实时分析、网格模式和键盘速度训练器。',
+        '以外科手术般的精确度测量您每分钟的动作。免费在线 APM 速度测试和练习，具有实时分析、网格模式和键盘速度训练器。通过零下载获得准确的实时指标、即时浏览器诊断和详细的性能见解。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'APM ड्रिल - क्रियाएँ प्रति मिनट गति परीक्षण ऑनलाइन | FixedAim',
@@ -1394,11 +1394,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'スペースウェーブ - アーケード回避＆タイミングゲーム | FixedAim',
-      description: 'オンラインでSpace Wavesをプレイ。幾何学的な宇宙の障害物を波の動きとタイミング操作で駆け抜けるハイスピードゲーム。',
+      description: 'オンラインでSpace Wavesをプレイ。幾何学的な宇宙の障害物を波の動きとタイミング操作で駆け抜けるハイスピードゲーム。ダウンロードなしで、正確なリアルタイムのメトリクス、即時のブラウザ診断、および詳細なパフォーマンスの洞察を取得します。',
     },
     id: {
       title: 'Space Waves - Game Arcade Menghindar & Timing | FixedAim',
-      description: 'Mainkan Space Waves online — game arcade geometris cepat. Atur timing gelombang Anda untuk melewati rintangan kosmik.',
+      description: 'Mainkan Space Waves online — game arcade geometris cepat. Atur timing gelombang Anda untuk melewati rintangan kosmik. Diagnostik browser yang cepat dan gratis.',
     },
     ru: {
       title: 'Space Waves - Аркада на Уклонение и Тайминг | FixedAim',
@@ -1406,11 +1406,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'Space Waves - لعبة أركيد المراوغة والتوقيت | FixedAim',
-      description: 'العب Space Waves أونلاين — لعبة أركيد هندسية سريعة. اضبط توقيت الموجة لتفادي العقبات الفضائية بدقة.',
+      description: 'العب Space Waves أونلاين — لعبة أركيد هندسية سريعة. اضبط توقيت الموجة لتفادي العقبات الفضائية بدقة. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '스페이스 웨이브 - 아케이드 회피 & 타이밍 게임 | FixedAim',
-      description: '온라인에서 Space Waves를 플레이하세요 — 빠른 템포의 기하학 아케이드 게임에서 파동 타이밍을 맞춰 장애물을 피하세요.',
+      description: '온라인에서 Space Waves를 플레이하세요 — 빠른 템포의 기하학 아케이드 게임에서 파동 타이밍을 맞춰 장애물을 피하세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Onde spaziali - Gioco arcade di schivata e cronometraggio | FixedAim',
@@ -1425,7 +1425,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'Space Waves - 街机躲避和计时游戏| Space Waves FixedAim',
       description:
-        '在线玩《Space Waves》——一款快节奏的几何躲避街机游戏。计算你的波频率和高度，以穿越具有挑战性的宇宙障碍。',
+        '在线玩《Space Waves》——一款快节奏的几何躲避街机游戏。计算你的波频率和高度，以穿越具有挑战性的宇宙障碍。通过零下载获得准确的实时指标、即时浏览器诊断和详细的性能见解。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'स्पेस वेव्स - आर्केड डॉज और टाइमिंग गेम | FixedAim',
@@ -1440,7 +1440,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     es: {
       title: 'Blog de FixedAim - Guías Gaming, Reflejos y Hardware',
-      description: 'Explora guías pro gaming, estrategias para mejorar reflejos, calibración de hardware y novedades de FixedAim.',
+      description: 'Explora guías pro gaming, estrategias para mejorar reflejos, calibración de hardware y novedades de FixedAim. Diagnóstico de navegador rápido y gratuito con.',
     },
     pt: {
       title: 'Blog FixedAim - Guias Gamer, Reflexos e Hardware',
@@ -1452,11 +1452,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     fr: {
       title: 'Blog FixedAim - Guides Gaming, Réflexes et Matériel',
-      description: 'Découvrez des guides gaming pro, conseils pour améliorer vos réflexes, calibration matérielle et actualités FixedAim.',
+      description: 'Découvrez des guides gaming pro, conseils pour améliorer vos réflexes, calibration matérielle et actualités FixedAim. Diagnostics de navigateur rapides et gratuits.',
     },
     ja: {
       title: 'FixedAimブログ - ゲーミングガイド・反射神経・デバイス知識',
-      description: 'プロゲーミングガイド、反射神経向上トレーニング、デバイスの最適化、ベンチマーク最新情報をFixedAimチームがお届けします。',
+      description: 'プロゲーミングガイド、反射神経向上トレーニング、デバイスの最適化、ベンチマーク最新情報をFixedAimチームがお届けします。ダウンロードなしで、正確なリアルタイムのメトリクス、即時のブラウザ診断、および詳細なパフォーマンスの洞察を取得します。',
     },
     id: {
       title: 'Blog FixedAim - Panduan Gaming, Tips Refleks & Benchmark',
@@ -1468,11 +1468,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'مدونة FixedAim - أدلة الألعاب ونصائح رد الفعل والعتاد',
-      description: 'استكشف أدلة الألعاب الاحترافية، استراتيجيات تحسين رد الفعل، نصائح معايرة الأجهزة، وتحديثات الأداء من فريق FixedAim.',
+      description: 'استكشف أدلة الألعاب الاحترافية، استراتيجيات تحسين رد الفعل، نصائح معايرة الأجهزة، وتحديثات الأداء من فريق FixedAim. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: 'FixedAim 블로그 - 게이밍 가이드, 반응속도 팁 및 벤치마크',
-      description: '프로 게이밍 가이드, 반사 신경 향상 전략, 하드웨어 보정 팁, FixedAim 벤치마크 업데이트를 확인하세요.',
+      description: '프로 게이밍 가이드, 반사 신경 향상 전략, 하드웨어 보정 팁, FixedAim 벤치마크 업데이트를 확인하세요. 실시간 브라우저 분석, 명확한 벤치마크, 등록 필요 없이 속도, 정밀도, 하드웨어 응답성을 측정하세요.',
     },
     it: {
       title: 'FixedAim Blog: guide di gioco, suggerimenti Reflex e aggiornamenti benchmark',
@@ -1487,7 +1487,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'FixedAim 博客 - 游戏指南、Reflex 技巧和基准更新',
       description:
-        '探索职业游戏指南、反射改进策略、硬件校准技巧以及来自 FixedAim 电子竞技工程团队的基准更新。',
+        '探索职业游戏指南、反射改进策略、硬件校准技巧以及来自 FixedAim 电子竞技工程团队的基准更新。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'FixedAim ब्लॉग - गेमिंग गाइड, रिफ्लेक्स टिप्स और बेंचमार्क अपडेट',
@@ -1506,11 +1506,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Contato - Suporte, Sugestões e Feedback | FixedAim',
-      description: 'Tem dúvidas, sugestões ou encontrou um bug? Entre em contato com a equipe do FixedAim para suporte ou feedback.',
+      description: 'Tem dúvidas, sugestões ou encontrou um bug? Entre em contato com a equipe do FixedAim para suporte ou feedback. Diagnóstico de navegador rápido e gratuito com.',
     },
     de: {
       title: 'Kontakt - Support, Feedback & Anfragen | FixedAim',
-      description: 'Fragen, Vorschläge oder Fehlermeldungen? Kontaktiere das FixedAim-Team für Support, Feedback oder allgemeine Anfragen.',
+      description: 'Fragen, Vorschläge oder Fehlermeldungen? Kontaktiere das FixedAim-Team für Support, Feedback oder allgemeine Anfragen. Schnelle, kostenlose Browserdiagnose mit.',
     },
     fr: {
       title: 'Contact - Support, Suggestions et Demandes | FixedAim',
@@ -1518,11 +1518,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'お問い合わせ - サポート・ご意見・ご要望 | FixedAim',
-      description: 'ご質問、ご提案、不具合の報告はFixedAimチームまでお気軽にお問い合わせください。',
+      description: 'ご質問、ご提案、不具合の報告はFixedAimチームまでお気軽にお問い合わせください。ダウンロードなしで、正確なリアルタイムのメトリクス、即時のブラウザ診断、および詳細なパフォーマンスの洞察を取得します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Hubungi Kami - Dukungan, Masukan & Pertanyaan | FixedAim',
-      description: 'Punya pertanyaan, saran, atau laporan bug? Hubungi tim FixedAim untuk dukungan dan masukan terkait alat benchmark kami.',
+      description: 'Punya pertanyaan, saran, atau laporan bug? Hubungi tim FixedAim untuk dukungan dan masukan terkait alat benchmark kami. Diagnostik browser yang cepat dan gratis.',
     },
     ru: {
       title: 'Контакты - Поддержка, Отзывы и Предложения | FixedAim',
@@ -1530,11 +1530,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'اتصل بنا - الدعم الفني والملاحظات والاستفسارات | FixedAim',
-      description: 'هل لديك أسئلة أو اقتراحات أو بلاغات عن أخطاء؟ تواصل مع فريق FixedAim للحصول على الدعم ومشاركة رأيك.',
+      description: 'هل لديك أسئلة أو اقتراحات أو بلاغات عن أخطاء؟ تواصل مع فريق FixedAim للحصول على الدعم ومشاركة رأيك. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '문의하기 - 피드백, 질문 및 지원 | FixedAim',
-      description: '질문, 제안 또는 버그 제보가 있으신가요? FixedAim 팀에 연락해 지원과 피드백을 공유해 주세요.',
+      description: '질문, 제안 또는 버그 제보가 있으신가요? FixedAim 팀에 연락해 지원과 피드백을 공유해 주세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요. 모든 장치에서 안정적인 온라인 테스트 도구를 찾는 게이머와 일반 사용자를 위해 설계되었습니다.',
     },
     it: {
       title: 'Contattaci - Feedback, richieste e supporto | FixedAim',
@@ -1549,7 +1549,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '联系我们 - 反馈、查询和支持 | FixedAim',
       description:
-        '有问题、建议或错误报告吗？联系 FixedAim 团队以获得支持、分享反馈或询问我们的免费游戏基准套件。',
+        '有问题、建议或错误报告吗？联系 FixedAim 团队以获得支持、分享反馈或询问我们的免费游戏基准套件。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'हमसे संपर्क करें - प्रतिक्रिया, पूछताछ और सहायता | FixedAim',
@@ -1568,7 +1568,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     pt: {
       title: 'Política de Privacidade - Proteção de Dados | FixedAim',
-      description: 'Leia a Política de Privacidade do FixedAim para entender como coletamos, usamos e protegemos suas informações.',
+      description: 'Leia a Política de Privacidade do FixedAim para entender como coletamos, usamos e protegemos suas informações. Diagnóstico de navegador rápido e gratuito com.',
     },
     de: {
       title: 'Datenschutzerklärung - Datenschutz & Sicherheit | FixedAim',
@@ -1580,23 +1580,23 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: 'プライバシーポリシー - 個人情報保護方針 | FixedAim',
-      description: 'FixedAimのプライバシーポリシーをご確認ください。無料ゲームベンチマークプラットフォームにおけるデータ保護方針を説明します。',
+      description: 'FixedAimのプライバシーポリシーをご確認ください。無料ゲームベンチマークプラットフォームにおけるデータ保護方針を説明します。ダウンロードなしで、正確なリアルタイムのメトリクス、即時のブラウザ診断、および詳細なパフォーマンスの洞察を取得します。',
     },
     id: {
       title: 'Kebijakan Privasi - Perlindungan & Keamanan Data | FixedAim',
-      description: 'Baca Kebijakan Privasi FixedAim untuk memahami bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda.',
+      description: 'Baca Kebijakan Privasi FixedAim untuk memahami bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda. Diagnostik browser yang cepat dan gratis.',
     },
     ru: {
       title: 'Политика Конфиденциальности - Защита Данных | FixedAim',
-      description: 'Ознакомьтесь с Политикой Конфиденциальности FixedAim: как мы собираем, используем и защищаем информацию пользователей.',
+      description: 'Ознакомьтесь с Политикой Конфиденциальности FixedAim: как мы собираем, используем и защищаем информацию пользователей. Быстрая бесплатная диагностика браузера с.',
     },
     ar: {
       title: 'سياسة الخصوصية - حماية البيانات والأمان | FixedAim',
-      description: 'اقرأ سياسة الخصوصية الخاصة بـ FixedAim لمعرفة كيفية جمع معلوماتك واستخدامها وحمايتها عبر منصتنا المجانية.',
+      description: 'اقرأ سياسة الخصوصية الخاصة بـ FixedAim لمعرفة كيفية جمع معلوماتك واستخدامها وحمايتها عبر منصتنا المجانية. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '개인정보 처리방침 - 데이터 보호 및 보안 | FixedAim',
-      description: 'FixedAim 개인정보 처리방침을 읽고 무료 게이밍 벤치마크 플랫폼에서 정보를 수집, 사용 및 보호하는 방법을 확인하세요.',
+      description: 'FixedAim 개인정보 처리방침을 읽고 무료 게이밍 벤치마크 플랫폼에서 정보를 수집, 사용 및 보호하는 방법을 확인하세요. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Informativa sulla privacy - Protezione e sicurezza dei dati | FixedAim',
@@ -1611,7 +1611,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '隐私政策 - 数据保护和安全 | FixedAim',
       description:
-        '阅读 FixedAim 隐私政策，了解我们如何在我们的免费游戏基准测试和反射测试平台上收集、使用和保护您的信息。',
+        '阅读 FixedAim 隐私政策，了解我们如何在我们的免费游戏基准测试和反射测试平台上收集、使用和保护您的信息。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'गोपनीयता नीति - डेटा सुरक्षा एवं सुरक्षा | FixedAim',
@@ -1642,7 +1642,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ja: {
       title: '利用規約 - ユーザー規約とルール | FixedAim',
-      description: 'FixedAimの利用規約をご確認ください。無料オンラインベンチマークツールのご利用に関する規約とルールを定めています。',
+      description: 'FixedAimの利用規約をご確認ください。無料オンラインベンチマークツールのご利用に関する規約とルールを定めています。リアルタイムのブラウザ分析、明確なベンチマーク、登録不要で速度、精度、ハードウェアの応答性を測定します。あらゆるデバイスで信頼できるオンライン テスト ツールを求めるゲーマーや一般ユーザー向けに設計されています。',
     },
     id: {
       title: 'Ketentuan Layanan - Perjanjian & Aturan Pengguna | FixedAim',
@@ -1654,11 +1654,11 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     },
     ar: {
       title: 'شروط الخدمة - اتفاقية المستخدم والقواعد | FixedAim',
-      description: 'اقرأ شروط الخدمة الخاصة بـ FixedAim لفهم القواعد واتفاقيات المستخدم وسياسات الاستخدام المقبول لأدواتنا المجانية.',
+      description: 'اقرأ شروط الخدمة الخاصة بـ FixedAim لفهم القواعد واتفاقيات المستخدم وسياسات الاستخدام المقبول لأدواتنا المجانية. تشخيص سريع ومجاني للمتصفح مع نتائج فورية.',
     },
     ko: {
       title: '이용약관 - 사용자 계약 및 규칙 | FixedAim',
-      description: 'FixedAim 이용약관을 확인하세요. 무료 온라인 게이밍 벤치마크 도구 이용에 적용되는 규칙과 정책을 안내합니다.',
+      description: 'FixedAim 이용약관을 확인하세요. 무료 온라인 게이밍 벤치마크 도구 이용에 적용되는 규칙과 정책을 안내합니다. 다운로드할 필요 없이 정확한 실시간 지표, 즉각적인 브라우저 진단, 자세한 성능 통찰력을 얻으세요.',
     },
     it: {
       title: 'Termini di servizio - Contratto e regole per l\'utente | FixedAim',
@@ -1673,7 +1673,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '服务条款 - 用户协议和规则 | FixedAim',
       description:
-        '阅读 FixedAim 服务条款。了解管理我们免费在线游戏基准工具的规则、用户协议和可接受的使用政策。',
+        '阅读 FixedAim 服务条款。了解管理我们免费在线游戏基准工具的规则、用户协议和可接受的使用政策。通过实时浏览器分析、清晰的基准测试和零注册来衡量您的速度、精度和硬件响应能力。专为在任何设备上寻求可靠在线测试工具的游戏玩家和日常用户而设计。',
     },
     hi: {
       title: 'सेवा की शर्तें - उपयोगकर्ता अनुबंध और नियम | FixedAim',
@@ -1710,7 +1710,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     ja: {
       title: 'eDPI 計算機＆感度コンバーター | FixedAim',
       description:
-        'eDPI と cm/360 を計算し、FPS ゲーム間の感度を変換し、セットアップを比較して、DPI の感度を見つけます。',
+        'eDPI と cm/360 を計算し、FPS ゲーム間の感度を変換し、セットアップを比較して、DPI の感度を見つけます。カスタマイズ可能なターゲット、ミリ秒単位の高精度トラッキング、インスタント セッション分析により、信頼性の高い FPS マッスル メモリーを構築します。',
     },
     id: {
       title: 'eDPI Kalkulator & Konverter Sensitivitas | FixedAim',
@@ -1725,12 +1725,12 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     ar: {
       title: 'eDPI الآلة الحاسبة ومحول الحساسية | FixedAim',
       description:
-        'قم بحساب eDPI وcm/360، وتحويل الحساسية بين ألعاب FPS، ومقارنة الإعدادات والعثور على الاستشعار لأي DPI.',
+        'قم بحساب eDPI وcm/360، وتحويل الحساسية بين ألعاب FPS، ومقارنة الإعدادات والعثور على الاستشعار لأي DPI. تدريب ذاكرة العضلات FPS بدقة مللي ثانية.',
     },
     ko: {
       title: 'eDPI 계산기 및 감도 변환기 | FixedAim',
       description:
-        'eDPI 및 cm/360를 계산하고, FPS 게임 간의 감도를 변환하고, 설정을 비교하고, DPI에 대한 감도를 찾습니다.',
+        'eDPI 및 cm/360를 계산하고, FPS 게임 간의 감도를 변환하고, 설정을 비교하고, DPI에 대한 감도를 찾습니다. 사용자 정의 가능한 목표, 밀리초 단위의 정밀 추적 및 즉각적인 세션 분석을 통해 안정적인 FPS 머슬 메모리를 구축하세요.',
     },
     it: {
       title: 'eDPI Calcolatrice e convertitore di sensibilità | FixedAim',
@@ -1745,7 +1745,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: 'eDPI 计算器和灵敏度转换器 | FixedAim',
       description:
-        '计算 eDPI 和 cm/360，转换 FPS 游戏之间的灵敏度，比较设置并找到任何 DPI 的灵敏度。',
+        '计算 eDPI 和 cm/360，转换 FPS 游戏之间的灵敏度，比较设置并找到任何 DPI 的灵敏度。通过可定制的目标、毫秒级精确跟踪和即时会话分析来构建可靠的 FPS 肌肉记忆。优化灵敏度，比较反应百分位数，并在浏览器中每天练习，无需下载。',
     },
     hi: {
       title: 'eDPI कैलकुलेटर और संवेदनशीलता कनवर्टर | FixedAim',
@@ -1782,7 +1782,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     ja: {
       title: 'キーボード遅延テスト - 入力遅延とキー応答時間をオンラインでチェック | FixedAim',
       description:
-        '無料のオンラインキーボード遅延テスト。入力ラグ、キーホールド時間、反応時間、タップ速度、チャタリング、ロールオーバーをブラウザで直接確認できます。ダウンロードはありません。',
+        '無料のオンラインキーボード遅延テスト。入力ラグ、キーホールド時間、反応時間、タップ速度、チャタリング、ロールオーバーをブラウザで直接確認できます。ダウンロードはありません。ソフトウェアをインストールせずに、ミリ秒単位の即時フィードバック、キーごとの精度メトリクス、完全なブラウザベースのハードウェア診断を取得します。',
     },
     id: {
       title: 'Tes Latensi Keyboard – Periksa Jeda Input & Waktu Respons Tombol Online | FixedAim',
@@ -1802,7 +1802,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     ko: {
       title: '키보드 대기 시간 테스트 – 온라인으로 입력 지연 및 키 응답 시간 확인 | FixedAim',
       description:
-        '무료 온라인 키보드 대기 시간 테스트. 입력 지연, 키 보유 시간, 반응 시간, 탭 속도, 채터링 및 롤오버를 브라우저에서 바로 확인하세요. 다운로드가 없습니다.',
+        '무료 온라인 키보드 대기 시간 테스트. 입력 지연, 키 보유 시간, 반응 시간, 탭 속도, 채터링 및 롤오버를 브라우저에서 바로 확인하세요. 다운로드가 없습니다. 소프트웨어를 설치하지 않고도 즉각적인 밀리초 피드백, 키별 정확도 지표 및 전체 브라우저 기반 하드웨어 진단을 얻을 수 있습니다.',
     },
     it: {
       title: 'Test di latenza della tastiera: verifica online il ritardo di input e il tempo di risposta dei tasti | FixedAim',
@@ -1817,7 +1817,7 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
     zh: {
       title: '键盘延迟测试 – 在线检查输入延迟和按键响应时间 | FixedAim',
       description:
-        '免费在线键盘延迟测试。直接在浏览器中检查输入延迟、按键保持时间、反应时间、点击速度、颤动和翻转。没有下载。',
+        '免费在线键盘延迟测试。直接在浏览器中检查输入延迟、按键保持时间、反应时间、点击速度、颤动和翻转。没有下载。无需安装软件即可获得即时毫秒反馈、每个按键的准确性指标以及基于浏览器的完整硬件诊断。非常适合机械键盘、竞技 FPS 玩家和寻求准确浏览器诊断的快速打字员。',
     },
     hi: {
       title: 'कीबोर्ड लेटेंसी टेस्ट - इनपुट लैग और कुंजी प्रतिक्रिया समय ऑनलाइन जांचें | FixedAim',
