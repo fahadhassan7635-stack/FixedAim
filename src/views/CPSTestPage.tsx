@@ -14,7 +14,7 @@ import React, {
 import { createPortal } from 'react-dom';
 import type { CSSProperties, ReactNode } from 'react';
 import dynamic from 'next/dynamic';
-import { Maximize2, Minimize2, ExternalLink } from 'lucide-react';
+import { Maximize2, Minimize2 } from 'lucide-react';
 import { ContextPill } from '../components/AIContextualAssistant';
 
 const ContextSidebar = dynamic(
@@ -71,30 +71,6 @@ const codeStyle: CSSProperties = {
   fontSize: '0.9em',
   color: 'var(--neon-cyan, #00f5ff)',
 };
-
-// ─────────────────────────────────────────────
-// ARTICLE RESEARCH LINK (external reference citation used inside SeoArticle)
-// ─────────────────────────────────────────────
-const ArticleLink = memo(({ href, children }: { href: string; children: ReactNode }) => (
-  <a
-    href={href}
-    target="_blank"
-    rel="noopener noreferrer nofollow"
-    style={{
-      color: 'var(--neon-cyan, #00f5ff)',
-      textDecoration: 'none',
-      fontWeight: 700,
-      display: 'inline-flex',
-      alignItems: 'center',
-      gap: '3px',
-      borderBottom: '1px dashed rgba(0,245,255,0.4)',
-    }}
-  >
-    {children}
-    <ExternalLink size={13} style={{ position: 'relative', top: '1px', flexShrink: 0 }} />
-  </a>
-));
-ArticleLink.displayName = 'ArticleLink';
 
 // ─────────────────────────────────────────────
 // RATING HELPER (outside component — stable)
@@ -569,8 +545,7 @@ const SeoArticle = memo(() => {
 
       <h2 style={h2Style}>{tr("Clicking Techniques Compared")}</h2>
       <p style={pStyle}>
-        {tr("Different games reward different styles. High CPS helps in Minecraft 1.8 PvP (where extra hits reduce knockback — see ")}{' '}
-        <ArticleLink href="https://minecraft.wiki/w/Melee_attack">{tr("Minecraft Wiki")}</ArticleLink>{tr("), while in Valorant or CS2, aim stability matters way more than raw click speed.")}{' '}
+        {tr("Different games reward different styles. High CPS helps in Minecraft 1.8 PvP (where extra hits reduce knockback), while in Valorant or CS2, aim stability matters way more than raw click speed.")}{' '}
         <ContextPill
           label="jitter clicking"
           variant="green"
@@ -628,9 +603,7 @@ const SeoArticle = memo(() => {
 
       <h2 style={h2Style}>{tr("Related Mouse & Reflex Tools")}</h2>
       <p style={pStyle}>
-        {tr("Modeled after the classic ")}{' '}
-        <ArticleLink href="https://www.lunarclient.com/tools/kohi-click-test">{tr("Kohi Click Test")}</ArticleLink>{' '}
-        {tr("— check your hardware and reflexes with our other tools:")}{' '}
+        {tr("Modeled after the classic Kohi click format — check your hardware and reflexes with our other tools:")}{' '}
         <a href={localeHref("/double-click")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Double Click Test")}</a>{' · '}
         <a href={localeHref("/mouse-accuracy")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Mouse Accuracy")}</a>{' · '}
         <a href={localeHref("/reaction-time")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Reaction Time")}</a>{' · '}

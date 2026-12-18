@@ -2194,7 +2194,8 @@ export default function SniperModePage() {
           <p style={{ marginBottom: '1rem' }}>
             {tr("Aim training in a three-dimensional environment has revolutionized how competitive gamers prepare for tactical shooters and battle royales. Unlike simple 2D clicker games, an online aim practice tool immerses you in a simulated spatial environment that requires precise camera rotation, crosshair placement, and depth perception.\n          ")}</p>
           <p style={{ marginBottom: '1rem' }}>
-            {tr("According to principles of ")}<a href="https://en.wikipedia.org/wiki/Motor_learning" target="_blank" rel="noopener noreferrer" style={{ color: '#4fc3f7', textDecoration: 'none' }}>{tr("motor learning")}</a>{tr(", the specificity of practice is paramount. When you train in a dedicated 3D space, you are engaging the exact spatial awareness mechanisms relied upon in actual gameplay. Consistent, targeted repetition may lead to structural changes in the brain that support rapid, automatic execution of complex motor tasks, commonly referred to as building \"muscle memory.\"\n          ")}</p>
+            {tr("Training in a 3D space builds the exact mouse-to-camera muscle memory you use in actual FPS matches. Short, focused daily sessions beat marathon grinding because your aim settles into automatic habits between sessions.")}
+          </p>
           <div style={{ textAlign: 'center', margin: '2rem 0' }}>
             <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} style={{ background: 'linear-gradient(135deg, #4fc3f7 0%, #0288d1 100%)', color: '#000000', border: 'none', borderRadius: '8px', padding: '12px 32px', fontSize: '1.1rem', fontWeight: 700, cursor: 'pointer', boxShadow: '0 4px 15px rgba(79,195,247,0.3)', transition: 'transform 0.2s' }}>
               {tr("Start Training Now\n            ")}</button>
