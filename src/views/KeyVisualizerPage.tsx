@@ -1974,115 +1974,39 @@ const ArticleSection = memo(function ArticleSection() {
         <article aria-label={tr("Key Visualizer guide and information")}>
           <h2 id="how-to-use" style={h2Style}>{tr("How to Use the Key Visualizer")}</h2>
           <p style={pStyle}>
-            {tr("FixedAim&apos;s ")}<strong>{tr("Key Visualizer")}</strong> {tr("is a high-precision, zero-latency keyboard testing suite and real-time keystroke viewer.\n            Simply start pressing any key on your physical keyboard to see it actuate on the virtual display in real time.\n            Whether you are testing individual mechanical switches, identifying ghosted clusters, or benchmarking multi-key rollover (NKRO),\n            every keystroke is captured with sub-millisecond hardware accuracy.\n          ")}</p>
+            {tr("Press any key on your keyboard to see it light up in real time. I built this to quickly check dead switches, test multi-key rollover (NKRO), and show live keystrokes on screen without installing desktop hook software.")}
+          </p>
 
-          <h3 style={h3Style}>{tr("1. Switch Between Full 100%, TKL, and 60% Layouts")}</h3>
-          <p style={pStyle}>
-            {tr("Use the layout switcher at the top of the keyboard to choose between:\n          ")}</p>
+          <h3 style={h3Style}>{tr("1. Pick Your Layout (100%, TKL, or 60%)")}</h3>
           <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("100% Full Keyboard:")}</strong> {tr("Includes standard alphanumeric keys, Function Row (")}<code style={codeStyle}>F1–F12</code>{tr("), Navigation Cluster (")}<code style={codeStyle}>Ins, Del, Home, End, PgUp, PgDn</code>{tr("), dedicated Arrow Keys, and a complete Numeric Keypad.")}</li>
-            <li style={liStyle}><strong>{tr("80% Tenkeyless (TKL):")}</strong> {tr("Retains the Function Row, Navigation Cluster, and Arrow Keys without the Numpad.")}</li>
-            <li style={liStyle}><strong>{tr("60% Compact:")}</strong> {tr("Streamlined alphanumeric layout optimized for compact desks and mobile screens.")}</li>
+            <li style={liStyle}><strong>{tr("100% Full:")}</strong> {tr("Includes F1–F12, navigation cluster, arrows, and the full numpad.")}</li>
+            <li style={liStyle}><strong>{tr("80% TKL:")}</strong> {tr("Drops the numpad so the layout matches tenkeyless gaming boards.")}</li>
+            <li style={liStyle}><strong>{tr("60% Compact:")}</strong> {tr("Just the core alphanumeric block for small desks or laptop testing.")}</li>
           </ul>
 
-          <h3 style={h3Style}>{tr("2. Testing Key Rollover (NKRO) & Ghosting")}</h3>
+          <h3 style={h3Style}>{tr("2. Check N-Key Rollover (NKRO) & Ghosting")}</h3>
           <p style={pStyle}>
-            {tr("Press and hold multiple keys simultaneously (e.g. ")}<code style={codeStyle}>W + A + S + D + Shift + Space</code>{tr(").\n            The ")}<em>{tr("Active Keys")}</em> {tr("counter reflects the exact number of switches registered simultaneously.\n            Quality gaming keyboards feature N-Key Rollover (NKRO), allowing all held keys to register without dropped inputs.")}{' '}
+            {tr("Hold down 4–6 keys at once — for example ")}<code style={codeStyle}>W + A + Shift + Space + E</code>{tr(" — and watch the ")}<em>{tr("Active Keys")}</em> {tr("counter. Cheap membrane keyboards often cap out at 2 or 3 keys in the same row (2KRO), while diode-isolated mechanical boards let you hold as many keys as you want without dropping inputs.")}{' '}
             <ContextPill label="NKRO Software" variant="amber" topicId="keyboard-troubleshooting" icon="none" />
           </p>
 
-          <h2 id="features" style={h2Style}>{tr("Features of This Keyboard Visualizer")}</h2>
-          <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("Complete 104-Key Coverage:")}</strong> {tr("Includes F-keys, Numpad, and navigation clusters.")}</li>
-            <li style={liStyle}><strong>{tr("Zero-Scroll Tab Key:")}</strong> {tr("Tab navigation is suppressed so you can test the ")}<code style={codeStyle}>Tab</code> {tr("key smoothly without viewport jumps.")}</li>
-            <li style={liStyle}><strong>{tr("Live Key Log:")}</strong> {tr("Inspect your last 20 keystrokes with timestamps and clear badges.")}</li>
-            <li style={liStyle}><strong>{tr("Usage Bar Chart:")}</strong> {tr("Analyze which keys receive the heaviest actuation during gaming and typing sessions.")}</li>
-            <li style={liStyle}><strong>{tr("Mechanical Audio Feedback:")}</strong> {tr("Optional Web Audio click sounds simulate mechanical key switch actuation.")}</li>
-            <li style={liStyle}><strong>{tr("100+ Shortcut Cheat Sheet:")}</strong> {tr("Fast searchable reference table for Windows, Mac, Chrome, VS Code, and Excel.")}</li>
-          </ul>
-
-          <h2 id="shortcuts-guide" style={h2Style}>{tr("100+ Essential PC & Laptop Shortcuts for Daily Life")}</h2>
+          <h2 id="streamer-overlay" style={h2Style}>{tr("Using This as an OBS / Stream Overlay")}</h2>
           <p style={pStyle}>
-            {tr("Keyboard shortcuts transform how you interact with your computer. Navigating menus with a mouse requires visual searching, moving the cursor, clicking, and waiting for sub-menus to open. In contrast, triggering a shortcut executes the command in under ")}<strong>{tr("50 milliseconds")}</strong>.
-          </p>
-          <p style={pStyle}>
-            {tr("Whether you are capturing screenshots (")}<code style={codeStyle}>Win + Shift + S</code>{tr("), reopening accidentally closed tabs (")}<code style={codeStyle}>Ctrl + Shift + T</code>{tr("), opening clipboard history (")}<code style={codeStyle}>Win + V</code>{tr("), or locking your workstation (")}<code style={codeStyle}>Win + L</code>{tr("), memorizing high-frequency combinations saves hours every month.")}{' '}
-            <ContextPill label="100+ Short Keys" variant="purple" topicId="pc-shortcuts" icon="none" />
-          </p>
-          <p style={pStyle}>
-            {tr("Use the interactive ")}<strong>{tr("100+ Shortcuts Cheat Sheet")}</strong> {tr("above to filter by your operating system or application (Windows, Mac, Browser, File Explorer, Developer, or Excel) and press the keys directly on your physical keyboard to confirm their registration on the visualizer!\n          ")}</p>
-
-          <h2 id="streamer-overlay" style={h2Style}>{tr("Real-Time Keystroke Visualizer for Speedruns, OBS Streaming & Gaming")}</h2>
-          <p style={pStyle}>
-            {tr("In competitive gaming, Twitch/YouTube streaming, and speedrunning leaderboards (such as Speedrun.com for Minecraft, Celeste, or Trackmania), proof of manual execution is paramount. Moderators and viewers require an on-screen keyboard display (KBM input visualizer) to verify that runs are performed without illegal macros, turbo controllers, or tool-assisted automation (TAS).")}{' '}
+            {tr("If you stream speedruns or FPS gameplay and want viewers to see your inputs without trusting a third-party executable, capture this tab as an OBS Window Source and crop around the keyboard. The ")}<code style={codeStyle}>Tab</code> {tr("key is intercepted with ")}<code style={codeStyle}>preventDefault()</code> {tr("so testing Tab won't jump focus down the page.")}{' '}
             <ContextPill label="Speedrun KBM" variant="blue" topicId="streamer-kbm-overlay" icon="none" />
           </p>
-          <p style={pStyle}>
-            {tr("FixedAim Key Visualizer serves as an instant, zero-install ")}<strong>{tr("on-screen key tracker screen")}</strong>{tr(". Streamers can easily capture the FixedAim browser tab as an OBS or Streamlabs Window Source or Browser Source. Because it renders via lightweight GPU-accelerated CSS and native event listeners, it imposes virtually zero CPU or GPU load compared to bloated desktop overlay software.\n          ")}</p>
 
-          <h2 id="tab-detector" style={h2Style}>{tr("Tab Switch Detector & Window Focus Mechanics")}</h2>
+          <h2 id="troubleshoot-keys" style={h2Style}>{tr("Spotting Common Keyboard Faults")}</h2>
+          <ul style={ulStyle}>
+            <li style={liStyle}><strong>{tr("Double-typing (switch chatter):")}</strong> {tr("Tap a key once. If the Live Key Log shows 2 or 3 hits within a few milliseconds, the switch contact is bouncing — common on worn mechanical switches.")}</li>
+            <li style={liStyle}><strong>{tr("Dead or inconsistent keys:")}</strong> {tr("Press a suspect key lightly from different angles. If it only lights up when mashed hard, the hot-swap pin may be bent or the membrane trace is failing.")}</li>
+            <li style={liStyle}><strong>{tr("Worn-off keycaps:")}</strong> {tr("If your WASD or symbol legends have faded, press the blank key to see its exact label on the virtual board.")}</li>
+          </ul>
+
+          <h2 id="browser-compat" style={h2Style}>{tr("Privacy & Browser Notes")}</h2>
           <p style={pStyle}>
-            {tr("Modern web applications, online exams, remote proctoring portals, and competitive browser benchmarks frequently incorporate ")}<strong>{tr("Tab Switch Detectors")}</strong>{tr(". When a user navigates away from an active tab or presses ")}<code style={codeStyle}>Alt + Tab</code>{tr(", the browser fires ")}<code style={codeStyle}>visibilitychange</code> {tr("and ")}<code style={codeStyle}>window.onblur</code> {tr("events.")}{' '}
-            <ContextPill label="Tab Switch Detector" variant="green" topicId="tab-switch-detector" icon="none" />
+            {tr("Everything runs locally in your browser using standard JavaScript keyboard events — no keystrokes are logged or sent to any server. Note that OS-level combos like ")}<code style={codeStyle}>Ctrl + Alt + Del</code> {tr("or ")}<code style={codeStyle}>Win + L</code> {tr("are intercepted by Windows/macOS before any browser can see them.")}
           </p>
-          <p style={pStyle}>
-            {tr("On standard websites, pressing the ")}<code style={codeStyle}>Tab</code> {tr("key cycles focus through links and buttons, which causes sudden viewport scrolling. FixedAim Key Visualizer solves this by attaching ")}<code style={codeStyle}>passive: false</code> {tr("event listeners to intercept ")}<code style={codeStyle}>e.preventDefault()</code> {tr("exclusively on the Tab key. This enables users to test their Tab key actuation reliably without disorienting viewport jumps.\n          ")}</p>
-
-          <h2 id="nkro-ghosting" style={h2Style}>{tr("Key Rollover (NKRO) & Keyboard Matrix Bug Testing")}</h2>
-          <p style={pStyle}>
-            {tr("Have you ever experienced your character freezing while strafing diagonally and jumping? Or does typing fast drop characters? This is caused by ")}<strong>{tr("key rollover limits")}</strong> {tr("and matrix bugs. Budget membrane keyboards connect keys in an electrical grid of intersecting rows and columns without individual isolation diodes.\n          ")}</p>
-          <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("2-Key Rollover (2KRO):")}</strong> {tr("Basic membrane controllers can only detect 2 simultaneous keystrokes reliably. Pressing a 3rd key sharing an electrical trace causes dropped inputs.")}</li>
-            <li style={liStyle}><strong>{tr("6-Key Rollover (6KRO):")}</strong> {tr("Standard USB HID limit on legacy boards, allowing up to 6 simultaneous alphanumeric keys.")}</li>
-            <li style={liStyle}><strong>{tr("Full N-Key Rollover (NKRO):")}</strong> {tr("True gaming and enthusiast keyboards equip every mechanical switch with a discrete surface-mount diode. You can press 10, 20, or all 104 keys simultaneously, and every single switch will illuminate instantly.")}</li>
-          </ul>
-          <p style={pStyle}>
-            {tr("Press both hands across your keyboard right now to benchmark your hardware rollover limit. The ")}<strong>{tr("Active Keys")}</strong> {tr("counter will immediately reveal whether your keyboard suffers from ghosting or matrix blocking.\n          ")}</p>
-
-          <h2 id="troubleshoot-keys" style={h2Style}>{tr("Troubleshooting Dead, Sticky, or Erased Keys on Laptops & Mechanical Keyboards")}</h2>
-          <p style={pStyle}>
-            {tr("Over years of daily typing, keycap legends frequently fade, wear off, or become completely erased—especially on ABS keycaps (like ")}<code style={codeStyle}>WASD, E, Space, Enter</code>{tr("). Users often ask: ")}<em>{tr("&ldquo;Is there a way to show what key does what on my erased keyboard?&rdquo;")}</em>{' '}
-            <ContextPill label="Fix Erased Keys" variant="cyan" topicId="keyboard-troubleshooting" icon="none" />
-          </p>
-          <p style={pStyle}>
-            {tr("FixedAim Key Visualizer is the easiest way to identify mystery or blank keycaps. Press the faded switch, and the virtual 104-key layout will light up the exact key name, character symbol, and physical location on screen. Furthermore, you can diagnose common hardware faults:\n          ")}</p>
-          <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("Switch Chatter (Double-Typing):")}</strong> {tr("If pressing a switch once registers 2, 3, or more counts in the Live Key Log, the switch leaf contacts are oxidized or bouncing. Cleaning with isopropyl alcohol or replacing the switch can resolve the issue.")}</li>
-            <li style={liStyle}><strong>{tr("Dead Keys:")}</strong> {tr("If pressing a key firmly fails to trigger any visual feedback or entry in the Live Log, the PCB hot-swap socket, ribbon cable, or switch diode is severed.")}</li>
-            <li style={liStyle}><strong>{tr("Sticky Keys & Spills:")}</strong> {tr("Sticky keys exhibit delayed release times, remaining highlighted in the Active Keys panel long after your finger has released the keycap.")}</li>
-          </ul>
-
-          <h2 id="web-vs-desktop" style={h2Style}>{tr("Web-Based Key Visualizer vs Desktop Software (Vovsoft, NohBoard)")}</h2>
-          <p style={pStyle}>
-            {tr("Many streamers and gamers historically relied on desktop software utilities like ")}<em>{tr("Vovsoft Keystroke Visualizer")}</em> {tr("or ")}<em>{tr("NohBoard")}</em>{tr(". While these tools function as local overlays, they present significant disadvantages compared to FixedAim:\n          ")}</p>
-          <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("Zero Security Risk:")}</strong> {tr("Desktop visualizers require administrative installer permissions and low-level keyboard hook drivers. This introduces potential keylogger vulnerabilities. FixedAim runs entirely in your sandboxed web browser.")}</li>
-            <li style={liStyle}><strong>{tr("Zero Bloat & Zero Installation:")}</strong> {tr("No downloads, no unzipping, no background tray processes consuming system RAM. Simply open the URL and test instantly.")}</li>
-            <li style={liStyle}><strong>{tr("Cross-Platform Compatibility:")}</strong> {tr("Desktop software is almost universally restricted to Windows. FixedAim Key Visualizer runs flawlessly across Windows 10/11, macOS, Linux, and ChromeOS laptops.")}</li>
-          </ul>
-
-          <h2 id="benefits-gamers" style={h2Style}>{tr("Benefits for Gamers & Competitive Esports")}</h2>
-          <p style={pStyle}>
-            {tr("In competitive shooters like CS2, Valorant, Fortnite, Apex Legends, and Minecraft PvP, movement mechanics rely on rapid switch actuation:\n          ")}</p>
-          <ul style={ulStyle}>
-            <li style={liStyle}><strong>{tr("Counter-Strafing:")}</strong> {tr("Rapidly releasing ")}<code style={codeStyle}>A</code> {tr("and tapping ")}<code style={codeStyle}>D</code> {tr("halts player velocity instantly for pinpoint first-bullet rifle accuracy.")}</li>
-            <li style={liStyle}><strong>{tr("Sprint Resets & W-Tapping:")}</strong> {tr("In Minecraft PvP, resetting your sprint key between sword hits maximizes knockback against your opponent.")}</li>
-            <li style={liStyle}><strong>{tr("Rapid Weapon Switching:")}</strong> {tr("Ensures number row (")}<code style={codeStyle}>1, 2, 3, 4</code>{tr(") actuates reliably without missing grenade or sidearm swaps.")}</li>
-          </ul>
-
-          <h2 id="benefits-typists" style={h2Style}>{tr("Benefits for Programmers, Data Entry & Ergonomics")}</h2>
-          <p style={pStyle}>
-            {tr("Software engineers and transcriptionists actuate modifier clusters thousands of times daily (")}<code style={codeStyle}>Ctrl, Alt, Shift, Cmd, Win</code>{tr(") alongside punctuation brackets (")}<code style={codeStyle}>&#123;&#125;, [], &lt;&gt;, ;, :</code>{tr(").\n            The Key Visualizer verifies that every modifier and symbol switch actuates with equal pressure on both hands, preventing wrist strain and repetitive strain injuries (RSI).\n          ")}</p>
-
-          <h2 id="browser-compat" style={h2Style}>{tr("Browser Compatibility & Zero-Log Privacy Guarantee")}</h2>
-          <p style={pStyle}>
-            {tr("FixedAim Key Visualizer is compatible with all modern desktop and laptop browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, Brave, Opera, and Apple Safari.\n          ")}</p>
-          <p style={pStyle}>
-            <strong>{tr("Your Privacy is 100% Protected:")}</strong> {tr("Every keystroke is captured exclusively in local browser RAM via native JavaScript event handlers. Zero keystroke data is ever recorded, stored in cookies, or transmitted to any remote server or analytics platform.\n          ")}</p>
-
-          <h2 id="conclusion" style={h2Style}>{tr("Conclusion & Routine Keyboard Maintenance")}</h2>
-          <p style={pStyle}>
-            {tr("Keep your peripherals in pristine condition with FixedAim&apos;s full-size Key Visualizer. Test individual switches, verify multi-key rollover (NKRO), explore our 100+ shortcuts database, and diagnose hardware chatter before jumping into competitive ranked gaming or professional typing workflows.\n          ")}</p>
         </article>
       );
     });

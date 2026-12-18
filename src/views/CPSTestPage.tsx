@@ -536,11 +536,19 @@ const SeoArticle = memo(() => {
     <article className="cps-article" style={{ color: '#2D3436', fontSize: '0.95rem', lineHeight: '1.8' }}>
 
       <h2 style={{ fontWeight: '800', fontSize: '1.75rem', marginBottom: '1rem', color: '#000000', marginTop: '0' }}>
-        {tr("CPS Test — Click Speed Testing Guide\n      ")}</h2>
+        {tr("CPS Test — Click Speed Testing Guide")}
+      </h2>
       <p style={pStyle}>
-        A <strong>{tr("CPS Test")}</strong> {tr("(Clicks Per Second) measures how many times you can click your mouse\n        per second. Used by Minecraft PvP players, FPS gamers, and hardware enthusiasts to benchmark\n        click speed and track improvement. Our tool is modeled after the Kohi Click Test format, with\n        added right click mode, live graph, and anti-cheat detection.\n      ")}</p>
+        {tr("This CPS test measures how many left or right mouse clicks you can register per second over 1, 2, 5, 10, 15, 30, or 60 seconds. Instead of just showing a final average, the live chart above plots your click pace second by second so you can spot whether you fade out after the first 2 seconds.")}{' '}
+        <ContextPill
+          label="Click speed tester"
+          variant="blue"
+          topicId="cps-test"
+          query="What is a click speed tester and how does it measure CPS?"
+        />
+      </p>
 
-      <h2 style={h2Style}>{tr("What is a Good CPS Score?")}</h2>
+      <h2 style={h2Style}>{tr("What Is a Realistic CPS Score?")}</h2>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(130px,1fr))', gap: '0.6rem', margin: '0.75rem 0 1.25rem' }}>
         {[
           { range: '1–4', label: '🐌 Beginner', color: '#8395a7' },
@@ -556,305 +564,78 @@ const SeoArticle = memo(() => {
         ))}
       </div>
       <p style={pStyle}>
-        {tr("These are approximate community benchmarks. 6–8 CPS is normal for casual players; 10+ CPS is\n        competitive. Hardware, grip style, and technique all affect your score.\n      ")}</p>
-
-      {/* ── CONTEXTUAL SPEED BENCHMARKS & PILL BADGES ── */}
-      <p style={pStyle}>
-        {tr("The average CPS score in this mode is between 5 and 7. Players using techniques like jitter or butterfly clicking can reach up to 10-12 clicks per second. Beyond that, scores of 13+ are typically seen in highly trained users using gaming-grade mice.")}{' '}
-        <ContextPill
-          label="Click speed tester"
-          variant="blue"
-          topicId="cps-test"
-          query="What is a click speed tester and how does it measure CPS?"
-        />
+        {tr("Most people using a standard office mouse with one finger land around 5 to 7 CPS on the 5-second test. Once you switch to a lighter gaming mouse or use two fingers (butterfly clicking), 10–15 CPS is realistic. Anything above 20 CPS almost always comes from drag clicking or switch bounce (double-clicking) rather than raw finger speed.")}
       </p>
 
-      <h2 style={h2Style}>{tr("How to Improve Your Clicking Speed?")}</h2>
-      <ul style={ulStyle}>
-        <li>
-          <strong>{tr("Master advanced techniques:")}</strong> {tr("Try")}{' '}
-          <ContextPill
-            label="jitter clicking"
-            variant="green"
-            icon="none"
-            topicId="jitter-clicking"
-            query="How does jitter clicking work and how can I master it safely?"
-          />
-          {tr(", butterfly clicking, or drag clicking.\n        ")}</li>
-        <li>
-          <strong>{tr("Use a")}{' '}
-          <ContextPill
-            label="gaming"
-            variant="green"
-            icon="newspaper"
-            topicId="gaming-mouse"
-            query="What are the best gaming mouse brands like Razer, Logitech, or Glorious for high CPS?"
-          />
-          {' '}{tr("mouse:")}</strong> {tr("Brands like Razer, Logitech, or Glorious offer responsive click rates.\n        ")}</li>
-        <li>
-          <strong>{tr("Avoid trackpads:")}</strong> {tr("Trackpads are slower and limit finger placement and speed.\n        ")}</li>
-        <li>
-          <strong>{tr("Stay consistent:")}</strong> {tr("Practicing daily builds muscle memory and click rhythm.\n        ")}</li>
-      </ul>
-
-      <h2 style={h2Style}>{tr("Start Practicing Now")}</h2>
+      <h2 style={h2Style}>{tr("Clicking Techniques Compared")}</h2>
       <p style={pStyle}>
-        {tr("Take the 5-second CPS Test below and track your performance. Want to try different durations? Go back to the")}{' '}
+        {tr("Different games reward different styles. High CPS helps in Minecraft 1.8 PvP (where extra hits reduce knockback — see ")}{' '}
+        <ArticleLink href="https://minecraft.wiki/w/Melee_attack">{tr("Minecraft Wiki")}</ArticleLink>{tr("), while in Valorant or CS2, aim stability matters way more than raw click speed.")}{' '}
         <ContextPill
-          label="Click Test"
+          label="jitter clicking"
           variant="green"
           icon="none"
-          topicId="click-test"
-          query="What are the different click test durations like 1s, 2s, 10s, and more on FixedAim?"
+          topicId="jitter-clicking"
+          query="How does jitter clicking work and how can I master it safely?"
         />
-        {' '}{tr("homepage to explore all modes like 1s, 2s, 10s, and more.\n      ")}</p>
-
-      {/* ── 0. WHAT IS LEFT CLICK CPS TEST? ── */}
-      <h2 style={h2Style}>{tr("What is a Left Click CPS Test? (Primary Click Speed)")}</h2>
-      <p style={pStyle}>
-        A <strong>{tr("Left Click CPS Test")}</strong> {tr("measures the raw clicking speed of your primary left mouse button (LMB)\n        using your index finger within a chosen timeframe. As the primary input across virtually every desktop game and application,\n        your left click CPS directly impacts your weapon fire rate in tactical shooters, hit registration and knockback in Minecraft PvP,\n        and action execution speed in fast-paced MOBAs.\n      ")}</p>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1rem 0 1.5rem' }}>
-        <div style={{ background: 'rgba(0,255,136,0.04)', border: '1px solid rgba(0,255,136,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-green, #00ff88)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("⚔️ Combat &amp; Knockback Reduction")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("In Minecraft 1.8 PvP, higher left-click CPS registers more attacks, reduces incoming knockback, and allows you to combo-lock opponents before they can retaliate.\n          ")}</p>
-        </div>
-        <div style={{ background: 'rgba(0,245,255,0.04)', border: '1px solid rgba(0,245,255,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🔫 Semi-Auto &amp; Single-Tap Fire")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("In shooters like CS2, Valorant, and PUBG, rapid left click actuation allows semi-automatic rifles, DMRs, and pistols to reach their maximum cyclic fire caps without delay.\n          ")}</p>
-        </div>
-        <div style={{ background: 'rgba(255,159,67,0.04)', border: '1px solid rgba(255,159,67,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-orange, #ff9f43)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🖱️ Universal Technique Compatibility")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("Left click is the natural home for all core techniques—Normal Clicking (6–9 CPS), Jitter Clicking (10–14 CPS), and Butterfly Clicking (15–25+ CPS).\n          ")}</p>
-        </div>
-      </div>
-
-      {/* ── YOUTUBE VIDEO EMBED ── */}
-      <div style={{
-        margin: '2rem 0 2.5rem',
-        background: 'var(--bg-card, #1e2235)',
-        border: '1px solid var(--border, #2a3047)',
-        borderRadius: '16px',
-        padding: '1.25rem',
-        textAlign: 'center'
-      }}>
-        <h3 style={{ color: '#fff', fontSize: '1.15rem', fontWeight: '700', marginBottom: '1rem' }}>
-          {tr("📹 Watch: Left Click CPS Test &amp; Click Speed Guide\n        ")}</h3>
-        <div style={{
-          position: 'relative',
-          paddingBottom: '56.25%',
-          height: 0,
-          overflow: 'hidden',
-          borderRadius: '12px',
-          maxWidth: '100%',
-        }}>
-          <iframe
-            style={{
-              position: 'absolute',
-              top: 0,
-              left: 0,
-              width: '100%',
-              height: '100%',
-              border: 0,
-              borderRadius: '12px'
-            }}
-            src="https://www.youtube.com/embed/mpkH7MphzQY?si=5E9kEB52e4RwR5uB"
-            title={tr("YouTube video player")}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          />
-        </div>
-      </div>
-
-      {/* ── 1. WHAT IS RIGHT CLICK TEST? ── */}
-      <h2 style={h2Style}>{tr("What is a Right Click Test? (Right CPS)")}</h2>
-      <p style={pStyle}>
-        A <strong>{tr("Right Click Test")}</strong> {tr("(also referred to as a Right CPS Test) measures how many times you can actuate your\n        secondary right mouse button (RMB) within a set duration. While most gamers benchmark their primary left click for standard\n        attacks, right-click speed and stamina are just as vital in modern competitive gaming:\n      ")}</p>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1rem 0 1.5rem' }}>
-        <div style={{ background: 'rgba(0,245,255,0.04)', border: '1px solid rgba(0,245,255,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🧱 Minecraft Bridging &amp; Defense")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("Placing blocks while speed-bridging, god-bridging, or clutching over the void relies entirely on right-click output. Reaching 12–20+ Right CPS ensures uninterrupted block placement directly under your player model.\n          ")}</p>
-        </div>
-        <div style={{ background: 'rgba(255,159,67,0.04)', border: '1px solid rgba(255,159,67,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-orange, #ff9f43)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎯 Tactical FPS Scoping &amp; ADS")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("In CS2, Valorant, Apex Legends, and Call of Duty, right click governs Aim Down Sights (ADS), secondary fire modes (like the Valorant Classic right-click burst), sniper zoom adjustments, and weapon attachments.\n          ")}</p>
-        </div>
-        <div style={{ background: 'rgba(0,255,136,0.04)', border: '1px solid rgba(0,255,136,0.15)', borderRadius: '10px', padding: '1rem' }}>
-          <h3 style={{ color: 'var(--neon-green, #00ff88)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("⚔️ MOBA Navigation &amp; Kiting")}</h3>
-          <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
-            {tr("In League of Legends and Dota 2, virtually every movement order, micro-pathfinding tap, and stutter-stepping (orb-walking) command is executed via right click. Higher right-click APM directly improves positioning precision.\n          ")}</p>
-        </div>
-      </div>
-      <p style={pStyle}>
-        <strong>{tr("Right Click vs Left Click CPS:")}</strong> {tr("Most players score ")}<strong>{tr("1 to 3 CPS lower")}</strong> {tr("on right click than on left click.\n        This discrepancy happens because the human middle finger typically has slightly less isolated motor conditioning than the index finger.\n        You can test and train your middle finger reflexes by toggling the ")}<strong style={{ color: 'var(--neon-cyan, #00f5ff)' }}>{tr("Right Click")}</strong> {tr("mode button above the test zone.\n      ")}</p>
-
-      {/* ── 2. WHAT IS BUTTERFLY CLICK TEST? ── */}
-      <h2 style={h2Style}>{tr("What is Butterfly Click Test? (The Dual-Finger Flutter)")}</h2>
-      <p style={pStyle}>
-        A <strong>{tr("Butterfly Click Test")}</strong> {tr("benchmarks the butterfly clicking technique—an advanced clicking method where a gamer positions\n        two fingers (usually the index and middle finger) on the same mouse button and rapidly alternates tapping it in a fluid, see-saw motion\n        resembling a butterfly fluttering its wings.\n      ")}</p>
-      <ul style={ulStyle}>
-        <li><strong>{tr("Typical CPS Range:")}</strong> <span style={{ color: 'var(--neon-cyan, #00f5ff)', fontWeight: 700 }}>{tr("15 to 25+ CPS")}</span> {tr("(and up to 30 CPS on mice with tunable debounce time).")}</li>
-        <li><strong>{tr("Aim Precision:")}</strong> <span style={{ color: 'var(--neon-green, #00ff88)', fontWeight: 700 }}>{tr("High (8/10)")}</span> {tr("— because the palm and base of the hand rest comfortably on the mouse shell, tracking targets remains relatively smooth.")}</li>
-        <li><strong>{tr("Physical Strain:")}</strong> <span style={{ color: '#ff9f43', fontWeight: 700 }}>{tr("Moderate")}</span> {tr("— relies on finger tendon agility rather than intense full-arm contractions.")}</li>
-      </ul>
-      <h3 style={h3Style}>{tr("The Double-Clicking Switch Secret")}</h3>
-      <p style={pStyle}>
-        {tr("The true power of butterfly clicking stems from mechanical switch debounce behavior. On popular gaming mice such as the ")}<em>{tr("Glorious Model O/D")}</em>,
-        <em>{tr("Roccat Kain 100/120")}</em>{tr(", and ")}<em>{tr("Bloody A70")}</em>{tr(", players can configure software debounce delays down to 0–4ms. As each finger strikes and rebounds,\n        the electrical contacts bounce, registering ")}<strong>{tr("two distinct click signals per individual tap")}</strong>.
       </p>
-      <div style={{ background: 'rgba(255,56,56,0.06)', borderLeft: '4px solid #ff3838', padding: '0.9rem 1.25rem', borderRadius: '0 8px 8px 0', margin: '1rem 0 1.5rem' }}>
-        <strong style={{ color: '#ff3838', display: 'block', marginBottom: '0.3rem' }}>{tr("⚠️ Server Anti-Cheat &amp; Click Caps:")}</strong>
-        <p style={{ margin: 0, fontSize: '0.88rem', color: '#2D3436', lineHeight: '1.6' }}>
-          {tr("Because butterfly clicking with double clicks closely mimics automated click macros, strict competitive servers (Hypixel, Minemen Club, Badlion)\n          enforce hit registration caps (often 15–20 CPS) or utilize anti-cheat monitors (Watchdog/Karhu). Always check your server's rules regarding debounce modification.\n        ")}</p>
-      </div>
-
-      {/* ── 3. WHAT IS JITTER CLICK TEST? ── */}
-      <h2 style={h2Style}>{tr("What is Jitter Click Test? (Forearm Muscle Vibration)")}</h2>
-      <p style={pStyle}>
-        A <strong>{tr("Jitter Click Test")}</strong> {tr("evaluates your speed and endurance when using the jitter clicking technique. In jitter clicking, you\n        deliberately tense and stiffen the muscles throughout your forearm, wrist, and hand to trigger rapid, involuntary-like tremors and micro-spasms.\n        These high-frequency physical vibrations are channeled directly into your index fingertip to strike the mouse button repeatedly.\n      ")}</p>
-      <ul style={ulStyle}>
-        <li><strong>{tr("Typical CPS Range:")}</strong> <span style={{ color: 'var(--neon-cyan, #00f5ff)', fontWeight: 700 }}>{tr("10 to 14+ CPS")}</span> {tr("reliably with a single finger.")}</li>
-        <li><strong>{tr("Aim Precision:")}</strong> <span style={{ color: '#ff9f43', fontWeight: 700 }}>{tr("Difficult (5/10)")}</span> {tr("— because your entire arm vibrates, steadying the crosshair requires a firm claw or fingertip grip with high thumb/pinky anchoring.")}</li>
-        <li><strong>{tr("Hardware Independence:")}</strong> {tr("Jitter clicking works on virtually any mouse (office or gaming) since it relies entirely on biological muscle frequency rather than switch bounce.")}</li>
-      </ul>
-      <h3 style={h3Style}>{tr("Ergonomics &amp; Health Guidelines")}</h3>
-      <p style={pStyle}>
-        {tr("Sustained isometric forearm contraction places significant mechanical load on your flexor tendons and the median nerve in your carpal tunnel.\n        To practice jitter clicking safely:\n      ")}</p>
-      <ul style={ulStyle}>
-        <li><strong>{tr("Keep Bursts Short:")}</strong> {tr("Limit jitter clicking to quick 5–10 second combat bursts rather than shaking your arm constantly throughout a match.")}</li>
-        <li><strong>{tr("Stretch and Warm Up:")}</strong> {tr("Perform wrist rotations and finger extensor stretches before competitive PvP sessions.")}</li>
-        <li><strong>{tr("Heed Warning Signs:")}</strong> {tr("If you feel burning sensations, joint pain, or finger numbness, stop immediately and rest (see the")}{' '}
-        <ArticleLink href="https://my.clevelandclinic.org/health/diseases/17424-repetitive-strain-injury">{tr("Cleveland Clinic RSI guide")}</ArticleLink>).</li>
-      </ul>
-
-      {/* ── 4. WHAT IS DRAG CLICK TEST? ── */}
-      <h2 style={h2Style}>{tr("What is Drag Click Test? (Surface Friction Gliding)")}</h2>
-      <p style={pStyle}>
-        A <strong>{tr("Drag Click Test")}</strong> {tr("measures the most mechanically extreme clicking technique in gaming. Rather than tapping downward, a player\n        gently pulls or drags their finger across the mouse button at a shallow angle. The dynamic friction between your skin and the textured matte plastic\n        causes your finger to stick and slip rapidly, sending a continuous wave of micro-bounces into the switch.\n      ")}</p>
-      <ul style={ulStyle}>
-        <li><strong>{tr("Typical CPS Range:")}</strong> <span style={{ color: '#ff3838', fontWeight: 700 }}>{tr("25 to 60+ CPS")}</span> {tr("in short drags; over ")}<strong>{tr("80 to 100+ CPS")}</strong> {tr("on long continuous drags with grip tape!")}</li>
-        <li><strong>{tr("Primary Application:")}</strong> <span style={{ color: 'var(--neon-green, #00ff88)', fontWeight: 700 }}>{tr("Minecraft God-Bridging")}</span> {tr("— laying down a bridge of blocks while sprinting backwards without sneaking.")}</li>
-        <li><strong>{tr("Aim Control:")}</strong> <span style={{ color: '#ff3838', fontWeight: 700 }}>{tr("Very Low (2/10)")}</span> {tr("— dragging moves your hand across the shell, making enemy crosshair tracking during melee combat nearly impossible.")}</li>
-      </ul>
-      <h3 style={h3Style}>{tr("Hardware Requirements for Drag Clicking")}</h3>
-      <p style={pStyle}>
-        {tr("Drag clicking cannot be performed on every mouse. Optical switches (common in newer Razer and Logitech mice) eliminate switch bounce and will not register drag clicks properly. To achieve high drag CPS:\n      ")}</p>
-      <ul style={ulStyle}>
-        <li><strong>{tr("Matte or Textured Surface:")}</strong> {tr("You need a textured matte shell or grip tape (electrical tape, Razer grip tape, or masking tape) to maximize skin friction.")}</li>
-        <li><strong>{tr("Mechanical Switches with Low Debounce:")}</strong> {tr("Mice like the ")}<em>{tr("A4Tech Bloody A60 / A70")}</em>, <em>{tr("Roccat Kone Pro / AIMO")}</em>{tr(", and ")}<em>{tr("Glorious Model O")}</em> {tr("are community benchmarks for drag clicking.")}</li>
-        <li><strong>{tr("Server Warning:")}</strong> {tr("Because drag clicking produces 30–80+ CPS, virtually all competitive PvP servers (Hypixel, Minemen, Lunar) ban drag clicking, and automated anti-cheat watchdogs will immediately ban you for macro exploitation. Only use drag clicking on dedicated bridging practice servers.")}</li>
-      </ul>
-
-      {/* ── 5. COMPARISON TABLE ── */}
-      <h2 style={h2Style}>{tr("Clicking Techniques Comparison Table")}</h2>
-      <div style={{ overflowX: 'auto', margin: '1.25rem 0 2rem' }}>
-        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', textAlign: 'left', minWidth: '640px' }}>
+      <div style={{ overflowX: 'auto', margin: '1rem 0 1.5rem' }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', textAlign: 'left' }}>
           <thead>
-            <tr style={{ borderBottom: '2px solid rgba(0,245,255,0.3)', color: '#fff', background: 'rgba(0,245,255,0.06)' }}>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Technique")}</th>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Average CPS")}</th>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Aim Control")}</th>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Strain Risk")}</th>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Server Status")}</th>
-              <th style={{ padding: '0.75rem 0.85rem' }}>{tr("Best Used For")}</th>
+            <tr style={{ borderBottom: '2px solid rgba(0,0,0,0.15)' }}>
+              <th style={{ padding: '0.65rem 0.8rem' }}>{tr("Technique")}</th>
+              <th style={{ padding: '0.65rem 0.8rem' }}>{tr("Typical CPS")}</th>
+              <th style={{ padding: '0.65rem 0.8rem' }}>{tr("Aim Control")}</th>
+              <th style={{ padding: '0.65rem 0.8rem' }}>{tr("Best Use")}</th>
             </tr>
           </thead>
           <tbody>
-            <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-              <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: 'var(--neon-green, #00ff88)' }}>{tr("Normal Click")}</td>
-              <td style={{ padding: '0.7rem 0.85rem' }}>{tr("6 – 9 CPS")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("10 / 10 (Perfect)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("Very Low")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("100% Allowed")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: 'var(--text-muted, #9ca3af)' }}>{tr("All games, daily browsing")}</td>
+            <tr style={{ borderBottom: '1px solid rgba(0,0,0,0.08)' }}>
+              <td style={{ padding: '0.65rem 0.8rem', fontWeight: 700 }}>{tr("Normal Click")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("5 – 8 CPS")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("High")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("FPS shooters, everyday browsing")}</td>
             </tr>
-            <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-              <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: 'var(--neon-cyan, #00f5ff)' }}>{tr("Right Click")}</td>
-              <td style={{ padding: '0.7rem 0.85rem' }}>{tr("5 – 8 CPS")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("9 / 10 (High)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("Low")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("100% Allowed")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: 'var(--text-muted, #9ca3af)' }}>{tr("Fast-bridging, FPS ADS, MOBA kiting")}</td>
+            <tr style={{ borderBottom: '1px solid rgba(0,0,0,0.08)' }}>
+              <td style={{ padding: '0.65rem 0.8rem', fontWeight: 700 }}>{tr("Jitter Click")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("10 – 14 CPS")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("Medium (arm tenses up)")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("Short PvP bursts")}</td>
             </tr>
-            <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-              <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: 'var(--neon-orange, #ff9f43)' }}>{tr("Jitter Click")}</td>
-              <td style={{ padding: '0.7rem 0.85rem' }}>{tr("10 – 14 CPS")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff9f43' }}>{tr("5 / 10 (Difficult)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff3838' }}>{tr("High (RSI Risk)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("100% Allowed")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: 'var(--text-muted, #9ca3af)' }}>{tr("Minecraft 1.8 PvP bursts")}</td>
-            </tr>
-            <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-              <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: '#38bdf8' }}>{tr("Butterfly Click")}</td>
-              <td style={{ padding: '0.7rem 0.85rem' }}>{tr("15 – 25+ CPS")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("8 / 10 (Good)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff9f43' }}>{tr("Moderate")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff9f43' }}>{tr("Watch Click Caps")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: 'var(--text-muted, #9ca3af)' }}>{tr("PvP knockback reduction, combos")}</td>
+            <tr style={{ borderBottom: '1px solid rgba(0,0,0,0.08)' }}>
+              <td style={{ padding: '0.65rem 0.8rem', fontWeight: 700 }}>{tr("Butterfly Click")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("15 – 22+ CPS")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("Good once practiced")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("Minecraft PvP (watch server click caps)")}</td>
             </tr>
             <tr>
-              <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: '#ff3838' }}>{tr("Drag Click")}</td>
-              <td style={{ padding: '0.7rem 0.85rem' }}>{tr("25 – 60+ CPS")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff3838' }}>{tr("2 / 10 (Very Poor)")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("Low - Moderate")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: '#ff3838' }}>{tr("Restricted / Banned")}</td>
-              <td style={{ padding: '0.7rem 0.85rem', color: 'var(--text-muted, #9ca3af)' }}>{tr("God-bridging, Breezily bridging")}</td>
+              <td style={{ padding: '0.65rem 0.8rem', fontWeight: 700 }}>{tr("Drag Click")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("25 – 50+ CPS")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("Low")}</td>
+              <td style={{ padding: '0.65rem 0.8rem' }}>{tr("God-bridging (often blocked by anti-cheat)")}</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h2 style={h2Style}>{tr("CPS in Gaming")}</h2>
-      <p style={pStyle}>
-        {tr("In ")}<strong>{tr("Minecraft 1.8 PvP")}</strong>{tr(", higher CPS means more knockback and hit registration. Practice on")}{' '}
-        <ArticleLink href="https://minemen.club/">{tr("Minemen Club")}</ArticleLink>,{' '}
-        <ArticleLink href="https://hypixel.net/">{tr("Hypixel")}</ArticleLink>{tr(", or")}{' '}
-        <ArticleLink href="https://donutsmp.net/">{tr("DonutSMP")}</ArticleLink>{tr(".\n        In ")}<strong>{tr("FPS games")}</strong> {tr("(Valorant, PUBG, CS2), 7–10 CPS maximizes semi-auto fire rate.\n        In ")}<strong>{tr("MOBAs")}</strong>{tr(", faster clicking improves last-hits and APM. Right click speed affects\n        ADS, blocking, and movement commands across all genres.\n      ")}</p>
-
-      <h2 style={h2Style}>{tr("How to Improve Your CPS")}</h2>
+      <h2 style={h2Style}>{tr("Why Your Mouse & Setup Change Your Score")}</h2>
       <ul style={ulStyle}>
-        <li><strong>{tr("Sprint intervals:")}</strong> {tr("10 × 1-second max-effort tests with 30-second rest periods.")}</li>
-        <li><strong>{tr("Grip:")}</strong> {tr("Claw or fingertip grip is faster than palm grip for most players.")}</li>
-        <li><strong>{tr("Hardware:")}</strong> {tr("Lightweight mice (&lt;80g) with optical switches and 1000 Hz polling remove mechanical bottlenecks.")}</li>
-        <li><strong>{tr("Warm up:")}</strong> {tr("60 seconds of gentle finger taps before testing noticeably improves results.")}</li>
-        <li><strong>{tr("Recovery:")}</strong> {tr("Stop if you feel forearm pain. Consistent injury-free practice delivers the best long-term gains.")}</li>
+        <li><strong>{tr("Switch & debounce time:")}</strong> {tr("Optical switches (common on newer Razer/Logitech mice) filter out accidental double-clicks, which keeps your score honest. Older mechanical switches with low debounce can register 2 clicks from one tap.")}</li>
+        <li><strong>{tr("Laptop trackpads:")}</strong> {tr("Trackpads have much longer travel and palm-rejection delays, usually capping normal clicking around 4–5 CPS. Plug in an external mouse if you want a real benchmark.")}</li>
+        <li><strong>{tr("Browser vs hardware:")}</strong> {tr("Browsers process pointer events per frame (60Hz–240Hz), which is plenty for human clicking, though ultra-fast drag clicks can occasionally batch into the same frame.")}</li>
+        <li><strong>{tr("Wrist health:")}</strong> {tr("If your forearm aches during jitter clicking, stop and rest. Short 5-second sprints with breaks build speed without straining your tendons.")}</li>
       </ul>
 
-      <h2 style={h2Style}>{tr("Resources &amp; Practice Servers")}</h2>
-      <ul style={ulStyle}>
-        <li><ArticleLink href="https://www.lunarclient.com/tools/kohi-click-test">{tr("Lunar Client — Kohi Click Test")}</ArticleLink> {tr("— the original Minecraft CPS benchmark")}</li>
-        <li><ArticleLink href="https://minemen.club/">{tr("Minemen Club")}</ArticleLink> {tr("— leading Minecraft practice PvP server")}</li>
-        <li><ArticleLink href="https://donutsmp.net/">{tr("DonutSMP")}</ArticleLink> {tr("— Dr Donut's hardcore survival PvP (35,000 players)")}</li>
-        <li><ArticleLink href="https://mcpvp.com/">{tr("McPvP / McTiers")}</ArticleLink> {tr("— ranked competitive Minecraft PvP")}</li>
-        <li><ArticleLink href="https://na.badlion.net/">{tr("Badlion Network")}</ArticleLink> {tr("— ArenaPvP and UHC with strict anti-cheat")}</li>
-        <li><ArticleLink href="https://hypixel.net/">{tr("Hypixel")}</ArticleLink> {tr("— world's largest Minecraft server")}</li>
-        <li><ArticleLink href="https://minecraft.wiki/w/Melee_attack">{tr("Minecraft Wiki — Melee Attack")}</ArticleLink> {tr("— how CPS translates to combat advantage")}</li>
-        <li><ArticleLink href="https://playvalorant.com/en-us/">{tr("Valorant")}</ArticleLink> {tr("&amp; ")}<ArticleLink href="https://pubg.com/en">{tr("PUBG")}</ArticleLink> {tr("— official weapon stats and patch notes")}</li>
-      </ul>
-
-      <h2 style={h2Style}>{tr("More Free Tests on FixedAim")}</h2>
+      <h2 style={h2Style}>{tr("Related Mouse & Reflex Tools")}</h2>
       <p style={pStyle}>
-        <a href={localeHref("/reaction-time")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Reaction Time")}</a>{' · '}
-        <a href={localeHref("/aim-trainer")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Aim Trainer")}</a>{' · '}
+        {tr("Modeled after the classic ")}{' '}
+        <ArticleLink href="https://www.lunarclient.com/tools/kohi-click-test">{tr("Kohi Click Test")}</ArticleLink>{' '}
+        {tr("— check your hardware and reflexes with our other tools:")}{' '}
+        <a href={localeHref("/double-click")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Double Click Test")}</a>{' · '}
         <a href={localeHref("/mouse-accuracy")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Mouse Accuracy")}</a>{' · '}
-        <a href={localeHref("/double-click")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Double Click")}</a>{' · '}
-        <a href={localeHref("/scroll-test")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Scroll Speed")}</a>
-        {' '} {tr("— all free, no download.\n      ")}</p>
-
-      <div style={{ margin: '2.5rem 0 0', background: 'linear-gradient(135deg, rgba(0,245,255,0.06) 0%, rgba(0,255,136,0.06) 100%)', border: '1px solid rgba(0,245,255,0.2)', borderRadius: '16px', padding: '1.75rem', textAlign: 'center' }}>
-        <h2 style={{ color: '#fff', fontWeight: '900', fontSize: '1.4rem', margin: '0 0 0.4rem' }}>{tr("Ready to Improve Your CPS?")}</h2>
-        <p style={{ color: '#2D3436', margin: '0 0 1.1rem', fontSize: '0.9rem' }}>{tr("Free 5-second test — no account, no download, instant results.")}</p>
-        <button
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          style={{ background: 'var(--neon-green, #00ff88)', color: '#000', border: 'none', borderRadius: '10px', padding: '0.65rem 1.75rem', fontWeight: '800', fontSize: '0.95rem', cursor: 'pointer' }}
-        >
-          {tr("▶ Take the CPS Test Now\n        ")}</button>
-      </div>
+        <a href={localeHref("/reaction-time")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Reaction Time")}</a>{' · '}
+        <a href={localeHref("/aim-trainer")} style={{color:'var(--neon-cyan,#00f5ff)',textDecoration:'none',fontWeight:700,borderBottom:'1px dashed rgba(0,245,255,0.4)'}}>{tr("Aim Trainer")}</a>
+      </p>
 
     </article>
   </>

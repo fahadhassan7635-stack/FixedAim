@@ -1649,162 +1649,56 @@ export default function TypingTestPage() {
         <hr style={{ border: 0, borderTop: '1px solid var(--border)', margin: '3rem 0' }} />
         <article style={{ color: 'var(--text-secondary)', fontSize: '0.92rem', lineHeight: '1.75' }}>
 
-            {/* What Is a Typing Speed Test */}
             <section>
               <h2 style={{ fontWeight: '700', fontSize: '1.5rem', marginBottom: '1rem', color: 'var(--neon-cyan)', marginTop: '0' }}>
-                {tr("What Is a Typing Speed Test?\r\n              ")}</h2>
+                {tr("How This Typing Test Measures Your Speed")}
+              </h2>
               <p style={{ marginBottom: '1rem' }}>
-                A <strong>{tr("typing speed test")}</strong> {tr("is a ")}<a href="https://en.wikipedia.org/wiki/Words_per_minute" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-cyan)', textDecoration: 'none', fontWeight: '500' }}>{tr("standardized evaluation ")}<svg xmlns="http://www.w3.org/2000/svg" width="0.9em" height="0.9em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{verticalAlign: 'text-bottom', marginLeft: '0.1rem', marginBottom: '0.1rem'}}><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> {tr("that measures how quickly and\r\n                accurately you can transcribe text using a keyboard. Unlike casual typing, a structured test\r\n                isolates your raw throughput under controlled conditions, giving you a reproducible performance\r\n                benchmark you can track over time.\r\n              ")}</p>
-              <p style={{ marginBottom: '1.5rem' }}>
-                {tr("Modern typing tests support multiple ")}<strong>{tr("modes")}</strong> {tr("including random words, real-world\r\n                paragraphs, famous quotes, programming snippets, scientific terminology, number sequences, and\r\n                symbol patterns to simulate the diverse typing demands of professional work environments.\r\n              ")}</p>
+                {tr("Every 5 characters (including spaces) counts as one standard word. We display ")}<strong>{tr("Net WPM")}</strong>{tr(" — meaning unfixed typos are subtracted from your score so you get an honest measure of usable typing speed, not just fast key-mashing.")}
+              </p>
+              <p style={{ margin: '0.75rem 0 1.25rem 0', fontWeight: '500', color: 'var(--text-primary, #fff)' }}>
+                {tr("Net WPM = (Correct Characters ÷ 5) ÷ Minutes Elapsed")}
+              </p>
             </section>
 
-            {/* How WPM Is Calculated */}
             <section>
               <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("How WPM Is Calculated\r\n              ")}</h2>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("The Standard Formula\r\n              ")}</h3>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("The globally accepted standard defines one ")}<strong>{tr("word")}</strong> {tr("as exactly")}{' '}
-                <strong>{tr("five characters")}</strong>{tr(", regardless of actual word length. This normalization ensures\r\n                consistent comparison across languages, keyboard layouts, and content types.\r\n              ")}</p>
-              <p style={{ margin: '1rem 0 1.5rem 0', fontWeight: '500', color: 'var(--text-primary, #fff)' }}>
-                {tr("Gross WPM = (Total Typed Characters divided by 5) divided by Time Elapsed in Minutes")}<br />
-                {tr("Net WPM = (Correct Characters divided by 5) divided by Time Elapsed in Minutes")}<br />
-                {tr("Accuracy = (Correct Characters divided by Total Typed Characters) multiplied by 100\r\n              ")}</p>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("Gross WPM vs. Net WPM\r\n              ")}</h3>
-              <p style={{ marginBottom: '1.5rem' }}>
-                <strong>{tr("Gross WPM")}</strong> {tr("counts every character you type, including errors.")}{' '}
-                <strong>{tr("Net WPM")}</strong> {tr("counts only correctly typed characters, providing a truer reflection of\r\n                your productive output. This test calculates and displays Net WPM so your score is never\r\n                artificially inflated by uncorrected mistakes.\r\n              ")}</p>
-            </section>
-
-            {/* Average Typing Speed */}
-            <section>
-              <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Average Typing Speed Benchmarks\r\n              ")}</h2>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("Understanding where your speed sits relative to global benchmarks helps you set realistic\r\n                improvement goals:\r\n              ")}</p>
+                {tr("What WPM Score Should You Aim For?")}
+              </h2>
               <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', listStyleType: 'disc' }}>
                 <li style={{ marginBottom: '0.5rem' }}>
-                  <strong style={{ color: 'var(--text-secondary, #94a3b8)' }}>{tr("1 to 39 WPM — Beginner:")}</strong>{' '}
-                  {tr("Typical of those learning to type or who type with fewer than four fingers.\r\n                ")}</li>
+                  <strong style={{ color: 'var(--text-secondary, #94a3b8)' }}>{tr("Under 40 WPM:")}</strong>{' '}
+                  {tr("Normal if you still look down at the keyboard. Enough for casual messages, slow for timed exams.")}
+                </li>
                 <li style={{ marginBottom: '0.5rem' }}>
-                  <strong style={{ color: 'var(--neon-green, #10b981)' }}>{tr("40 to 59 WPM — Average:")}</strong>{' '}
-                  {tr("The global average for casual typists who have developed basic keyboard habits.\r\n                ")}</li>
+                  <strong style={{ color: 'var(--neon-green, #10b981)' }}>{tr("40 – 60 WPM:")}</strong>{' '}
+                  {tr("Solid everyday office speed. Comfortable for Computer-Delivered IELTS (CDI) and TOEFL writing.")}
+                </li>
                 <li style={{ marginBottom: '0.5rem' }}>
-                  <strong style={{ color: 'var(--neon-cyan, #00f5ff)' }}>{tr("60 to 79 WPM — Proficient:")}</strong>{' '}
-                  {tr("Comfortable for most professional roles. Emails, reports, and documents feel effortless.\r\n                ")}</li>
+                  <strong style={{ color: 'var(--neon-cyan, #00f5ff)' }}>{tr("60 – 90 WPM:")}</strong>{' '}
+                  {tr("Fast touch-typing territory — great for programmers, writers, and remote support roles.")}
+                </li>
                 <li style={{ marginBottom: '0.5rem' }}>
-                  <strong style={{ color: 'var(--neon-orange, #f97316)' }}>{tr("80 to 119 WPM — Speed Typist:")}</strong>{' '}
-                  {tr("Well above average. Developers, writers, and power users typically fall in this range.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.5rem' }}>
-                  <strong style={{ color: 'var(--neon-red, #ff2d55)' }}>{tr("120+ WPM — Blazing Fast:")}</strong>{' '}
-                  {tr("Elite territory. Professional court reporters and ")}<a href="https://www.guinnessworldrecords.com/world-records/fastest-typist" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-cyan)', textDecoration: 'none', fontWeight: '500' }}>{tr("competitive typists ")}<svg xmlns="http://www.w3.org/2000/svg" width="0.9em" height="0.9em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{verticalAlign: 'text-bottom', marginLeft: '0.1rem', marginBottom: '0.1rem'}}><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> {tr("regularly exceed 120 WPM.\r\n                ")}</li>
+                  <strong style={{ color: 'var(--neon-orange, #f97316)' }}>{tr("90+ WPM:")}</strong>{' '}
+                  {tr("Competitive speed. At this pace, staying above 97% accuracy matters more than pushing raw speed.")}
+                </li>
               </ul>
             </section>
 
-            {/* Tips to Improve */}
             <section>
               <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Tips to Improve Your Typing Speed\r\n              ")}</h2>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("1. Accuracy Before Speed\r\n              ")}</h3>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("Chasing speed while making frequent errors trains bad habits. Every mistake you make at high\r\n                speed must later be unlearned. Start deliberately slow, aiming for")}{' '}
-                <strong>{tr("98 percent accuracy")}</strong>{tr(", then allow speed to develop naturally through repetition.\r\n              ")}</p>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("2. Use All Ten Fingers\r\n              ")}</h3>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("Many self-taught typists rely on six or fewer fingers, creating cognitive bottlenecks. Training\r\n                all ten fingers to handle their assigned keyboard zones distributes the load evenly, unlocking\r\n                dramatic speed improvements over time.\r\n              ")}</p>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("3. Practice with Varied Content\r\n              ")}</h3>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("Exclusive practice on common short words builds a limited skill set. Use this test multiple\r\n                modes including quotes, technology, programming, science, numbers, and symbols to develop\r\n                fluency across the full character range your work demands.\r\n              ")}</p>
-              <h3 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem', marginTop: '1.25rem' }}>
-                {tr("4. Consistent Short Sessions Beat Marathon Practice\r\n              ")}</h3>
-              <p style={{ marginBottom: '1.5rem' }}>
-                {tr("Research on ")}<a href="https://en.wikipedia.org/wiki/Motor_learning" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-cyan)', textDecoration: 'none', fontWeight: '500' }}>{tr("skill acquisition ")}<svg xmlns="http://www.w3.org/2000/svg" width="0.9em" height="0.9em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{verticalAlign: 'text-bottom', marginLeft: '0.1rem', marginBottom: '0.1rem'}}><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> {tr("consistently shows that fifteen to thirty minutes of focused daily\r\n                practice produces more durable improvements than occasional two-hour sessions. The brain\r\n                consolidates muscle memory during rest periods between practice sessions.\r\n              ")}</p>
-            </section>
-
-            {/* Touch Typing Guide */}
-            <section>
-              <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Touch Typing Guide: The Foundation of Fast Typing\r\n              ")}</h2>
-              <p style={{ marginBottom: '1rem' }}>
-                <strong>{tr("Touch typing")}</strong> {tr("is the technique of typing using all ten fingers without looking\r\n                at the keyboard, relying entirely on ")}<a href="https://en.wikipedia.org/wiki/Muscle_memory" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-cyan)', textDecoration: 'none', fontWeight: '500' }}>{tr("muscle memory ")}<svg xmlns="http://www.w3.org/2000/svg" width="0.9em" height="0.9em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{verticalAlign: 'text-bottom', marginLeft: '0.1rem', marginBottom: '0.1rem'}}><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>{tr(". It is the single most impactful skill you\r\n                can develop to break through speed plateaus.\r\n              ")}</p>
+                {tr("3 Practical Ways to Get Faster")}
+              </h2>
               <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', listStyleType: 'disc' }}>
-                <li style={{ marginBottom: '0.6rem' }}>
-                  <strong>{tr("Master the Home Row:")}</strong> {tr("Rest your left fingers on A S D F and your right\r\n                  fingers on J K L semicolon. The raised bumps on F and J are your tactile anchors. Always\r\n                  return to this position after every keystroke sequence.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.6rem' }}>
-                  <strong>{tr("Assign Keys to Fingers:")}</strong> {tr("Each finger is responsible for a specific column of\r\n                  keys. Never reach across with the wrong finger. This discipline is what makes touch typing\r\n                  faster than hunt-and-peck at scale.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.6rem' }}>
-                  <strong>{tr("Keep Your Eyes on the Screen:")}</strong> {tr("Resist glancing at the keyboard. Cover your\r\n                  hands with a cloth if needed during early training. Visual dependency on keys is a hard habit\r\n                  to break the longer it persists.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.6rem' }}>
-                  <strong>{tr("Maintain Neutral Posture:")}</strong> {tr("Sit with your back straight, elbows at\r\n                  approximately ninety degrees, and wrists hovering slightly above the keyboard. Poor ")}<a href="https://www.osha.gov/ergonomics" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-cyan)', textDecoration: 'none', fontWeight: '500' }}>{tr("ergonomics ")}<svg xmlns="http://www.w3.org/2000/svg" width="0.9em" height="0.9em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{verticalAlign: 'text-bottom', marginLeft: '0.1rem', marginBottom: '0.1rem'}}><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
-                  {tr("causes fatigue that caps your speed and can damage joints over time.\r\n                ")}</li>
-              </ul>
-            </section>
-
-            {/* Difficulty & Modes */}
-            <section>
-              <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Difficulty Levels and Typing Modes Explained\r\n              ")}</h2>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("This test offers six difficulty levels for word mode, each calibrated to build progressively\r\n                more demanding muscle memory patterns:\r\n              ")}</p>
-              <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.25rem', listStyleType: 'disc' }}>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Easy:")}</strong> {tr("High-frequency two-to-four-letter words. Ideal for beginners building\r\n                  foundational habits.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Medium:")}</strong> {tr("Common five-to-eight-letter words appearing in everyday professional\r\n                  writing.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Hard:")}</strong> {tr("Multi-syllable vocabulary encountered in formal documents and academic\r\n                  writing.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Expert:")}</strong> {tr("Uncommon, sophisticated vocabulary drawn from literature and advanced\r\n                  discourse.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Impossible:")}</strong> {tr("Technical and scientific terminology including long compound words\r\n                  that challenge even elite typists.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Random:")}</strong> {tr("A chaotic blend of all difficulty levels, simulating the\r\n                  unpredictable vocabulary range of real-world typing tasks.\r\n                ")}</li>
-              </ul>
-              <p style={{ marginBottom: '1.5rem' }}>
-                {tr("Beyond words, you can test yourself on real paragraph content from technology, programming,\r\n                science, and fiction; on number sequences that simulate data-entry scenarios; and on symbol\r\n                patterns that mirror code punctuation and special character requirements.\r\n              ")}</p>
-            </section>
-
-            {/* Useful Resources */}
-            <section>
-              <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Useful Typing Resources\r\n              ")}</h2>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("Looking to practice more or learn touch typing from scratch? Check out these excellent free resources:\r\n              ")}</p>
-              <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', listStyleType: 'disc' }}>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <a href="https://www.typingclub.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-green)', textDecoration: 'none', fontWeight: '600' }}>{tr("TypingClub")}</a> {tr("— Comprehensive touch typing courses for all skill levels.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <a href="https://monkeytype.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-green)', textDecoration: 'none', fontWeight: '600' }}>{tr("Monkeytype")}</a> {tr("— Highly customizable minimalistic typing test.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <a href="https://www.keybr.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-green)', textDecoration: 'none', fontWeight: '600' }}>{tr("Keybr")}</a> {tr("— Algorithm-based typing practice focusing on weak keys.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <a href="https://10fastfingers.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-green)', textDecoration: 'none', fontWeight: '600' }}>{tr("10FastFingers")}</a> {tr("— Competitive typing tests and multiplayer typing races.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <a href="https://play.typeracer.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--neon-green)', textDecoration: 'none', fontWeight: '600' }}>{tr("TypeRacer")}</a> {tr("— A gamified typing competition where you race cars by typing.\r\n                ")}</li>
-              </ul>
-            </section>
-
-            {/* IELTS Section */}
-            <section>
-              <h2 style={{ fontWeight: '700', fontSize: '1.4rem', marginBottom: '0.75rem', color: 'var(--neon-cyan)', marginTop: '2rem' }}>
-                {tr("Typing Test for IELTS (CDI) & TOEFL\r\n              ")}</h2>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("If you are preparing for the Computer-Delivered IELTS (CDI) or the TOEFL iBT, your typing speed and accuracy will directly impact your score in the Writing modules. In these exams, you must type essays and reports within a strict time limit (e.g., 150 words in 20 minutes for IELTS Task 1, and 250 words in 40 minutes for Task 2).\r\n              ")}</p>
-              <p style={{ marginBottom: '1rem' }}>
-                {tr("A slow typing speed means you spend less time thinking about vocabulary, grammar, and paragraph structure, and more time hunting for keys. \r\n              ")}</p>
-              <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', listStyleType: 'disc' }}>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Target Speed:")}</strong> {tr("Aim for at least ")}<strong>{tr("35-40 WPM")}</strong> {tr("with high accuracy. This ensures you can comfortably finish your IELTS essays with 5-10 minutes left for proofreading and correcting spelling mistakes.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("How to Practice:")}</strong> {tr("Use our ")}<em>{tr("Paragraph Mode")}</em> {tr("to simulate the real exam environment. Try typing complex academic passages to get used to the vocabulary and punctuation (commas, periods, capital letters) required in IELTS and TOEFL.\r\n                ")}</li>
-                <li style={{ marginBottom: '0.4rem' }}>
-                  <strong>{tr("Accuracy Over Speed:")}</strong> {tr("In language tests, spelling errors will lower your Lexical Resource score. Use our tool to track your accuracy and backspace usage to ensure you are typing correctly the first time.\r\n                ")}</li>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>{tr("Fix accuracy first:")}</strong> {tr("Hitting Backspace kills your Net WPM faster than typing slightly slower. Aim for 97%+ accuracy before pushing speed.")}
+                </li>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>{tr("Stop peeking at the keys:")}</strong> {tr("Keep your index fingers anchored on the raised bumps on F and J. Even 10 minutes a day without looking down breaks the habit within two weeks.")}
+                </li>
+                <li style={{ marginBottom: '0.5rem' }}>
+                  <strong>{tr("Switch out of Easy word mode:")}</strong> {tr("Random short words inflate your WPM. Use Paragraph, Programming, or Symbol mode if you want a realistic benchmark for coding or IELTS writing.")}
+                </li>
               </ul>
             </section>
 
