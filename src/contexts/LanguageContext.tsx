@@ -2,7 +2,7 @@
 
 import React, { createContext, useContext, useCallback, useEffect } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { translations, LANGS, getLangFromPathname, withLangPath } from '../lib/i18n';
+import { translations, LANGS, getLangFromPathname, withLangPath, isLangIndexed } from '../lib/i18n';
 import type { Lang, T } from '../lib/i18n';
 
 const STORAGE_KEY = 'fixedaim-lang';
@@ -50,7 +50,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     t: translations[lang],
     setLang,
     localeHref,
-    langs: LANGS,
+    langs: LANGS.filter((l) => isLangIndexed(l.code)),
   };
 
   return (

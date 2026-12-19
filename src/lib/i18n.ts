@@ -45,6 +45,15 @@ export const LANGS: LangMeta[] = [
 
 export const NON_DEFAULT_LANGS: Lang[] = ['es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ar', 'ko', 'it', 'tr', 'zh', 'hi'];
 
+// Languages currently enabled for search indexing, sitemap.xml, hreflang, and the language switcher.
+// To turn another language back on, add its code here one by one:
+// Paused: 'es', 'pt', 'de', 'fr', 'ja', 'id', 'ru', 'ko', 'it', 'tr', 'zh', 'hi'
+export const INDEXED_LANGS: Lang[] = ['en', 'ar'];
+
+export function isLangIndexed(lang: Lang): boolean {
+  return (INDEXED_LANGS as string[]).includes(lang);
+}
+
 export function getLangFromPathname(pathname: string | null | undefined): Lang {
   if (!pathname) return 'en';
   const seg = pathname.split('/')[1] as Lang | undefined;

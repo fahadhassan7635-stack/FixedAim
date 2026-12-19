@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { NON_DEFAULT_LANGS, withLangPath, type Lang } from './i18n';
+import { INDEXED_LANGS, isLangIndexed, NON_DEFAULT_LANGS, withLangPath, type Lang } from './i18n';
 import {
   TOOL_EDITORIAL_META,
   TOOL_EDITORIAL_ROUTE_PATHS,
@@ -574,7 +574,7 @@ export const ALL_LOCALIZED_META: Record<RouteKey, Record<Lang, RouteMeta>> = {
 
 export function buildHreflangLanguages(path: string): Record<string, string> {
   const languages: Record<string, string> = {};
-  for (const l of ALL_LANGS) {
+  for (const l of INDEXED_LANGS) {
     languages[l] = `${SITE_URL}${withLangPath(path, l)}`;
   }
   languages['x-default'] = `${SITE_URL}${withLangPath(path, 'en')}`;
@@ -585,13 +585,30 @@ export function buildLocalizedMetadata(routeKey: RouteKey, lang: Lang): Metadata
   const path = ALL_ROUTE_PATHS[routeKey];
   const meta = ALL_LOCALIZED_META[routeKey][lang] ?? ALL_LOCALIZED_META[routeKey].en;
   const canonicalUrl = `${SITE_URL}${withLangPath(path, lang)}`;
+  const indexed = isLangIndexed(lang);
 
   return {
     title: meta.title,
     description: meta.description,
+    robots: indexed
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            'max-video-preview': -1,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+          },
+        }
+      : {
+          index: false,
+          follow: true,
+        },
     alternates: {
       canonical: canonicalUrl,
-      languages: buildHreflangLanguages(path),
+      ...(indexed ? { languages: buildHreflangLanguages(path) } : {}),
     },
     openGraph: {
       title: meta.title,

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
-import { withLangPath } from '@/lib/i18n';
-import { ALL_LANGS, buildHreflangLanguages, SITE_URL } from '@/lib/seo-i18n';
+import { INDEXED_LANGS, withLangPath } from '@/lib/i18n';
+import { buildHreflangLanguages, SITE_URL } from '@/lib/seo-i18n';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const dates = {
@@ -58,7 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/terms',
   ];
 
-  const localizedHomeEntries: MetadataRoute.Sitemap = ALL_LANGS.map((lang) => ({
+  const localizedHomeEntries: MetadataRoute.Sitemap = INDEXED_LANGS.map((lang) => ({
     url: `${SITE_URL}${withLangPath('/', lang)}`,
     lastModified: dates.home,
     alternates: {
@@ -67,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const localizedNewToolEntries: MetadataRoute.Sitemap = newTools.flatMap((path) =>
-    ALL_LANGS.map((lang) => ({
+    INDEXED_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
       lastModified: dates.newTools,
       alternates: {
@@ -77,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const localizedCoreToolEntries: MetadataRoute.Sitemap = coreTools.flatMap((path) =>
-    ALL_LANGS.map((lang) => ({
+    INDEXED_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
       lastModified: dates.coreTools,
       alternates: {
@@ -87,7 +87,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const localizedHubEntries: MetadataRoute.Sitemap = hubPages.flatMap((path) =>
-    ALL_LANGS.map((lang) => ({
+    INDEXED_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
       lastModified: dates.hubs,
       alternates: {
@@ -97,7 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const localizedEditorialEntries: MetadataRoute.Sitemap = editorialPages.flatMap((path) =>
-    ALL_LANGS.map((lang) => ({
+    INDEXED_LANGS.map((lang) => ({
       url: `${SITE_URL}${withLangPath(path, lang)}`,
       lastModified: dates.editorial,
       alternates: {
