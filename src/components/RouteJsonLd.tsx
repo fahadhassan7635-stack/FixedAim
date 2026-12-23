@@ -136,7 +136,20 @@ export default function RouteJsonLd() {
         url: pageUrl,
         inLanguage: lang,
       });
-    } else if (routeKey === 'privacy-policy' || routeKey === 'terms') {
+    } else if (routeKey === 'about-us') {
+      graph.push({
+        '@type': 'AboutPage',
+        name: meta.title,
+        description: meta.description,
+        url: pageUrl,
+        inLanguage: lang,
+      });
+    } else if (
+      routeKey === 'privacy-policy' ||
+      routeKey === 'terms' ||
+      routeKey === 'cookie-policy' ||
+      routeKey === 'disclaimer'
+    ) {
       graph.push({
         '@type': 'WebPage',
         name: meta.title,

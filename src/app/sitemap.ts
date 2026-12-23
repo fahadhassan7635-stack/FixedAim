@@ -52,8 +52,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const editorialPages = [
+    '/about-us',
     '/blog',
     '/contact',
+    '/cookie-policy',
+    '/disclaimer',
     '/privacy-policy',
     '/terms',
   ];

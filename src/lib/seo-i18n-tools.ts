@@ -2,14 +2,17 @@ import type { Lang } from './i18n';
 
 export type ToolAndEditorialRouteKey =
   | '3d-aim-trainer'
+  | 'about-us'
   | 'accuracy'
   | 'aim-trainer'
   | 'apm-drill'
   | 'blog'
   | 'contact'
+  | 'cookie-policy'
   | 'cps-rush'
   | 'cps-test'
   | 'dead-pixel-test'
+  | 'disclaimer'
   | 'double-click'
   | 'edpi-calculator'
   | 'f1-reaction'
@@ -33,14 +36,17 @@ export type ToolAndEditorialRouteKey =
 
 export const TOOL_EDITORIAL_ROUTE_PATHS: Record<ToolAndEditorialRouteKey, string> = {
   '3d-aim-trainer': '/3d-aim-trainer',
+  'about-us': '/about-us',
   'accuracy': '/accuracy',
   'aim-trainer': '/aim-trainer',
   'apm-drill': '/apm-drill',
   'blog': '/blog',
   'contact': '/contact',
+  'cookie-policy': '/cookie-policy',
   'cps-rush': '/cps-rush',
   'cps-test': '/cps-test',
   'dead-pixel-test': '/dead-pixel-test',
+  'disclaimer': '/disclaimer',
   'double-click': '/double-click',
   'edpi-calculator': '/edpi-calculator',
   'f1-reaction': '/f1-reaction',
@@ -1895,6 +1901,222 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'माउस संवेदनशीलता कनवर्टर: प्रत्येक गेम में अपना लक्ष्य एक समान रखें | FixedAim',
       description:
         'मुफ़्त माउस संवेदनशीलता कनवर्टर। cm/360 और eDPI का उपयोग करके अपनी सटीक लक्ष्य सेटिंग को Valorant, CS2, एपेक्स, Fortnite, Warzone, Overwatch 2, Rainbow Six Siege, Destiny 2 और PUBG के बीच स्थानांतरित करें।',
+    },
+  },
+  'about-us': {
+    en: {
+      title: 'About Us — Free Gaming Diagnostics & Aim Lab | FixedAim',
+      description:
+        'Learn about FixedAim, our mission to provide free, zero-download browser tools for CPS testing, aim training, keyboard latency checks, and peripheral benchmarks worldwide.',
+    },
+    es: {
+      title: 'Acerca de nosotros: laboratorio de puntería y diagnóstico de juegos gratuito | FixedAim',
+      description:
+        'Conozca más sobre FixAim, nuestra misión de proporcionar herramientas de navegador gratuitas y sin descarga para pruebas de CPS, entrenamiento de puntería.',
+    },
+    pt: {
+      title: 'Sobre nós - Diagnóstico de jogos grátis e laboratório de mira | FixedAim',
+      description:
+        'Saiba mais sobre a FixedAim, nossa missão de fornecer ferramentas de navegador gratuitas e sem download para testes de CPS, treinamento de mira, verificações de.',
+    },
+    de: {
+      title: 'Über uns – Kostenlose Gaming-Diagnose und Aim Lab | FixedAim',
+      description:
+        'Erfahren Sie mehr über FixedAim, unsere Mission, weltweit kostenlose Browser-Tools ohne Download für CPS-Tests, Zieltraining, Tastaturlatenzprüfungen und.',
+    },
+    fr: {
+      title: 'À propos de nous — Diagnostics de jeu gratuits et laboratoire d\'objectifs | FixedAim',
+      description:
+        'Découvrez FixedAim, notre mission consistant à fournir des outils de navigation gratuits et sans téléchargement pour les tests CPS, la formation à la visée, les.',
+    },
+    ja: {
+      title: '私たちについて — 無料のゲーム診断とエイム ラボ | FixedAim',
+      description:
+        'CPS テスト、エイム トレーニング、キーボード レイテンシー チェック、周辺機器ベンチマーク用の無料、ダウンロード不要のブラウザ ツールを世界中に提供するという私たちの使命である、FixedAim について学びましょう。登録不要で、あらゆるデスクトップまたはモバイル デバイスから、高速で無料のブラウザベースのゲーム。',
+    },
+    id: {
+      title: 'Tentang Kami — Diagnostik Game Gratis & Lab Tujuan | FixedAim',
+      description:
+        'Pelajari tentang FixedAim, misi kami untuk menyediakan alat browser gratis tanpa unduhan untuk pengujian CPS, pelatihan bidik, pemeriksaan latensi keyboard, dan.',
+    },
+    ru: {
+      title: 'О нас — Бесплатная игровая диагностика и лаборатория прицеливания | FixedAim',
+      description:
+        'Узнайте о FixAim, нашей миссии по предоставлению бесплатных браузерных инструментов, не требующих загрузки, для тестирования CPS, тренировки прицеливания.',
+    },
+    ar: {
+      title: 'من نحن — مختبر تشخيص الألعاب والهدف المجاني | FixedAim',
+      description:
+        'تعرف على FixedAim، مهمتنا توفير أدوات متصفح مجانية بدون تنزيل لاختبار CPS، والتدريب على التصويب، وفحص زمن استجابة لوحة المفاتيح، ومعايير الأداء الطرفية في جميع.',
+    },
+    ko: {
+      title: '회사 소개 — 무료 게임 진단 및 목표 연구소 | FixedAim',
+      description:
+        '전 세계적으로 CPS 테스트, 조준 훈련, 키보드 대기 시간 확인 및 주변 장치 벤치마크를 위한 다운로드가 필요 없는 무료 브라우저 도구를 제공하려는 당사의 사명인 FixAim에 대해 알아보세요. 등록할 필요 없이 모든 데스크탑이나 모바일 장치에서 빠르고 무료 브라우저 기반 게임 도구에.',
+    },
+    it: {
+      title: 'Chi siamo: diagnostica di gioco gratuita e Aim Lab | FixedAim',
+      description:
+        'Scopri FixedAim, la nostra missione di fornire strumenti browser gratuiti e senza download per test CPS, formazione sulla mira, controlli della latenza della.',
+    },
+    tr: {
+      title: 'Hakkımızda — Ücretsiz Oyun Teşhisi ve Aim Laboratuvarı | FixedAim',
+      description:
+        'Dünya çapında CPS testi, nişan eğitimi, klavye gecikme kontrolleri ve çevre birimi kıyaslamaları için ücretsiz, sıfır indirmeli tarayıcı araçları sağlama.',
+    },
+    zh: {
+      title: '关于我们 — 免费游戏诊断和目标实验室 | FixedAim',
+      description:
+        '了解 FixAim，我们的使命是为全球 CPS 测试、瞄准训练、键盘延迟检查和外设基准测试提供免费、零下载的浏览器工具。零注册即可在任何桌面或移动设备上访问快速、免费的基于浏览器的游戏工具。',
+    },
+    hi: {
+      title: 'हमारे बारे में - निःशुल्क गेमिंग डायग्नोस्टिक्स और ऐम लैब | FixedAim',
+      description:
+        'दुनिया भर में सीपीएस परीक्षण, लक्ष्य प्रशिक्षण, कीबोर्ड विलंबता जांच और परिधीय बेंचमार्क के लिए मुफ्त, शून्य-डाउनलोड ब्राउज़र टूल प्रदान करने के हमारे मिशन.',
+    },
+  },
+  'cookie-policy': {
+    en: {
+      title: 'Cookie Policy — Local Storage & Privacy Controls | FixedAim',
+      description:
+        'Read the FixedAim Cookie Policy to understand how we use browser localStorage for saved scores, Google Analytics, Google AdSense cookies, and how to manage your preferences.',
+    },
+    es: {
+      title: 'Política de cookies: almacenamiento local y controles de privacidad | FixedAim',
+      description:
+        'Lea la Política de cookies de FixAim para comprender cómo utilizamos el almacenamiento local del navegador para las puntuaciones guardadas, Google Analytics, las.',
+    },
+    pt: {
+      title: 'Política de Cookies – Armazenamento Local e Controles de Privacidade | FixedAim',
+      description:
+        'Leia a Política de Cookies da FixedAim para entender como usamos o armazenamento local do navegador para pontuações salvas, Google Analytics, cookies do Google.',
+    },
+    de: {
+      title: 'Cookie-Richtlinie – Lokale Speicherung und Datenschutzkontrollen | FixedAim',
+      description:
+        'Lesen Sie die Cookie-Richtlinie von FixedAim, um zu verstehen, wie wir Browser LocalStorage für gespeicherte Ergebnisse, Google Analytics und Google.',
+    },
+    fr: {
+      title: 'Politique en matière de cookies — Stockage local et contrôles de confidentialité | FixedAim',
+      description:
+        'Lisez la politique en matière de cookies de FixedAim pour comprendre comment nous utilisons le stockage local du navigateur pour les scores enregistrés, Google.',
+    },
+    ja: {
+      title: 'Cookie ポリシー — ローカル ストレージとプライバシー管理 | FixedAim',
+      description:
+        '保存されたスコア、Google Analytics、Google AdSense Cookie にブラウザーの localStorage がどのように使用されるか、およびユーザーの設定を管理する方法については、FixedAim Cookie ポリシーをお読みください。',
+    },
+    id: {
+      title: 'Kebijakan Cookie — Penyimpanan Lokal & Kontrol Privasi | FixedAim',
+      description:
+        'Baca Kebijakan Cookie FixedAim untuk memahami bagaimana kami menggunakan Penyimpanan lokal browser untuk skor yang disimpan, Google Analytics, cookie Google.',
+    },
+    ru: {
+      title: 'Политика использования файлов cookie — локальное хранилище и контроль конфиденциальности | FixedAim',
+      description:
+        'Прочтите Политику использования файлов cookie FixAim, чтобы понять, как мы используем localStorage браузера для сохраненных результатов, Google Analytics, файлы.',
+    },
+    ar: {
+      title: 'سياسة ملفات تعريف الارتباط - ضوابط التخزين والخصوصية المحلية | FixedAim',
+      description:
+        'اقرأ سياسة ملفات تعريف الارتباط FixedAim لفهم كيفية استخدامنا للتخزين المحلي للمتصفح للنتائج المحفوظة، وGoogle Analytics، وملفات تعريف الارتباط Google AdSense،.',
+    },
+    ko: {
+      title: '쿠키 정책 — 로컬 저장 및 개인 정보 보호 제어 | FixedAim',
+      description:
+        '저장된 점수, Google Analytics, Google AdSense 쿠키를 위해 브라우저 localStorage를 사용하는 방법과 귀하의 기본 설정을 관리하는 방법을 이해하려면 FixAim 쿠키 정책을 읽으십시오.',
+    },
+    it: {
+      title: 'Politica sui cookie: archiviazione locale e controlli sulla privacy | FixedAim',
+      description:
+        'Leggi la Politica sui cookie di FixedAim per capire come utilizziamo il localStorage del browser per i punteggi salvati, Google Analytics, i cookie di Google.',
+    },
+    tr: {
+      title: 'Çerez Politikası — Yerel Depolama ve Gizlilik Kontrolleri | FixedAim',
+      description:
+        'Kaydedilen puanlar için tarayıcı localStorage\'ı, Google Analytics\'i, Google AdSense çerezlerini nasıl kullandığımızı ve tercihlerinizi nasıl yöneteceğinizi.',
+    },
+    zh: {
+      title: 'Cookie 政策 — 本地存储和隐私控制 | FixedAim',
+      description:
+        '阅读 FixAim Cookie 政策，了解我们如何使用浏览器本地存储来保存分数、Google Analytics、Google AdSense cookie，以及如何管理您的首选项。零注册即可在任何桌面或移动设备上访问快速、免费的基于浏览器的游戏工具。',
+    },
+    hi: {
+      title: 'कुकी नीति - स्थानीय भंडारण और गोपनीयता नियंत्रण | FixedAim',
+      description:
+        'हम सहेजे गए स्कोर, Google Analytics, Google AdSense कुकीज़ और अपनी प्राथमिकताओं को प्रबंधित करने के लिए ब्राउज़र लोकलस्टोरेज का उपयोग कैसे करते हैं, यह समझने के.',
+    },
+  },
+  'disclaimer': {
+    en: {
+      title: 'Disclaimer — Measurement Accuracy & Terms | FixedAim',
+      description:
+        'Read the FixedAim Disclaimer covering browser-based hardware and network test accuracy, ergonomic guidance, third-party game trademarks, advertisements, and liability limits.',
+    },
+    es: {
+      title: 'Descargo de responsabilidad: términos y precisión de las mediciones | FixedAim',
+      description:
+        'Lea el descargo de responsabilidad de FixAim que cubre la precisión de las pruebas de red y hardware basadas en navegador, orientación ergonómica, marcas.',
+    },
+    pt: {
+      title: 'Isenção de responsabilidade – precisão e termos da medição | FixedAim',
+      description:
+        'Leia o aviso de isenção de responsabilidade da FixedAim que cobre hardware baseado em navegador e precisão de testes de rede, orientação ergonômica, marcas.',
+    },
+    de: {
+      title: 'Haftungsausschluss – Messgenauigkeit und Bedingungen | FixedAim',
+      description:
+        'Lesen Sie den FixedAim-Haftungsausschluss, der sich auf die Genauigkeit von browserbasierten Hardware- und Netzwerktests, ergonomische Hinweise, Spielmarken.',
+    },
+    fr: {
+      title: 'Avis de non-responsabilité — Précision des mesures et conditions | FixedAim',
+      description:
+        'Lisez la clause de non-responsabilité de FixedAim concernant la précision des tests de matériel et de réseau basés sur le navigateur, les conseils ergonomiques.',
+    },
+    ja: {
+      title: '免責事項 — 測定精度と条件 | FixedAim',
+      description:
+        'ブラウザベースのハードウェアとネットワークのテストの精度、人間工学に基づいたガイダンス、サードパーティのゲームの商標、広告、および責任の制限について説明するFixedAimの免責事項をお読みください。登録不要で、あらゆるデスクトップまたはモバイル デバイスから、高速で無料のブラウザベースのゲーム ツールにアクセスできます。',
+    },
+    id: {
+      title: 'Penafian — Akurasi & Ketentuan Pengukuran | FixedAim',
+      description:
+        'Baca Penafian FixedAim yang mencakup akurasi pengujian perangkat keras dan jaringan berbasis browser, panduan ergonomis, merek dagang game pihak ketiga, iklan.',
+    },
+    ru: {
+      title: 'Отказ от ответственности — точность измерений и условия | FixedAim',
+      description:
+        'Прочтите заявление об отказе от ответственности компании FixAim, касающееся точности тестирования оборудования и сети на основе браузера, рекомендаций по.',
+    },
+    ar: {
+      title: 'إخلاء المسؤولية - دقة القياس وشروطه | FixedAim',
+      description:
+        'اقرأ إخلاء مسؤولية FixedAim الذي يغطي دقة اختبار الأجهزة والشبكة المستندة إلى المتصفح، والإرشادات المريحة، والعلامات التجارية لألعاب الطرف الثالث، والإعلانات،.',
+    },
+    ko: {
+      title: '면책 조항 — 측정 정확도 및 용어 | FixedAim',
+      description:
+        '브라우저 기반 하드웨어 및 네트워크 테스트 정확도, 인체공학적 지침, 타사 게임 상표, 광고 및 책임 제한을 다루는 FixAim 면책조항을 읽어보세요. 등록할 필요 없이 모든 데스크탑이나 모바일 장치에서 빠르고 무료 브라우저 기반 게임 도구에 액세스하세요.',
+    },
+    it: {
+      title: 'Dichiarazione di non responsabilità: accuratezza e termini della misurazione | FixedAim',
+      description:
+        'Leggi la Dichiarazione di non responsabilità di FixedAim che copre l\'accuratezza dei test di rete e hardware basati su browser, indicazioni ergonomiche, marchi.',
+    },
+    tr: {
+      title: 'Sorumluluk Reddi — Ölçüm Doğruluğu ve Şartlar | FixedAim',
+      description:
+        'Tarayıcı tabanlı donanım ve ağ testi doğruluğunu, ergonomi kılavuzunu, üçüncü taraf oyun ticari markalarını, reklamları ve sorumluluk sınırlarını kapsayan FixAim.',
+    },
+    zh: {
+      title: '免责声明 — 测量精度和术语 | FixedAim',
+      description:
+        '阅读 FixAim 免责声明，涵盖基于浏览器的硬件和网络测试准确性、人体工程学指导、第三方游戏商标、广告和责任限制。零注册即可在任何桌面或移动设备上访问快速、免费的基于浏览器的游戏工具。',
+    },
+    hi: {
+      title: 'अस्वीकरण - माप सटीकता और शर्तें | FixedAim',
+      description:
+        'ब्राउज़र-आधारित हार्डवेयर और नेटवर्क परीक्षण सटीकता, एर्गोनोमिक मार्गदर्शन, तृतीय-पक्ष गेम ट्रेडमार्क, विज्ञापन और दायित्व सीमा को कवर करने वाले फिक्स्डएआईएम.',
     },
   },
 };
