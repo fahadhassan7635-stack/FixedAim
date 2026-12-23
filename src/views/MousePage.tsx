@@ -156,11 +156,26 @@ export default function MousePage() {
 
       <article style={{ marginTop: '2.5rem', background: 'var(--bg-card, #FFFFFF)', border: '3px solid #000000', boxShadow: '5px 5px 0 0 #000000', padding: '1.75rem' }}>
         <h2 style={{ fontSize: '1.35rem', fontWeight: 900, textTransform: 'uppercase', marginTop: 0, marginBottom: '0.85rem' }}>
-          {tr("Complete Mouse Speed, Switch Health &amp; Precision Testing\n        ")}</h2>
+          {tr("Complete Mouse Speed, Switch Health & Precision Testing\n        ")}</h2>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Competitive mouse performance depends on more than raw click speed. Use the ")}<Link href={localeHref('/cps-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("CPS Test")}</Link> {tr("to measure your clicks per second across 1-second to 100-second intervals using regular, jitter, or butterfly clicking. If you suspect worn mechanical switches or accidental multi-registration, run the ")}<Link href={localeHref('/double-click')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Double Click Test")}</Link> {tr("to inspect microswitch chatter down to the millisecond.\n        ")}</p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("For FPS and MOBA players, pair your click speed drills with the ")}<Link href={localeHref('/mouse-accuracy')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Mouse Accuracy Test")}</Link> {tr("and ")}<Link href={localeHref('/scroll-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Scroll Wheel Test")}</Link> {tr("to evaluate cursor tracking, encoder steps, and overall sensor consistency directly in your browser.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Which Mouse Test Should You Run First?")}
+        </h3>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
+          {tr("If you want to benchmark raw clicking stamina for Minecraft PvP, clicker games, or rhythm titles, start with the 5-second or 10-second CPS Test. If your mouse registers phantom double-clicks during normal desktop browsing or drops drag selections, run the Double Click Test for 20 to 30 clicks to check whether switch debounce is failing. Competitive shooter players migrating from one title to another can use the ")}<Link href={localeHref('/mouse-sensitivity')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Mouse Sensitivity Converter")}</Link> {tr("to preserve identical cm/360 muscle memory across games.")}
+        </p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Mouse Hardware Standards & Benchmark Targets")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: 0 }}>
+          <li><strong>{tr("Regular Clicking:")}</strong> {tr("6–8 CPS is the typical baseline; 8–10 CPS is strong for standard single-finger clicking.")}</li>
+          <li><strong>{tr("Jitter & Butterfly Clicking:")}</strong> {tr("11–18+ CPS is achievable with dedicated technique and low-debounce optical or mechanical switches.")}</li>
+          <li><strong>{tr("Switch Health:")}</strong> {tr("A healthy primary switch should record zero unintended sub-80ms intervals during normal single clicks.")}</li>
+          <li><strong>{tr("Polling & DPI:")}</strong> {tr("Pair a 1000Hz+ polling rate with 400–1600 DPI and disable Windows Enhanced Pointer Precision for consistent tracking.")}</li>
+        </ul>
       </article>
     </div>
   );

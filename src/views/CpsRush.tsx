@@ -729,7 +729,7 @@ export default function CpsRush() {
           {/* Header */}
           <header style={{ textAlign: 'center', marginBottom: '1.2rem' }}>
             <div style={{ display: 'inline-flex', backgroundColor: 'rgba(0,240,255,0.06)', border: '1px solid rgba(0,240,255,0.2)', color: '#00f0ff', fontSize: '11px', fontWeight: 700, padding: '4px 12px', borderRadius: '20px', marginBottom: '0.5rem', letterSpacing: '0.5px' }}>
-              {tr("MOUSE &amp; KEYBOARD SPEED TEST\n            ")}</div>
+              {tr("MOUSE & KEYBOARD SPEED TEST\n            ")}</div>
             <h1 style={{ fontSize: '2.4rem', fontWeight: 900, margin: 0, color: '#00f0ff', letterSpacing: '-0.5px' }}>
               {tr("CPS RUSH\n            ")}</h1>
           </header>
@@ -952,7 +952,7 @@ export default function CpsRush() {
 
               {/* ── 2. HOW DOES THIS CPS RUSH GAME WORK? ── */}
               <h2 style={{ color: 'var(--neon-green, #00ff88)', fontSize: '1.45rem', fontWeight: 700, margin: '2.5rem 0 1rem', borderBottom: '1px solid rgba(255,255,255,0.07)', paddingBottom: '0.5rem' }}>
-                {tr("How Does This CPS Rush Game Work? (Physics &amp; Mechanics)\n              ")}</h2>
+                {tr("How Does This CPS Rush Game Work? (Physics & Mechanics)\n              ")}</h2>
               <p style={{ marginBottom: '1.25rem', color: '#2D3436' }}>
                 {tr("CPS Rush combines arcade runner physics with real-time hardware input monitoring. Here is exactly how the game mechanics function under the hood:\n              ")}</p>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1rem', margin: '1.25rem 0 1.5rem' }}>
@@ -967,12 +967,12 @@ export default function CpsRush() {
                     {tr("When leaping off platform edges, your live CPS provides an instant vertical jump multiplier (scaling with your peak burst speed), allowing skilled clickers to clear massive gaps effortlessly.\n                  ")}</p>
                 </div>
                 <div style={{ background: 'rgba(255,159,67,0.04)', border: '1px solid rgba(255,159,67,0.15)', borderRadius: '10px', padding: '1rem' }}>
-                  <h3 style={{ color: 'var(--neon-orange, #ff9f43)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎮 Dual Input Modes (Mouse &amp; Spacebar)")}</h3>
+                  <h3 style={{ color: 'var(--neon-orange, #ff9f43)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎮 Dual Input Modes (Mouse & Spacebar)")}</h3>
                   <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
                     {tr("You can switch seamlessly between Mouse Mode (primary/secondary mouse buttons) and Keyboard Mode (Spacebar tapping). Train both your trigger finger and keyboard thumb dexterity.\n                  ")}</p>
                 </div>
                 <div style={{ background: 'rgba(168,85,247,0.04)', border: '1px solid rgba(168,85,247,0.15)', borderRadius: '10px', padding: '1rem' }}>
-                  <h3 style={{ color: '#a855f7', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🏁 Distance Countdown &amp; Score")}</h3>
+                  <h3 style={{ color: '#a855f7', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🏁 Distance Countdown & Score")}</h3>
                   <p style={{ fontSize: '0.88rem', color: '#2D3436', margin: 0, lineHeight: '1.6' }}>
                     {tr("A real-time HUD tracks your remaining distance to the finish platform (reducing to 0m). Your final score factors in total speed, peak burst CPS, and platform completion time.\n                  ")}</p>
                 </div>
@@ -988,19 +988,19 @@ export default function CpsRush() {
                   <strong style={{ color: '#fff' }}>{tr("1. Real-Time Biofeedback (Consequence-Driven Training):")}</strong>
                   {tr("In standard tests, you only see a score after the timer expires. In CPS Rush, if your clicking speed drops by even 2–3 CPS, your character immediately decelerates, falling short of incoming jumps. This visual feedback trains your nervous system to maintain an unbroken clicking rhythm.\n                ")}</li>
                 <li>
-                  <strong style={{ color: '#fff' }}>{tr("2. Building Muscular Stamina &amp; Twitch Endurance:")}</strong>
+                  <strong style={{ color: '#fff' }}>{tr("2. Building Muscular Stamina & Twitch Endurance:")}</strong>
                   {tr("While anyone can spam clicks for 1 or 2 seconds, maintaining 12–16+ CPS across an entire 20–30 second platformer run pushes your forearm tendons and fast-twitch muscle fibers to adapt, drastically reducing mid-game finger fatigue.\n                ")}</li>
                 <li>
-                  <strong style={{ color: '#fff' }}>{tr("3. Simulates Real Gaming Multitasking (Minecraft &amp; FPS):")}</strong>
+                  <strong style={{ color: '#fff' }}>{tr("3. Simulates Real Gaming Multitasking (Minecraft & FPS):")}</strong>
                   {tr("In competitive Minecraft 1.8 PvP, you never click in isolation—you must click rapidly while tracking opponents, sprint-jumping, and judging distances. CPS Rush forces your brain to process visual obstacles simultaneously with maximum hand actuation.\n                ")}</li>
                 <li>
-                  <strong style={{ color: '#fff' }}>{tr("4. Speed Pacing &amp; Burst Timing:")}</strong>
+                  <strong style={{ color: '#fff' }}>{tr("4. Speed Pacing & Burst Timing:")}</strong>
                   {tr("You learn how to alternate between a sustainable baseline speed (8–10 CPS) during flat runs and explosive burst clicking (15–20+ CPS) right before launching across wide hazards.\n                ")}</li>
               </ul>
 
               {/* ── 4. PLAYING WITH JITTER CLICK & BUTTERFLY CLICK ── */}
               <h2 style={{ color: 'var(--neon-green, #00ff88)', fontSize: '1.45rem', fontWeight: 700, margin: '2.5rem 0 1rem', borderBottom: '1px solid rgba(255,255,255,0.07)', paddingBottom: '0.5rem' }}>
-                {tr("Play CPS Rush Games with Jitter Click &amp; Butterfly Click\n              ")}</h2>
+                {tr("Play CPS Rush Games with Jitter Click & Butterfly Click\n              ")}</h2>
               <p style={{ marginBottom: '1.25rem', color: '#2D3436' }}>
                 {tr("CPS Rush is the ultimate training arena to test and master competitive clicking techniques. Here is how to apply jitter clicking and butterfly clicking for maximum in-game performance:\n              ")}</p>
 
@@ -1009,7 +1009,7 @@ export default function CpsRush() {
               <p style={{ marginBottom: '1.1rem', color: '#2D3436' }}>
                 {tr("In jitter clicking, you tense the flexor and extensor muscles in your forearm to induce high-frequency micro-tremors, channeling those rapid spasms into your fingertip:\n              ")}</p>
               <ul style={{ marginBottom: '1.5rem', paddingLeft: '1.4rem', color: '#2D3436', lineHeight: '1.85' }}>
-                <li><strong>{tr("Grip &amp; Stabilization:")}</strong> {tr("Rest your wrist firmly on your desk or mousepad. Use a firm claw or fingertip grip to prevent the mouse sensor from drifting while your arm vibrates.")}</li>
+                <li><strong>{tr("Grip & Stabilization:")}</strong> {tr("Rest your wrist firmly on your desk or mousepad. Use a firm claw or fingertip grip to prevent the mouse sensor from drifting while your arm vibrates.")}</li>
                 <li><strong>{tr("Pacing in CPS Rush:")}</strong> {tr("Keep jitter bursts timed with upcoming jump ramps. Since jitter clicking induces forearm muscle fatigue faster than other methods, maintain a steady 10–12 CPS during straight stretches and spike to 14+ CPS on major gap leaps.")}</li>
                 <li><strong>{tr("Safety Tip:")}</strong> {tr("Limit jitter sessions to short runs. If you feel tightness or wrist ache, pause the game (ESC key) and stretch your forearm muscles.")}</li>
               </ul>
@@ -1063,7 +1063,7 @@ export default function CpsRush() {
                     <tr>
                       <td style={{ padding: '0.7rem 0.85rem', fontWeight: 700, color: '#a855f7' }}>{tr("Keyboard Spacebar Mode")}</td>
                       <td style={{ padding: '0.7rem 0.85rem' }}>{tr("8 – 16+ CPS")}</td>
-                      <td style={{ padding: '0.7rem 0.85rem', color: '#a855f7' }}>{tr("Fast &amp; Stable")}</td>
+                      <td style={{ padding: '0.7rem 0.85rem', color: '#a855f7' }}>{tr("Fast & Stable")}</td>
                       <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("High Clearance")}</td>
                       <td style={{ padding: '0.7rem 0.85rem', color: '#10ac84' }}>{tr("Low (Two-Handed)")}</td>
                     </tr>

@@ -1306,8 +1306,8 @@ export default function CPSTestPage() {
       {/* ── HEADER ── */}
       <header style={{ textAlign: 'center', marginBottom: '2rem' }}>
         <div className="section-label" style={{ fontSize: '0.85rem', color: 'var(--neon-cyan, #00f5ff)', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 'bold' }}>{tr("CPS Test")}</div>
-        <h1 className="tool-title" style={{ fontSize: '2.5rem', fontWeight: '900', margin: '0.5rem 0 0.2rem', color: '#fff' }}>{tr("CPS Test — Free Click Speed Test &amp; CPS Counter Online")}</h1>
-        <p className="tool-subtitle" style={{ color: 'var(--text-secondary, #94a3b8)', fontSize: '1rem', margin: '0' }}>{tr("Free ")}<strong style={{color:'#fff'}}>{tr("CPS Test")}</strong> {tr("— measure your ")}<strong style={{color:'#fff'}}>{tr("clicks per second")}</strong> {tr("with left &amp; right click modes. Kohi click test, jitter click test, drag click test, butterfly click — all in one ")}<strong style={{color:'#fff'}}>{tr("click speed tester")}</strong>{tr(". No download required.")}</p>
+        <h1 className="tool-title" style={{ fontSize: '2.5rem', fontWeight: '900', margin: '0.5rem 0 0.2rem', color: '#fff' }}>{tr("CPS Test — Free Click Speed Test & CPS Counter Online")}</h1>
+        <p className="tool-subtitle" style={{ color: 'var(--text-secondary, #94a3b8)', fontSize: '1rem', margin: '0' }}>{tr("Free ")}<strong style={{color:'#fff'}}>{tr("CPS Test")}</strong> {tr("— measure your ")}<strong style={{color:'#fff'}}>{tr("clicks per second")}</strong> {tr("with left & right click modes. Kohi click test, jitter click test, drag click test, butterfly click — all in one ")}<strong style={{color:'#fff'}}>{tr("click speed tester")}</strong>{tr(". No download required.")}</p>
       </header>
 
       {/* ── DURATION SELECTOR & CONTROLS ── */}

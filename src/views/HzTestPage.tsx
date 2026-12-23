@@ -812,16 +812,16 @@ export default function HzTestPage() {
         <ChevronRight size={13} />
         <Link href={localeHref("/device")} style={{ color: 'inherit', textDecoration: 'none' }}>{tr("Device Test")}</Link>
         <ChevronRight size={13} />
-        <span style={{ color: '#2B4EDB', fontWeight: 800 }}>{tr("Page Speed &amp; Hz Test")}</span>
+        <span style={{ color: '#2B4EDB', fontWeight: 800 }}>{tr("Page Speed & Hz Test")}</span>
       </nav>
 
       {/* HEADER */}
       <header style={{ marginBottom: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
           <div style={{ display: 'inline-block', padding: '0.3rem 0.8rem', background: '#FFE033', border: '2px solid #000000', boxShadow: '2px 2px 0 0 #000000', fontWeight: 900, fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.75rem' }}>
-            {tr("Hardware &amp; Performance Telemetry · 100% Free\n          ")}</div>
+            {tr("Hardware & Performance Telemetry · 100% Free\n          ")}</div>
           <h1 style={{ fontSize: 'clamp(1.8rem, 4.5vw, 2.8rem)', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '-0.02em', margin: '0 0 8px', lineHeight: 1.1 }}>
-            {tr("Page Speed &amp; ")}<span style={{ color: '#2B4EDB' }}>{tr("Hz Test Tool")}</span>
+            {tr("Page Speed & ")}<span style={{ color: '#2B4EDB' }}>{tr("Hz Test Tool")}</span>
           </h1>
           <p style={{ maxWidth: '65ch', color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.6', margin: 0 }}>
             {tr("Test your screen refresh rate (Hz), FPS, motion smoothness, page speed, Core Web Vitals, input latency, and CPU performance live in your browser.\n          ")}</p>
@@ -876,7 +876,7 @@ export default function HzTestPage() {
           <h3>{tr("Frame Time Graph")}</h3>
           <canvas id="hzC" width="860" height="240" style={{ width: '100%', height: '160px', background: '#0D1117', border: '3px solid #000', boxShadow: '3px 3px 0 0 #000' }}></canvas>
 
-          <h3>{tr("Frame Statistics &amp; Jitter")}</h3>
+          <h3>{tr("Frame Statistics & Jitter")}</h3>
           <div className="stat-grid" style={{ marginTop: '12px' }} id="hzG"></div>
         </div>
       </section>
@@ -908,13 +908,13 @@ export default function HzTestPage() {
       {/* PANEL 3: PAGE SPEED & CORE WEB VITALS */}
       <section style={{ display: activeTab === 'ps' ? 'block' : 'none' }}>
         <div className="hz-card">
-          <h2>{tr("Page Speed Test &amp; Core Web Vitals")}</h2>
-          <h3>{tr("Load &amp; Performance Metrics")}</h3>
+          <h2>{tr("Page Speed Test & Core Web Vitals")}</h2>
+          <h3>{tr("Load & Performance Metrics")}</h3>
           <div className="stat-grid" style={{ marginTop: '10px' }} id="psG"></div>
 
           <div style={{ margin: '18px 0 10px', display: 'flex', alignItems: 'center', gap: '12px' }}>
             <button className="hz-btn" type="button" onClick={() => window.location.reload()}>
-              {tr("🔄 Reload &amp; Re-measure\n            ")}</button>
+              {tr("🔄 Reload & Re-measure\n            ")}</button>
             <span style={{ fontWeight: 800, fontSize: '1rem' }}>
               {tr("Overall Score: ")}<b id="psS" style={{ color: '#16a34a', fontSize: '1.3rem' }}>--</b>/100
             </span>
@@ -963,7 +963,7 @@ export default function HzTestPage() {
       {/* PANEL 5: CPU BENCHMARK */}
       <section style={{ display: activeTab === 'cp' ? 'block' : 'none' }}>
         <div className="hz-card">
-          <h2>{tr("CPU &amp; Timer Precision Benchmark")}</h2>
+          <h2>{tr("CPU & Timer Precision Benchmark")}</h2>
           <div style={{ marginBottom: '18px' }}>
             <button className="hz-btn" id="cpGo" type="button">
               {tr("▶ Run CPU Benchmark\n            ")}</button>
@@ -980,12 +980,12 @@ export default function HzTestPage() {
       {/* PANEL 6: SYSTEM & HISTORY */}
       <section style={{ display: activeTab === 'sy' ? 'block' : 'none' }}>
         <div className="hz-card">
-          <h2>{tr("System &amp; Network Telemetry")}</h2>
+          <h2>{tr("System & Network Telemetry")}</h2>
           <table className="hz-table" id="syT"></table>
         </div>
 
         <div className="hz-card">
-          <h2>{tr("Benchmark Results &amp; History")}</h2>
+          <h2>{tr("Benchmark Results & History")}</h2>
           <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', margin: '12px 0 16px' }}>
             <button className="hz-btn" id="runAll" type="button">{tr("▶ Run All Tests")}</button>
             <button className="hz-btn" id="cpJs" type="button" style={{ background: '#FFF', color: '#000' }}>{tr("Copy JSON")}</button>
@@ -999,7 +999,7 @@ export default function HzTestPage() {
       {/* SEO ARTICLE & COMPARISON GUIDE */}
       <article style={{ marginTop: '3.5rem' }}>
         <h2 style={{ fontSize: '1.8rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '-0.02em', margin: '0 0 1rem' }}>
-          {tr("Understanding Screen Refresh Rate (Hz) &amp; Display Motion\n        ")}</h2>
+          {tr("Understanding Screen Refresh Rate (Hz) & Display Motion\n        ")}</h2>
         <p style={{ lineHeight: 1.7, color: 'var(--text-secondary)', marginBottom: '1.25rem' }}>
           {tr("Monitor refresh rate (expressed in Hertz or Hz) defines the number of individual frames your display panel can refresh every second. While 60 Hz has historically served as the office baseline, modern gaming and pro-creatives demand 120Hz, 144Hz, 240Hz, or 360Hz to reduce input latency and eliminate motion blur.\n        ")}</p>
 

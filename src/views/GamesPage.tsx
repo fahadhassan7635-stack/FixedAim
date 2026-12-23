@@ -152,8 +152,20 @@ export default function GamesPage() {
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Repetitive drills work, but interactive skill games keep your focus sharp while training the exact same hand-eye coordination, mouse control, and APM endurance required in competitive esports. Challenge your rapid targeting in ")}<Link href={localeHref('/space-defense')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Space Defense")}</Link>{tr(", test micro-timing and obstacle dodging in ")}<Link href={localeHref('/space-waves')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Space Waves")}</Link>{tr(", or push your actions per minute in the ")}<Link href={localeHref('/apm-drill')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("APM Drill")}</Link>.
         </p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Every game in the FixedAim Arcade runs smoothly in your browser at native monitor refresh rates with instant restarts and zero signups, making them ideal for quick 5-minute warm-ups between ranked queues or relaxing reflex sessions.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("What Each Arcade Game Trains")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: '0.9rem' }}>
+          <li><strong>{tr("Space Defense:")}</strong> {tr("Trains rapid target prioritization, cursor flicking, and multi-target tracking under pressure.")}</li>
+          <li><strong>{tr("Space Waves:")}</strong> {tr("Develops rhythm-based hold-and-release timing, micro-dodge precision, and visual anticipation.")}</li>
+          <li><strong>{tr("Voyager Game:")}</strong> {tr("Builds sustained spatial awareness and obstacle avoidance at escalating speeds.")}</li>
+          <li><strong>{tr("APM Drill & CPS Rush:")}</strong> {tr("Pushes multi-input actions per minute and burst clicking endurance for RTS, MOBA, and PvP players.")}</li>
+        </ul>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+          {tr("For structured mechanical benchmarking alongside arcade play, pair these games with our ")}<Link href={localeHref('/cps-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("CPS Test")}</Link> {tr("and ")}<Link href={localeHref('/reaction-time')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Reaction Time Test")}</Link> {tr("to track measurable millisecond and click-rate gains over time.")}
+        </p>
       </article>
     </div>
   );

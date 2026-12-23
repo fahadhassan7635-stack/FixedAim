@@ -597,7 +597,7 @@ export default function HomePage() {
         <div className="why-matter-card" style={{ padding: 'clamp(1.5rem, 4vw, 2.5rem)' }}>
           <div className="section-label">{tr("ABOUT FIXED AIM")}</div>
           <h2 style={{ fontSize: 'clamp(1.6rem, 3.2vw, 2.2rem)', fontWeight: 900, textTransform: 'uppercase', marginBottom: '1.25rem', lineHeight: 1.15 }}>
-            {tr("BROWSER-BASED GAMING BENCHMARKS, TYPING DRILLS &amp; HARDWARE DIAGNOSTICS\n          ")}</h2>
+            {tr("BROWSER-BASED GAMING BENCHMARKS, TYPING DRILLS & HARDWARE DIAGNOSTICS\n          ")}</h2>
           <div className="why-matter-desc" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', fontSize: '0.95rem', fontWeight: 600, lineHeight: 1.7 }}>
             <div>
               <p style={{ marginTop: 0 }}>

@@ -553,6 +553,29 @@ export default function DoubleClickPage() {
           {tr("If your mouse software lets you raise the debounce delay (e.g. from 2 ms to 8–10 ms), that can mask mild chatter temporarily. Optical switches don't suffer from this issue because they use a light beam instead of metal contacts, so upgrading or soldering in a fresh switch is the permanent fix.")}
         </p>
 
+        <div style={{ marginTop: '2.5rem', marginBottom: '2rem' }}>
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 900, color: '#000000', marginBottom: '0.65rem', textTransform: 'uppercase' }}>
+            {tr("What Is a Mouse Double Click Test?")}
+          </h2>
+          <p style={{ color: '#2D3436', fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '1rem' }}>
+            {tr("A Double Click Test measures the exact millisecond interval between two consecutive mouse clicks and detects whether your mouse microswitch registers unintended phantom clicks. Mechanical switches (such as Omron, Kailh, or Huano) wear down over millions of actuations, causing contact bounce—commonly known as mouse chatter—where a single physical press sends two rapid signals within 10 to 60 milliseconds.")}
+          </p>
+          <h3 style={{ fontSize: '1.08rem', fontWeight: 800, color: '#000000', marginBottom: '0.5rem' }}>
+            {tr("How to Diagnose Switch Chatter vs Intentional Double-Clicking")}
+          </h3>
+          <ul style={{ color: '#2D3436', fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: '1rem' }}>
+            <li><strong>{tr("Faulty Switch Check:")}</strong> {tr("Select Normal (500 ms) or Hard (300 ms) mode and perform 25 slow, deliberate single clicks spaced 1 second apart. Any interval under 80 ms or any unexpected success indicates switch bounce.")}</li>
+            <li><strong>{tr("Speed Benchmark:")}</strong> {tr("Switch to Pro (200 ms) mode and click twice as fast as possible to measure your minimum human double-click interval and consistency.")}</li>
+            <li><strong>{tr("Drag-and-Drop Verification:")}</strong> {tr("If your mouse drops highlighted text or closes browser tabs on a single click, your primary switch debounce is likely failing.")}</li>
+          </ul>
+          <h3 style={{ fontSize: '1.08rem', fontWeight: 800, color: '#000000', marginBottom: '0.5rem' }}>
+            {tr("Common Fixes for Accidental Double-Clicks")}
+          </h3>
+          <p style={{ color: '#2D3436', fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+            {tr("Before replacing your mouse, raise the debounce time in your mouse software (for example, from 2 ms to 8–12 ms), test a different USB port to rule out polling instability, or blow compressed air gently under the button shell to clear static and dust. If you want to test sustained clicking speed instead, try our CPS Test or Mouse Accuracy Test.")}
+          </p>
+        </div>
+
         <section aria-label={tr("Frequently Asked Questions")} style={{ marginBottom: '3rem', marginTop: '2.5rem' }}>
           <h2 style={{
             fontWeight: 900, fontSize: '1.75rem', color: '#000000',

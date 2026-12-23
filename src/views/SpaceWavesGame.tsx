@@ -910,7 +910,7 @@ export default function SpaceWavesGame() {
         <Breadcrumb />
 
         <div className="sw-page-header">
-          <span className="sw-page-badge">{tr("Mouse &amp; Keyboard Speed Test")}</span>
+          <span className="sw-page-badge">{tr("Mouse & Keyboard Speed Test")}</span>
           <h1 className="sw-page-title">{tr("SPACE WAVES")}</h1>
         </div>
 
@@ -1106,6 +1106,13 @@ export default function SpaceWavesGame() {
           <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Master Micro-Taps:")}</strong> {tr("Short, rhythmic taps keep your ship level in narrow passages instead of over-correcting into the top or bottom border.")}</li>
           <li style={{ marginBottom: '0.45rem' }}><strong>{tr("Practice in Shorter Sessions:")}</strong> {tr("If you struggle with rapid click timing, warm up on our Spacebar Counter or CPS Test before attempting harder Space Waves levels.")}</li>
         </ul>
+
+        <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1.15rem', fontWeight: '700', margin: '1.5rem 0 0.5rem' }}>
+          {tr("Keyboard vs Mouse Input & Polling Consistency")}
+        </h3>
+        <p style={{ marginBottom: '1.25rem', color: '#9ca3af' }}>
+          {tr("Both mouse clicks and keyboard presses work in Space Waves, but many rhythm-game players prefer the Spacebar or Up Arrow because mechanical key switches offer predictable travel distance and crisp tactile feedback. If you use a mouse, ensure your polling rate is set to 500Hz or 1000Hz and disable browser smooth-scrolling extensions that can introduce frame-pacing stutter during tight corridor sections.")}
+        </p>
 
         <h3 style={{ color: 'var(--neon-cyan, #00f5ff)', fontSize: '1.15rem', fontWeight: '700', margin: '1.5rem 0 0.5rem' }}>
           {tr("Frequently Asked Questions")}

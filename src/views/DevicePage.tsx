@@ -205,7 +205,7 @@ export default function DevicePage() {
 
       {/* HARDWARE DIAGNOSTICS TIPS */}
       <div className="cod-tip-box">
-        <div className="cod-tip-title">{tr("Hardware Calibration &amp; Optimization Tips")}</div>
+        <div className="cod-tip-title">{tr("Hardware Calibration & Optimization Tips")}</div>
         <p className="cod-tip-intro">
           {tr("Accurate hardware testing requires zero interference. Follow these calibration tips before diagnosing your peripherals:\n        ")}</p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
@@ -227,9 +227,18 @@ export default function DevicePage() {
         <h2 style={{ fontSize: '1.35rem', fontWeight: 900, textTransform: 'uppercase', marginTop: 0, marginBottom: '0.85rem' }}>
           {tr("Instant Browser Hardware Diagnostics — Zero Downloads\n        ")}</h2>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
-          {tr("Before blaming your aim or blaming game servers, verify that your monitor, audio gear, and peripherals are operating at full specification. Our ")}<Link href={localeHref('/hz-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Screen Refresh Rate (Hz) &amp; Speed Test")}</Link> {tr("measures true browser frame pacing and UFO motion smoothness to confirm your 144Hz, 240Hz, or 360Hz panel isn&apos;t stuck at 60Hz.\n        ")}</p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
-          {tr("Just bought a new laptop or monitor? Use the ")}<Link href={localeHref('/dead-pixel-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Dead Pixel Test")}</Link> {tr("to inspect solid color patterns for stuck subpixels, and run the ")}<Link href={localeHref('/speaker-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Speaker &amp; Audio Test")}</Link> {tr("to check left/right stereo imaging, bass response, and phase polarity in seconds.\n        ")}</p>
+          {tr("Before blaming your aim or blaming game servers, verify that your monitor, audio gear, and peripherals are operating at full specification. Our ")}<Link href={localeHref('/hz-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Screen Refresh Rate (Hz) & Speed Test")}</Link> {tr("measures true browser frame pacing and UFO motion smoothness to confirm your 144Hz, 240Hz, or 360Hz panel isn't stuck at 60Hz.\n        ")}</p>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
+          {tr("Just bought a new laptop or monitor? Use the ")}<Link href={localeHref('/dead-pixel-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Dead Pixel Test")}</Link> {tr("to inspect solid color patterns for stuck subpixels, and run the ")}<Link href={localeHref('/speaker-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Speaker & Audio Test")}</Link> {tr("to check left/right stereo imaging, bass response, and phase polarity in seconds.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Pre-Match & New-Hardware Inspection Checklist")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: 0 }}>
+          <li><strong>{tr("Display Refresh Rate:")}</strong> {tr("Confirm Windows/macOS display settings and browser hardware acceleration are enabled so your monitor outputs its full Hz.")}</li>
+          <li><strong>{tr("Panel Uniformity:")}</strong> {tr("Cycle through pure red, green, blue, black, and white screens in fullscreen to catch dead pixels or backlight bleed within your return window.")}</li>
+          <li><strong>{tr("Audio Imaging:")}</strong> {tr("Test left and right channels independently to ensure headset cables or USB DACs aren't reversed or summed to mono.")}</li>
+          <li><strong>{tr("Peripheral Switches:")}</strong> {tr("Follow up with the ")}<Link href={localeHref('/double-click')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Double Click Test")}</Link> {tr("and ")}<Link href={localeHref('/key-visualizer')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Key Visualizer")}</Link> {tr("to rule out hardware chatter.")}</li>
+        </ul>
       </article>
     </div>
   );

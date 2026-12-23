@@ -1259,7 +1259,7 @@ export default function SpaceDefensePage() {
           {/* Main Title */}
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
             <h2 style={{ color: '#fff', fontSize: '2.2rem', fontWeight: 800, margin: '0 0 0.75rem', letterSpacing: '-0.5px' }}>
-              {tr("Space Defense: Meteor Shooter &amp; CPS Aim Trainer\n            ")}</h2>
+              {tr("Space Defense: Meteor Shooter & CPS Aim Trainer\n            ")}</h2>
             <p style={{ color: 'var(--neon-cyan)', fontSize: '1rem', fontWeight: 600, margin: 0 }}>
               {tr("Master rapid targeting, burst clicking speed, and tactical evasion in deep space\n            ")}</p>
           </div>
@@ -1295,13 +1295,13 @@ export default function SpaceDefensePage() {
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1.5rem', color: '#2D3436' }}>
             <li style={{ marginBottom: '0.6rem' }}><strong style={{ color: '#fff' }}>{tr("Dual Input Navigation:")}</strong> {tr("Maneuver your ship along the horizontal defense plane using ")}<kbd style={{ background: '#111827', border: '1px solid #374151', padding: '2px 6px', borderRadius: '4px', color: '#00f5ff' }}>A / D</kbd>, <kbd style={{ background: '#111827', border: '1px solid #374151', padding: '2px 6px', borderRadius: '4px', color: '#00f5ff' }}>{tr("Left / Right Arrow")}</kbd>{tr(", or tap controls on mobile.")}</li>
             <li style={{ marginBottom: '0.6rem' }}><strong style={{ color: '#fff' }}>{tr("Flexible Firing Mechanics:")}</strong> {tr("Fire plasma bolts using ")}<kbd style={{ background: '#111827', border: '1px solid #374151', padding: '2px 6px', borderRadius: '4px', color: '#00f5ff' }}>{tr("Left Mouse Click")}</kbd>, <kbd style={{ background: '#111827', border: '1px solid #374151', padding: '2px 6px', borderRadius: '4px', color: '#00f5ff' }}>{tr("Spacebar")}</kbd>{tr(", or the ")}<kbd style={{ background: '#111827', border: '1px solid #374151', padding: '2px 6px', borderRadius: '4px', color: '#00f5ff' }}>F</kbd> {tr("key. Faster clicking produces immediate cyclic rate advantages.")}</li>
-            <li style={{ marginBottom: '0.6rem' }}><strong style={{ color: '#fff' }}>{tr("Wave Scaling &amp; Boss Raids:")}</strong> {tr("Meteors speed up and cluster closer together each wave. Level 5, 10, 15, and beyond feature armored Bosses that demand concentrated 10+ CPS firing.")}</li>
+            <li style={{ marginBottom: '0.6rem' }}><strong style={{ color: '#fff' }}>{tr("Wave Scaling & Boss Raids:")}</strong> {tr("Meteors speed up and cluster closer together each wave. Level 5, 10, 15, and beyond feature armored Bosses that demand concentrated 10+ CPS firing.")}</li>
             <li style={{ marginBottom: '0.6rem' }}><strong style={{ color: '#fff' }}>{tr("Power-Up Drops:")}</strong> {tr("Destroying special meteors releases glowing power-up orbs. Collecting them grants immediate tactical perks like double projectile spread or 50% cooldown reductions.")}</li>
           </ul>
 
           {/* 3. How Space Defense Improves Your CPS & Aim */}
           <h2 style={{ color: '#fff', fontSize: '1.5rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1rem' }}>
-            {tr("How Does Space Defense Help You Improve Your CPS &amp; Aim?\n          ")}</h2>
+            {tr("How Does Space Defense Help You Improve Your CPS & Aim?\n          ")}</h2>
           <p style={{ marginBottom: '1rem' }}>
             {tr("Standard static CPS click tests measure isolated clicking speed in a vacuum. Space Defense takes click speed testing into an active combat environment:\n          ")}</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0 2rem' }}>

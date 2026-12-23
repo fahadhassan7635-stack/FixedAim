@@ -147,11 +147,26 @@ export default function AimPage() {
 
       <article style={{ marginTop: '2.5rem', background: 'var(--bg-card, #FFFFFF)', border: '3px solid #000000', boxShadow: '5px 5px 0 0 #000000', padding: '1.75rem' }}>
         <h2 style={{ fontSize: '1.35rem', fontWeight: 900, textTransform: 'uppercase', marginTop: 0, marginBottom: '0.85rem' }}>
-          {tr("Train FPS Flicks, Tracking &amp; Sub-200ms Reflexes\n        ")}</h2>
+          {tr("Train FPS Flicks, Tracking & Sub-200ms Reflexes\n        ")}</h2>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Consistent aim in tactical shooters like Valorant, CS2, and Apex Legends combines fast visual processing with clean mouse muscle memory. Start your warm-up with the ")}<Link href={localeHref('/reaction-time')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Reaction Time Test")}</Link> {tr("or ")}<Link href={localeHref('/f1-reaction')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("F1 Reaction Test")}</Link> {tr("to establish your baseline visual reflex speed in milliseconds.\n        ")}</p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Once warmed up, move into the ")}<Link href={localeHref('/aim-trainer')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("2D Aim Trainer")}</Link> {tr("for rapid target acquisition and click timing, or launch the full-screen ")}<Link href={localeHref('/3d-aim-trainer')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("3D Aim Trainer")}</Link> {tr("to practice 360-degree crosshair placement, pistol flicks, sniper scoping, and tracking without installing large game clients.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("How to Build a 15-Minute Daily Aim & Reflex Routine")}
+        </h3>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
+          {tr("Short, focused warm-ups outperform marathon grinding. Spend 3 minutes on the Reaction Time Test to wake up visual focus, 5 minutes in 2D Aim Trainer focusing on 95%+ accuracy before speed, and 5 minutes in 3D Aim Trainer practicing micro-adjustments. Use the ")}<Link href={localeHref('/edpi-calculator')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("eDPI Calculator")}</Link> {tr("to keep your sensitivity consistent across Valorant, CS2, Overwatch 2, and Apex Legends.")}
+        </p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Visual Reaction & Accuracy Benchmarks")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: 0 }}>
+          <li><strong>{tr("Average Visual Reaction:")}</strong> {tr("230–270 ms on a standard 60Hz–144Hz desktop monitor.")}</li>
+          <li><strong>{tr("Competitive FPS Reflex:")}</strong> {tr("160–200 ms with low variance across 5+ consecutive attempts.")}</li>
+          <li><strong>{tr("Target Accuracy:")}</strong> {tr("Aim for 90–95% hit accuracy before increasing target speed or shrinking target size.")}</li>
+          <li><strong>{tr("Display & Input Lag:")}</strong> {tr("Higher refresh rates (144Hz–240Hz) and low-latency wired mice measurably tighten reaction consistency.")}</li>
+        </ul>
       </article>
     </div>
   );

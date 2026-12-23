@@ -147,8 +147,23 @@ export default function KeyboardPage() {
           {tr("Why Benchmark Your Keyboard Performance Online?\n        ")}</h2>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Your keyboard is your primary input device for both competitive gaming and daily productivity. Whether you are trying to break past 100 WPM on a ")}<Link href={localeHref('/typing-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Typing Speed Test")}</Link>{tr(", verify N-key rollover (NKRO) and switch actuation with our ")}<Link href={localeHref('/key-visualizer')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Key Visualizer")}</Link>{tr(", or drill rapid thumb presses in the ")}<Link href={localeHref('/spacebar')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Spacebar Counter")}</Link>{tr(", measuring real-time input accuracy exposes hidden bottlenecks before they cost you in matches or work.\n        ")}</p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Every FixedAim keyboard tool runs locally in your browser with sub-millisecond JavaScript event timing. No downloads or accounts are required—simply pick a test above to measure net WPM, raw character accuracy, key rollover, and sustained actuation consistency across mechanical, optical, or laptop keyboards.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("How to Diagnose Keyboard Ghosting, Latency & Typing Bottlenecks")}
+        </h3>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
+          {tr("Start with the Key Visualizer and press common gaming chord combinations (such as W + A + Shift + Space + R) simultaneously to confirm full N-key rollover without ghosting. Next, run the ")}<Link href={localeHref('/keyboard-latency')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Keyboard Latency Test")}</Link> {tr("to measure key-press release timing and polling consistency, and use the ")}<Link href={localeHref('/accuracy')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Accuracy Test")}</Link> {tr("to isolate mistyped keys before pushing for higher WPM.")}
+        </p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Typing Speed & Input Benchmarks")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: 0 }}>
+          <li><strong>{tr("Average Typing Speed:")}</strong> {tr("40–55 WPM with 92%+ accuracy is typical for everyday desktop use.")}</li>
+          <li><strong>{tr("Fast & Competitive Typing:")}</strong> {tr("75–110+ WPM with 96%+ accuracy indicates strong touch-typing muscle memory.")}</li>
+          <li><strong>{tr("Spacebar Speed:")}</strong> {tr("6–8 hits per second is average; 10–14+ hits per second is competitive for rhythm and movement games.")}</li>
+          <li><strong>{tr("Switch & Polling:")}</strong> {tr("1000Hz keyboards and rapid-trigger Hall-effect switches minimize actuation delay during fast counter-strafing.")}</li>
+        </ul>
       </article>
     </div>
   );

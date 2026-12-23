@@ -175,7 +175,7 @@ export default function BenchmarkPage() {
       </div>
 
       <div className="cod-tip-box">
-        <div className="cod-tip-title" style={{ color: '#00f5ff' }}>{tr("System &amp; Network Benchmark Tips")}</div>
+        <div className="cod-tip-title" style={{ color: '#00f5ff' }}>{tr("System & Network Benchmark Tips")}</div>
         <p style={{ color: 'inherit', opacity: 0.85, fontSize: '0.875rem', lineHeight: '1.7', marginBottom: '1.25rem' }}>
           {tr("Reliable benchmark numbers require a clean testing environment. Follow these guidelines before testing your network.\n        ")}</p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
@@ -195,11 +195,19 @@ export default function BenchmarkPage() {
 
       <article style={{ marginTop: '2.5rem', background: 'var(--bg-card, #FFFFFF)', border: '3px solid #000000', boxShadow: '5px 5px 0 0 #000000', padding: '1.75rem' }}>
         <h2 style={{ fontSize: '1.35rem', fontWeight: 900, textTransform: 'uppercase', marginTop: 0, marginBottom: '0.85rem' }}>
-          {tr("Evaluate Connection Stability &amp; Cognitive Recall Together\n        ")}</h2>
+          {tr("Evaluate Connection Stability & Cognitive Recall Together\n        ")}</h2>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Peak gaming and productivity performance requires both a rock-solid internet connection and sharp mental recall. Run the ")}<Link href={localeHref('/internet-speed')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Internet Speed Test")}</Link> {tr("to measure real-time download and upload throughput alongside ping latency, jitter, and packet loss—critical numbers for eliminating rubberbanding and hit-registration delays.\n        ")}</p>
-        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
+        <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
           {tr("Alongside network diagnostics, challenge your short-term visual and sequence recall in our ")}<Link href={localeHref('/memory-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Memory Test")}</Link> {tr("suite featuring card match, pattern echo, number span, and spatial recall modes. Looking for hardware checks? Visit the ")}<Link href={localeHref('/device')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Device Test Hub")}</Link> {tr("for screen and audio tools.\n        ")}</p>
+        <h3 style={{ fontSize: '1.08rem', fontWeight: 800, marginTop: '1.25rem', marginBottom: '0.5rem' }}>
+          {tr("Interpreting Your Network & Cognitive Scores")}
+        </h3>
+        <ul style={{ fontSize: '0.94rem', lineHeight: 1.7, paddingLeft: '1.25rem', marginBottom: 0 }}>
+          <li><strong>{tr("Ping & Jitter:")}</strong> {tr("Under 30 ms ping with under 5 ms jitter is ideal for competitive FPS; high jitter causes inconsistent hit registration even when download speed is fast.")}</li>
+          <li><strong>{tr("Packet Loss:")}</strong> {tr("Any sustained packet loss above 0% points to Wi-Fi interference, bufferbloat, or ISP routing issues.")}</li>
+          <li><strong>{tr("Memory Span:")}</strong> {tr("Average working memory holds 7±2 items; regular pattern and sequence drills help sharpen focus during long gaming or study sessions.")}</li>
+        </ul>
       </article>
     </div>
   );

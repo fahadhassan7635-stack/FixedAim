@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
-import { INDEXED_LANGS, withLangPath } from '@/lib/i18n';
-import { buildHreflangLanguages, SITE_URL } from '@/lib/seo-i18n';
+import { INDEXED_LANGS } from '@/lib/i18n';
+import { buildFullUrl, buildHreflangLanguages } from '@/lib/seo-i18n';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const dates = {
@@ -59,7 +59,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const localizedHomeEntries: MetadataRoute.Sitemap = INDEXED_LANGS.map((lang) => ({
-    url: `${SITE_URL}${withLangPath('/', lang)}`,
+    url: buildFullUrl('/', lang),
     lastModified: dates.home,
     alternates: {
       languages: buildHreflangLanguages('/'),
@@ -68,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localizedNewToolEntries: MetadataRoute.Sitemap = newTools.flatMap((path) =>
     INDEXED_LANGS.map((lang) => ({
-      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      url: buildFullUrl(path, lang),
       lastModified: dates.newTools,
       alternates: {
         languages: buildHreflangLanguages(path),
@@ -78,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localizedCoreToolEntries: MetadataRoute.Sitemap = coreTools.flatMap((path) =>
     INDEXED_LANGS.map((lang) => ({
-      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      url: buildFullUrl(path, lang),
       lastModified: dates.coreTools,
       alternates: {
         languages: buildHreflangLanguages(path),
@@ -88,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localizedHubEntries: MetadataRoute.Sitemap = hubPages.flatMap((path) =>
     INDEXED_LANGS.map((lang) => ({
-      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      url: buildFullUrl(path, lang),
       lastModified: dates.hubs,
       alternates: {
         languages: buildHreflangLanguages(path),
@@ -98,7 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localizedEditorialEntries: MetadataRoute.Sitemap = editorialPages.flatMap((path) =>
     INDEXED_LANGS.map((lang) => ({
-      url: `${SITE_URL}${withLangPath(path, lang)}`,
+      url: buildFullUrl(path, lang),
       lastModified: dates.editorial,
       alternates: {
         languages: buildHreflangLanguages(path),

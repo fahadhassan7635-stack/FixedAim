@@ -745,7 +745,7 @@ function SpacebarArticleContent() {
             </p>
           </div>
           <div style={{ background: 'rgba(0,255,136,0.04)', border: '1px solid rgba(0,255,136,0.15)', borderRadius: '10px', padding: '1rem' }}>
-            <h3 style={{ color: 'var(--neon-green)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("✌️ Single-Hand Index &amp; Middle")}</h3>
+            <h3 style={{ color: 'var(--neon-green)', fontSize: '1rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("✌️ Single-Hand Index & Middle")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.6' }}>
               {tr("Position both your index and middle finger of your dominant hand over the center section of the spacebar, rapidly fluttering between fingers while keeping your wrist elevated.\n            ")}</p>
           </div>
@@ -768,43 +768,43 @@ function SpacebarArticleContent() {
           <li style={li}><strong>{tr("Feathering the Actuation Point:")}</strong> {tr("Unlike mouse switches with sub-millimeter travel, mechanical keyboard switches have 2.0–4.0mm of key travel. Skilled jitter tappers \"feather\" the switch near its actuation reset point instead of bottoming out, conserving stamina and boosting frequency.")}</li>
         </ul>
         <div style={{ background: 'rgba(255,159,67,0.06)', borderLeft: '4px solid var(--neon-orange)', padding: '0.9rem 1.25rem', borderRadius: '0 8px 8px 0', margin: '1rem 0 1.5rem' }}>
-          <strong style={{ color: 'var(--neon-orange)', display: 'block', marginBottom: '0.3rem' }}>{tr("⚠️ Ergonomics &amp; Health Precaution:")}</strong>
+          <strong style={{ color: 'var(--neon-orange)', display: 'block', marginBottom: '0.3rem' }}>{tr("⚠️ Ergonomics & Health Precaution:")}</strong>
           <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: '1.6' }}>
             {tr("Jitter clicking on a keyboard places significant strain on the tendons in your forearm and wrist. Limit jitter spacebar practice to short 5–10 second burst sessions. Always stretch your wrists, and stop immediately if you feel pain, fatigue, or tingling.\n          ")}</p>
         </div>
 
         {/* ── 3. WHERE CAN WE USE A SPACEBAR COUNTER? ── */}
-        <h2 style={h2}>{tr("Where Can We Use a Spacebar Counter? (Top Games &amp; Practical Applications)")}</h2>
+        <h2 style={h2}>{tr("Where Can We Use a Spacebar Counter? (Top Games & Practical Applications)")}</h2>
         <p style={p}>
           {tr("A spacebar click counter is far more than an isolated speed game—spacebar velocity and timing precision are foundational skills across numerous gaming genres, typing workflows, and hardware diagnostics:\n        ")}</p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem', margin: '1.25rem 0 1.75rem' }}>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: 'var(--neon-green)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎮 Minecraft Parkour, Bunny Hopping &amp; PvP")}</h3>
+            <h3 style={{ color: 'var(--neon-green)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎮 Minecraft Parkour, Bunny Hopping & PvP")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("In Minecraft, timing your spacebar presses determines sprint-jump momentum, neo-jump clearance, ladder clutching, and water bucket landings. Fast spacebar tapping allows instant recovery jumps when taking knockback in Bedwars, Skywars, and 1.8 PvP.\n            ")}</p>
           </div>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: 'var(--neon-cyan)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎵 Rhythm &amp; Arcade Games (Geometry Dash, Osu!, FNF)")}</h3>
+            <h3 style={{ color: 'var(--neon-cyan)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🎵 Rhythm & Arcade Games (Geometry Dash, Osu!, FNF)")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("Games like ")}<em>{tr("Geometry Dash")}</em>, <em>{tr("Osu! Mania")}</em>{tr(", and ")}<em>{tr("Friday Night Funkin'")}</em> {tr("demand precise spacebar actuation. High CPS and microsecond rhythm control allow you to clear spam sections, wave spamming, and ultra-dense obstacle clusters without falling out of sync.\n            ")}</p>
           </div>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: 'var(--neon-orange)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🦖 Browser Classics (Chrome Dino &amp; Flappy Bird)")}</h3>
+            <h3 style={{ color: 'var(--neon-orange)', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🦖 Browser Classics (Chrome Dino & Flappy Bird)")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("Classic reflex games like Google Chrome's offline Dinosaur T-Rex Runner and Flappy Bird rely solely on spacebar inputs. Training your spacebar trigger finger improves short-hop versus full-jump height modulation.\n            ")}</p>
           </div>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: '#ff3838', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🔫 Tactical Shooters (CS2, Valorant &amp; Apex Legends)")}</h3>
+            <h3 style={{ color: '#ff3838', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🔫 Tactical Shooters (CS2, Valorant & Apex Legends)")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("In competitive tactical shooters, mastering the spacebar rhythm is essential for bunny hopping (bhop chains), silent jump-spotting over cover, slide-jumping in Apex Legends, and super-glides.\n            ")}</p>
           </div>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: '#38bdf8', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("⌨️ Typing Speed &amp; Words Per Minute (WPM)")}</h3>
+            <h3 style={{ color: '#38bdf8', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("⌨️ Typing Speed & Words Per Minute (WPM)")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("The spacebar is statistically the most frequently pressed key on any keyboard, representing ")}<strong>{tr("18% to 20% of all keystrokes")}</strong>{tr(". Thumb sluggishness on the spacebar creates bottleneck pauses between words; improving thumb actuation speed noticeably lifts overall typing WPM.\n            ")}</p>
           </div>
           <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--border)', borderRadius: '12px', padding: '1.25rem' }}>
-            <h3 style={{ color: '#a855f7', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🛠️ Mechanical Keyboard &amp; Switch Diagnostics")}</h3>
+            <h3 style={{ color: '#a855f7', fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.5rem' }}>{tr("🛠️ Mechanical Keyboard & Switch Diagnostics")}</h3>
             <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', margin: 0, lineHeight: '1.65' }}>
               {tr("Use the spacebar counter to diagnose hardware health. Rapid tapping reveals switch chattering (accidental double inputs), stabilizer rattle, uneven wire balance, or unresponsive switch leaf contacts on custom mechanical builds.\n            ")}</p>
           </div>
@@ -816,7 +816,7 @@ function SpacebarArticleContent() {
           {tr("While drag clicking is widely famous for gaming mice in Minecraft god-bridging, it ")}<strong>{tr("does not translate effectively to a keyboard spacebar")}</strong> {tr("for several structural reasons:\n        ")}</p>
         <ul style={ul}>
           <li style={li}><strong>{tr("Key Travel Distance:")}</strong> {tr("Mouse switches actuate in less than 0.5mm, enabling tiny skin-friction bounces. In contrast, mechanical keyboard switches have 2.0mm to 4.0mm of travel, making surface-friction drag bouncing physically ineffective.")}</li>
-          <li style={li}><strong>{tr("Heavy Return Springs &amp; Stabilizers:")}</strong> {tr("Keyboard spacebars use 50g–70g return springs and wide steel wire stabilizers. Attempting to drag-click across a spacebar creates diagonal torque that can bend stabilizer wires or bind the switch stem rather than actuating smoothly.")}</li>
+          <li style={li}><strong>{tr("Heavy Return Springs & Stabilizers:")}</strong> {tr("Keyboard spacebars use 50g–70g return springs and wide steel wire stabilizers. Attempting to drag-click across a spacebar creates diagonal torque that can bend stabilizer wires or bind the switch stem rather than actuating smoothly.")}</li>
           <li style={li}><strong>{tr("Recommended Alternatives:")}</strong> {tr("For high-frequency spacebar tapping, competitive gamers stick exclusively to ")}<em>{tr("Butterfly Tapping")}</em> {tr("or ")}<em>{tr("Two-Hand Alternating")}</em>{tr(", which are ergonomic, reliable, and produce up to 15+ CPS without hardware strain.")}</li>
         </ul>
 
@@ -868,7 +868,7 @@ function SpacebarArticleContent() {
 
         <h2 style={h2}>{tr("Tips to Improve Your Spacebar Speed")}</h2>
         <ul style={ul}>
-          <li style={li}><strong>{tr("Keyboard Angle &amp; Rest:")}</strong> {tr("Keep your keyboard flat or slightly negative-tilted to keep wrists straight and prevent carpal pressure.")}</li>
+          <li style={li}><strong>{tr("Keyboard Angle & Rest:")}</strong> {tr("Keep your keyboard flat or slightly negative-tilted to keep wrists straight and prevent carpal pressure.")}</li>
           <li style={li}><strong>{tr("Light Linear Switches:")}</strong> {tr("Switches with 45g actuation (Cherry Speed Silver, Gateron Yellow/Red) reset significantly faster than heavy tactile switches.")}</li>
           <li style={li}><strong>{tr("Lube Your Stabilizers:")}</strong> {tr("Unlubricated spacebar wire stabilizers cause friction rattles that sap click rhythm. A well-tuned stabilizer allows effortless flutter taps.")}</li>
           <li style={li}><strong>{tr("Interval Training:")}</strong> {tr("Practice in 5-second max-effort sprint sets followed by 20 seconds of rest to build twitch muscle endurance.")}</li>

@@ -572,19 +572,24 @@ export const ALL_LOCALIZED_META: Record<RouteKey, Record<Lang, RouteMeta>> = {
   ...TOOL_EDITORIAL_META,
 };
 
+export function buildFullUrl(path: string, lang: Lang): string {
+  const localizedPath = withLangPath(path, lang);
+  return localizedPath === '/' ? SITE_URL : `${SITE_URL}${localizedPath}`;
+}
+
 export function buildHreflangLanguages(path: string): Record<string, string> {
   const languages: Record<string, string> = {};
   for (const l of INDEXED_LANGS) {
-    languages[l] = `${SITE_URL}${withLangPath(path, l)}`;
+    languages[l] = buildFullUrl(path, l);
   }
-  languages['x-default'] = `${SITE_URL}${withLangPath(path, 'en')}`;
+  languages['x-default'] = buildFullUrl(path, 'en');
   return languages;
 }
 
 export function buildLocalizedMetadata(routeKey: RouteKey, lang: Lang): Metadata {
   const path = ALL_ROUTE_PATHS[routeKey];
   const meta = ALL_LOCALIZED_META[routeKey][lang] ?? ALL_LOCALIZED_META[routeKey].en;
-  const canonicalUrl = `${SITE_URL}${withLangPath(path, lang)}`;
+  const canonicalUrl = buildFullUrl(path, lang);
   const indexed = isLangIndexed(lang);
 
   return {
