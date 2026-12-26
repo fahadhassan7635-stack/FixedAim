@@ -164,7 +164,7 @@ export default function GamesPage() {
           <li><strong>{tr("APM Drill & CPS Rush:")}</strong> {tr("Pushes multi-input actions per minute and burst clicking endurance for RTS, MOBA, and PvP players.")}</li>
         </ul>
         <p style={{ fontSize: '0.94rem', lineHeight: 1.7, marginBottom: 0 }}>
-          {tr("For structured mechanical benchmarking alongside arcade play, pair these games with our ")}<Link href={localeHref('/cps-test')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("CPS Test")}</Link> {tr("and ")}<Link href={localeHref('/reaction-time')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Reaction Time Test")}</Link> {tr("to track measurable millisecond and click-rate gains over time.")}
+          {tr("For structured mechanical benchmarking alongside arcade play, pair these games with our ")}<Link href={localeHref('/mouse-packet-loss')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("CPS Test")}</Link> {tr("and ")}<Link href={localeHref('/reaction-time')} style={{ textDecoration: 'underline', fontWeight: 800 }}>{tr("Reaction Time Test")}</Link> {tr("to track measurable millisecond and click-rate gains over time.")}
         </p>
       </article>
     </div>

@@ -26,8 +26,8 @@ function ResearchLink({ href, children }: { href: string; children: React.ReactN
 function getCtaDetails(id: number) {
   const defaultDesc = "Free test — no account, no download, instant results.";
   const map: Record<number, {url: string, title: string, desc: string, cta: string}> = {
-    1: { url: '/typing-test', title: 'Ready to Type Faster?', desc: defaultDesc, cta: 'Take the Typing Test Now' },
-    2: { url: '/cps-test', title: 'Ready to Improve Your CPS?', desc: defaultDesc, cta: 'Take the CPS Test Now' },
+    1: { url: '/keyboard-packet-loss', title: 'Check Wireless Keyboard Drops', desc: defaultDesc, cta: 'Run Keyboard Packet Loss Test' },
+    2: { url: '/mouse-packet-loss', title: 'Check Wireless Mouse Stutter', desc: defaultDesc, cta: 'Run Mouse Packet Loss Test' },
     3: { url: '/reaction-time', title: 'Test Your Reflexes Now', desc: defaultDesc, cta: 'Take the Reaction Time Test' },
     4: { url: '/aim-trainer', title: 'Ready to Improve Your Aim?', desc: defaultDesc, cta: 'Launch 2D Aim Trainer' },
     5: { url: '/spacebar', title: 'Test Your Spacebar Speed', desc: defaultDesc, cta: 'Take the Spacebar Counter' },
@@ -40,7 +40,7 @@ function getCtaDetails(id: number) {
     12: { url: '/space-defense', title: 'Play Space Defense', desc: defaultDesc, cta: 'Play Space Defense Now' },
     13: { url: '/voyager-game', title: 'Play Voyager', desc: defaultDesc, cta: 'Play Voyager Game Now' },
     14: { url: '/cps-rush', title: 'Ready for CPS Rush?', desc: defaultDesc, cta: 'Play CPS Rush Now' },
-    15: { url: '/cps-test', title: 'Ready to Improve Your CPS?', desc: defaultDesc, cta: 'Take the CPS Test Now' },
+    15: { url: '/mouse-packet-loss', title: 'Check Wireless Mouse Stutter', desc: defaultDesc, cta: 'Run Mouse Packet Loss Test' },
     16: { url: '/reaction-time', title: 'Test Your Reflexes Now', desc: defaultDesc, cta: 'Take the Reaction Time Test' },
     17: { url: '/space-waves', title: 'Play Space Waves', desc: defaultDesc, cta: 'Play Space Waves Now' },
   };
