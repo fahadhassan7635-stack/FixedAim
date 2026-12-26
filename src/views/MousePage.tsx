@@ -5,7 +5,7 @@ import pageDict from '../locales/pages/MousePage.json';
 import Link from 'next/link';
 import { useLang } from '../contexts/LanguageContext';
 const tools = [
-  { to: '/cps-test', title: 'CPS Test', desc: 'Click as fast as possible. Measure your Clicks Per Second over multiple duration options.', color: '#4ade80', tag: 'Most Popular' },
+  { to: '/mouse-packet-loss', title: 'Mouse Packet Loss Test', desc: 'Check wireless mouse stutter, polling rate, jitter, and input gaps directly in your browser.', color: '#4ade80', tag: 'New' },
   { to: '/double-click', title: 'Double Click Test', desc: 'Measure the interval between double-clicks. Test your mouse double-click speed.', color: '#00f5ff', tag: '' },
   { to: '/scroll-test', title: 'Scroll Wheel Test', desc: 'Test your scroll wheel speed and sensitivity. Count scrolls per second in both directions.', color: '#fb923c', tag: '' },
   { to: '/mouse-accuracy', title: 'Mouse Accuracy', desc: 'Click targets of varying sizes to test your mouse precision. Smaller targets earn more points.', color: '#a855f7', tag: '' },

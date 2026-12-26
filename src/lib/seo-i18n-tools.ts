@@ -20,8 +20,10 @@ export type ToolAndEditorialRouteKey =
   | 'internet-speed'
   | 'key-visualizer'
   | 'keyboard-latency'
+  | 'keyboard-packet-loss'
   | 'memory-test'
   | 'mouse-accuracy'
+  | 'mouse-packet-loss'
   | 'mouse-sensitivity'
   | 'privacy-policy'
   | 'reaction-time'
@@ -54,8 +56,10 @@ export const TOOL_EDITORIAL_ROUTE_PATHS: Record<ToolAndEditorialRouteKey, string
   'internet-speed': '/internet-speed',
   'key-visualizer': '/key-visualizer',
   'keyboard-latency': '/keyboard-latency',
+  'keyboard-packet-loss': '/keyboard-packet-loss',
   'memory-test': '/memory-test',
   'mouse-accuracy': '/mouse-accuracy',
+  'mouse-packet-loss': '/mouse-packet-loss',
   'mouse-sensitivity': '/mouse-sensitivity',
   'privacy-policy': '/privacy-policy',
   'reaction-time': '/reaction-time',
@@ -2117,6 +2121,150 @@ export const TOOL_EDITORIAL_META: Record<ToolAndEditorialRouteKey, Record<Lang, 
       title: 'अस्वीकरण - माप सटीकता और शर्तें | FixedAim',
       description:
         'ब्राउज़र-आधारित हार्डवेयर और नेटवर्क परीक्षण सटीकता, एर्गोनोमिक मार्गदर्शन, तृतीय-पक्ष गेम ट्रेडमार्क, विज्ञापन और दायित्व सीमा को कवर करने वाले फिक्स्डएआईएम.',
+    },
+  },
+  'mouse-packet-loss': {
+    en: {
+      title: 'Wireless Mouse Packet Loss Test: Check Stutter & Polling Rate | FixedAim',
+      description:
+        'Free online wireless mouse packet loss test. Check mouse stutter, polling rate, jitter and input gaps in your browser, then learn how to fix them.',
+    },
+    es: {
+      title: 'Prueba de pérdida de paquetes del ratón inalámbrico: Stutter y Polling Rate | FixedAim',
+      description:
+        'Prueba gratuita online de pérdida de paquetes para ratón inalámbrico. Detecta tirones, polling rate, jitter y saltos de entrada en tu navegador.',
+    },
+    pt: {
+      title: 'Teste de perda de pacotes do mouse sem fio: Stutter e Polling Rate | FixedAim',
+      description:
+        'Teste gratuito online de perda de pacotes para mouse sem fio. Verifique travamentos, polling rate, jitter e falhas de entrada no navegador.',
+    },
+    de: {
+      title: 'Funkmaus-Paketverlust-Test: Ruckler & Polling Rate prüfen | FixedAim',
+      description:
+        'Kostenloser Online-Test für Paketverlust bei kabellosen Mäusen. Prüfe Maus-Ruckler, Polling Rate, Jitter und Eingabelücken direkt im Browser.',
+    },
+    fr: {
+      title: 'Test de perte de paquets souris sans fil : Stutter et Polling Rate | FixedAim',
+      description:
+        'Test en ligne gratuit de perte de paquets pour souris sans fil. Vérifiez les saccades, le polling rate, le jitter et les coupures dans votre navigateur.',
+    },
+    ja: {
+      title: 'ワイヤレスマウス パケットロステスト：カクつき・ポーリングレート診断 | FixedAim',
+      description:
+        '無料のオンラインワイヤレスマウス・パケットロステスト。ブラウザ上でカクつき、ポーリングレート、ジッター、入力抜けを測定して改善方法を確認できます。',
+    },
+    id: {
+      title: 'Tes Packet Loss Mouse Wireless: Cek Stutter & Polling Rate | FixedAim',
+      description:
+        'Tes packet loss mouse wireless online gratis. Cek stutter, polling rate, jitter, dan jeda input langsung di browser beserta cara memperbaikinya.',
+    },
+    ru: {
+      title: 'Тест потери пакетов беспроводной мыши: статтеры и Polling Rate | FixedAim',
+      description:
+        'Бесплатный онлайн-тест потери пакетов беспроводной мыши. Проверьте статтеры, частоту опроса, джиттер и пропуски ввода прямо в браузере.',
+    },
+    ar: {
+      title: 'اختبار فقدان حزم الماوس اللاسلكي: فحص التقطيع ومعدل Polling Rate | FixedAim',
+      description:
+        'اختبار مجاني عبر الإنترنت لفقدان حزم الماوس اللاسلكي. افحص التقطيع ومعدل Polling Rate والاهتزاز وفجوات الإدخال مباشرة في المتصفح مع طرق الإصلاح.',
+    },
+    ko: {
+      title: '무선 마우스 패킷 손실 테스트: 끊김 및 폴링 레이트 확인 | FixedAim',
+      description:
+        '무료 온라인 무선 마우스 패킷 손실 테스트. 브라우저에서 마우스 끊김, 폴링 레이트, 지터 및 입력 누락을 측정하고 해결 방법을 확인하세요.',
+    },
+    it: {
+      title: 'Test perdita pacchetti mouse wireless: Stutter e Polling Rate | FixedAim',
+      description:
+        'Test online gratuito di perdita pacchetti per mouse wireless. Controlla stutter, polling rate, jitter e ritardi di input direttamente nel browser.',
+    },
+    tr: {
+      title: 'Kablosuz Fare Paket Kaybı Testi: Takılma ve Polling Rate | FixedAim',
+      description:
+        'Ücretsiz çevrimiçi kablosuz fare paket kaybı testi. Tarayıcınızda fare takılması, polling rate, jitter ve giriş boşluklarını test edin ve çözümünü öğrenin.',
+    },
+    zh: {
+      title: '无线鼠标丢包测试：检测卡顿与回报率 (Polling Rate) | FixedAim',
+      description:
+        '免费在线无线鼠标丢包测试。直接在浏览器中检测鼠标卡顿、回报率 (Hz)、抖动和输入断触，并了解如何快速修复连接问题。',
+    },
+    hi: {
+      title: 'वायरलेस माउस पैकेट लॉस टेस्ट: स्टटर और Polling Rate जांचें | FixedAim',
+      description:
+        'मुफ़्त ऑनलाइन वायरलेस माउस पैकेट लॉस टेस्ट। अपने ब्राउज़र में माउस स्टटर, Polling Rate, जिटर और इनपुट गैप की जांच करें और उन्हें ठीक करना सीखें।',
+    },
+  },
+  'keyboard-packet-loss': {
+    en: {
+      title: 'Wireless Keyboard Packet Loss Test: Missed Keys & Double Typing | FixedAim',
+      description:
+        'Free online wireless keyboard test for missed keystrokes, double typing, stuck keys and key rollover. No download needed.',
+    },
+    es: {
+      title: 'Prueba de pérdida de paquetes del teclado inalámbrico: teclas perdidas | FixedAim',
+      description:
+        'Prueba gratuita online para teclado inalámbrico: detecta pulsaciones perdidas, doble escritura, teclas atascadas y key rollover sin descargas.',
+    },
+    pt: {
+      title: 'Teste de perda de pacotes do teclado sem fio: teclas falhando | FixedAim',
+      description:
+        'Teste gratuito online para teclado sem fio: detecte teclas perdidas, digitação dupla, teclas presas e key rollover direto no navegador.',
+    },
+    de: {
+      title: 'Kabellose Tastatur Paketverlust-Test: Verpasste Tasten & Doppelklicks | FixedAim',
+      description:
+        'Kostenloser Online-Test für kabellose Tastaturen: erkenne verpasste Tastenanschläge, Doppeltippen, klemmende Tasten und Key Rollover im Browser.',
+    },
+    fr: {
+      title: 'Test de perte de paquets clavier sans fil : touches manquées | FixedAim',
+      description:
+        'Test en ligne gratuit pour clavier sans fil : détectez les frappes manquées, la double frappe, les touches bloquées et le key rollover sans téléchargement.',
+    },
+    ja: {
+      title: 'ワイヤレスキーボード パケットロステスト：入力抜け・チャタリング診断 | FixedAim',
+      description:
+        '無料のオンラインワイヤレスキーボードテスト。キー入力抜け、チャタリング（二重入力）、キーの張り付き、ロールオーバーをブラウザで確認できます。',
+    },
+    id: {
+      title: 'Tes Packet Loss Keyboard Wireless: Tombol Terlewat & Double Typing | FixedAim',
+      description:
+        'Tes keyboard wireless online gratis untuk mendeteksi tombol terlewat, double typing, tombol macet, dan key rollover tanpa perlu unduhan.',
+    },
+    ru: {
+      title: 'Тест потери пакетов беспроводной клавиатуры: пропуски и двойные нажатия | FixedAim',
+      description:
+        'Бесплатный онлайн-тест беспроводной клавиатуры на пропущенные нажатия, двойной ввод, залипающие клавиши и key rollover без скачивания.',
+    },
+    ar: {
+      title: 'اختبار فقدان حزم الكيبورد اللاسلكي: المفاتيح المفقودة والكتابة المزدوجة | FixedAim',
+      description:
+        'اختبار مجاني عبر الإنترنت للوحة المفاتيح اللاسلكية لاكتشاف الضغطات المفقودة والكتابة المزدوجة والمفاتيح العالقة و key rollover بدون تحميل.',
+    },
+    ko: {
+      title: '무선 키보드 패킷 손실 테스트: 키 누락 및 중복 입력 확인 | FixedAim',
+      description:
+        '무료 온라인 무선 키보드 테스트. 키 입력 누락, 중복 입력(채터링), 키 걸림 및 키 롤오버를 다운로드 없이 브라우저에서 바로 확인하세요.',
+    },
+    it: {
+      title: 'Test perdita pacchetti tastiera wireless: tasti persi e doppia digitazione | FixedAim',
+      description:
+        'Test online gratuito per tastiera wireless per rilevare tasti persi, doppia digitazione, tasti bloccati e key rollover direttamente nel browser.',
+    },
+    tr: {
+      title: 'Kablosuz Klavye Paket Kaybı Testi: Eksik Tuşlar ve Çift Yazma | FixedAim',
+      description:
+        'Eksik tuş vuruşları, çift yazma, takılı tuşlar ve key rollover için ücretsiz çevrimiçi kablosuz klavye testi. İndirme gerekmez.',
+    },
+    zh: {
+      title: '无线键盘丢包测试：漏键与双击检测 | FixedAim',
+      description:
+        '免费在线无线键盘测试，直接在浏览器中检测漏键、双击连击、卡键和全键无冲 (NKRO)，无需下载安装任何软件。',
+    },
+    hi: {
+      title: 'वायरलेस कीबोर्ड पैकेट लॉस टेस्ट: छूटी कुंजियाँ और डबल टाइपिंग | FixedAim',
+      description:
+        'छूटी हुई कुंजियों, डबल टाइपिंग, अटकी हुई कुंजियों और key rollover के लिए मुफ़्त ऑनलाइन वायरलेस कीबोर्ड टेस्ट। कोई डाउनलोड नहीं।',
     },
   },
 };

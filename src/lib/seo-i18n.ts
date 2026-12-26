@@ -57,74 +57,74 @@ export const ALL_ROUTE_PATHS: Record<RouteKey, string> = {
 export const LOCALIZED_META: Record<Phase2RouteKey, Record<Lang, RouteMeta>> = {
   home: {
     en: {
-      title: 'FixedAim - Free CPS Test, Aim Trainer & Typing Test',
+      title: 'FixedAim - Wireless Mouse & Keyboard Packet Loss Test, Aim Trainer',
       description:
-        'The ultimate free platform to test clicking speed, typing WPM, reaction time, and aim precision. No signup needed. Play, test, and improve instantly.',
+        'Free online wireless mouse packet loss test and keyboard packet loss test. Check mouse stutter, polling rate, missed keys, double typing, reaction time, and aim precision.',
     },
     es: {
-      title: 'FixedAim - Test de CPS Gratis, Aim Trainer y Test de Velocidad de Escritura',
+      title: 'FixedAim - Prueba de Pérdida de Paquetes de Ratón y Teclado, Aim Trainer',
       description:
-        'La plataforma gratuita definitiva para probar tu CPS, velocidad de escritura WPM, tiempo de reacción y puntería. Sin registro. Juega y mejora al instante.',
+        'Pruebas gratuitas online de pérdida de paquetes para ratón y teclado inalámbricos. Detecta tirones, polling rate, teclas perdidas, doble pulsación y mejora tu puntería.',
     },
     pt: {
-      title: 'FixedAim - Teste de CPS Grátis, Aim Trainer e Teste de Digitação Online',
+      title: 'FixedAim - Teste de Perda de Pacotes de Mouse e Teclado, Aim Trainer',
       description:
-        'A plataforma gratuita definitiva para testar velocidade de cliques (CPS), digitação WPM, tempo de reação e precisão de mira. Sem cadastro.',
+        'Testes gratuitos online de perda de pacotes para mouse e teclado sem fio. Verifique travamentos, polling rate, teclas falhando, digitação dupla e precisão de mira.',
     },
     de: {
-      title: 'FixedAim - Kostenloser CPS Test, Aim Trainer & Tippgeschwindigkeitstest',
+      title: 'FixedAim - Funkmaus & Tastatur Paketverlust-Test, Aim Trainer',
       description:
-        'Die kostenlose Plattform für CPS Test, Typing WPM, Reaktionszeit und Aim-Präzision. Keine Anmeldung nötig. Sofort im Browser testen und verbessern.',
+        'Kostenlose Online-Tests für Paketverlust bei kabelloser Maus und Tastatur. Prüfe Ruckler, Polling Rate, verpasste Tasten, Doppelklicks und Reaktionszeit im Browser.',
     },
     fr: {
-      title: 'FixedAim - Test CPS Gratuit, Aim Trainer et Test de Vitesse de Frappe',
+      title: 'FixedAim - Test Perte de Paquets Souris & Clavier Sans Fil, Aim Trainer',
       description:
-        'La plateforme gratuite ultime pour tester votre CPS, vitesse de frappe WPM, temps de réaction et précision de visée. Sans inscription.',
+        'Tests en ligne gratuits de perte de paquets pour souris et clavier sans fil. Détectez les saccades, le polling rate, les touches manquées et entraînez votre visée.',
     },
     ja: {
-      title: 'FixedAim - 無料CPSテスト・エイムトレーナー・タイピング速度テスト',
+      title: 'FixedAim - ワイヤレスマウス＆キーボード パケットロステスト・エイムトレーナー',
       description:
-        'クリック速度（CPS）、タイピングWPM、反応速度、エイム精度を無料で測定できる究極のブラウザプラットフォーム。登録不要で今すぐプレイ。ハードウェアの応答性をテストし、FPS の筋肉の記憶をトレーニングし、瞬時のリアルタイム分析とダウンロードなしでスコアを世界的な e スポーツ ベンチマークと比較します。',
+        'ワイヤレスマウスとキーボードの無料パケットロステスト。カクつき、ポーリングレート、入力抜け、チャタリング、反応速度、エイム精度を登録不要でブラウザ計測。',
     },
     id: {
-      title: 'FixedAim - Tes CPS Gratis, Aim Trainer & Tes Kecepatan Mengetik Online',
+      title: 'FixedAim - Tes Packet Loss Mouse & Keyboard Wireless, Aim Trainer',
       description:
-        'Platform gratis terbaik untuk menguji kecepatan klik (CPS), mengetik WPM, waktu reaksi, dan akurasi aim. Tanpa daftar, langsung main di browser.',
+        'Tes packet loss gratis online untuk mouse dan keyboard wireless. Cek stutter, polling rate, tombol terlewat, double typing, waktu reaksi, dan akurasi aim.',
     },
     ru: {
-      title: 'FixedAim - Бесплатный CPS Тест, Аим Тренажёр и Тест Скорости Печати',
+      title: 'FixedAim - Тест потери пакетов беспроводной мыши и клавиатуры, Аим',
       description:
-        'Бесплатная платформа для проверки скорости кликов (CPS), печати WPM, времени реакции и точности аима. Без регистрации, прямо в браузере.',
+        'Бесплатные онлайн-тесты потери пакетов для беспроводной мыши и клавиатуры. Проверьте статтеры, частоту опроса, пропуски клавиш, двойные нажатия и аим.',
     },
     ar: {
-      title: 'FixedAim - اختبار CPS مجاني ومدرب التصويب واختبار سرعة الكتابة',
+      title: 'FixedAim - اختبار فقدان حزم الماوس والكيبورد اللاسلكي ومدرب التصويب',
       description:
-        'المنصة المجانية الأفضل لاختبار سرعة النقر (CPS)، سرعة الكتابة WPM، وقت رد الفعل، ودقة التصويب. بدون تسجيل، العب وحسّن أداءك فوراً.',
+        'اختبارات مجانية عبر الإنترنت لفقدان حزم الماوس والكيبورد اللاسلكي. افحص التقطيع ومعدل Polling Rate والمفاتيح المفقودة والكتابة المزدوجة ودقة التصويب.',
     },
     ko: {
-      title: 'FixedAim - 무료 CPS 테스트, 에임 트레이너 & 타자 속도 테스트',
+      title: 'FixedAim - 무선 마우스·키보드 패킷 손실 테스트 & 에임 트레이너',
       description:
-        '클릭 속도(CPS), 타자 WPM, 반응속도, 에임 정밀도를 무료로 측정하는 최고의 게이밍 플랫폼. 회원가입 없이 브라우저에서 바로 테스트하세요. 점수를 글로벌 e스포츠 벤치마크와 비교하고 모든 브라우저에서 일일 개선 사항을 추적하세요.',
+        '무료 온라인 무선 마우스 및 키보드 패킷 손실 테스트. 끊김, 폴링 레이트, 입력 누락, 채터링, 반응속도와 에임 정밀도를 회원가입 없이 바로 확인하세요.',
     },
     it: {
-      title: 'FixedAim - CPS Test, Aim Trainer gratuiti e test di velocità di digitazione online',
+      title: 'FixedAim - Test Perdita Pacchetti Mouse e Tastiera Wireless, Aim Trainer',
       description:
-        'La piattaforma gratuita definitiva per testare la velocità di clic, la digitazione di WPM, il tempo di reazione e la precisione di mira. Non è necessaria alcuna registrazione. Gioca, prova e migliora istantaneamente.',
+        'Test online gratuiti di perdita pacchetti per mouse e tastiera wireless. Controlla stutter, polling rate, tasti persi, doppia digitazione e mira nel browser.',
     },
     tr: {
-      title: 'FixedAim - Ücretsiz CPS Test, Aim Trainer ve Çevrimiçi Yazma Hız Testi',
+      title: 'FixedAim - Kablosuz Fare ve Klavye Paket Kaybı Testi, Aim Trainer',
       description:
-        'Tıklama hızını, WPM yazmayı, tepki süresini ve nişan alma hassasiyetini test etmek için mükemmel ücretsiz platform. Kayıt olmanıza gerek yok. Anında oynayın, test edin ve geliştirin.',
+        'Ücretsiz çevrimiçi kablosuz fare ve klavye paket kaybı testleri. Takılma, polling rate, eksik tuşlar, çift basma ve tepki süresini tarayıcıda ölçün.',
     },
     zh: {
-      title: 'FixedAim - 免费 CPS Test、Aim Trainer 和在线打字速度测试',
+      title: 'FixedAim - 无线鼠标与键盘丢包测试、瞄准训练器',
       description:
-        '用于测试点击速度、输入 WPM、反应时间和瞄准精度的终极免费平台。无需注册。立即玩耍、测试和改进。将您的分数与全球电子竞技基准进行比较，并在任何浏览器中跟踪每日进步。通过实时图表、个人最佳跟踪和零注册，在 PC 或移动设备上运行准确的浏览器诊断。',
+        '免费在线无线鼠标和键盘丢包测试。直接在浏览器中检测卡顿、回报率 (Hz)、漏键、连击双击、反应时间和瞄准精度，无需下载或注册。',
     },
     hi: {
-      title: 'FixedAim - मुफ़्त CPS Test, Aim Trainer और टाइपिंग स्पीड टेस्ट ऑनलाइन',
+      title: 'FixedAim - वायरलेस माउस और कीबोर्ड पैकेट लॉस टेस्ट, Aim Trainer',
       description:
-        'क्लिक गति, टाइपिंग WPM, प्रतिक्रिया समय और लक्ष्य परिशुद्धता का परीक्षण करने के लिए अंतिम निःशुल्क प्लेटफ़ॉर्म। किसी साइनअप की आवश्यकता नहीं. खेलें, परीक्षण करें और तुरंत सुधार करें।',
+        'मुफ़्त ऑनलाइन वायरलेस माउस और कीबोर्ड पैकेट लॉस टेस्ट। अपने ब्राउज़र में माउस स्टटर, Polling Rate, छूटी कुंजियाँ, डबल टाइपिंग और प्रतिक्रिया समय जांचें।',
     },
   },
 

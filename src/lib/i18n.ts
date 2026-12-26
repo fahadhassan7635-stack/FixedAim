@@ -158,12 +158,12 @@ export const translations: Record<Lang, TranslationDict> = {
     },
     hero: {
       badge:     'EST. 2026 // FIXED AIM 2.0',
-      h1Line1:   'FREE CPS TEST,',
-      h1Line2:   'TYPING SPEED TEST',
+      h1Line1:   'MOUSE PACKET LOSS,',
+      h1Line2:   'KEYBOARD PACKET LOSS',
       h1Line3:   '& AIM TRAINER',
-      desc:      'The definitive gaming benchmark platform that refuses to be invisible. 22 high-precision tools. Zero sign-up. Pure raw performance.',
-      ctaCps:    '⚡ START CPS TEST',
-      ctaTyping: '⌨️ TYPING SPEED',
+      desc:      'Free online wireless mouse & keyboard packet loss tests, polling rate checks, and aim trainers. No download or sign-up required.',
+      ctaCps:    '📡 MOUSE PACKET LOSS',
+      ctaTyping: '⌨️ KEYBOARD PACKET LOSS',
       ctaTools:  'VIEW ALL 22 TOOLS ↓',
     },
     footer: {

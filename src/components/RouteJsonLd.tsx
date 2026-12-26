@@ -16,12 +16,14 @@ const PATH_TO_KEY: Record<string, RouteKey> = Object.fromEntries(
 
 const HUB_PARENT: Partial<Record<RouteKey, { path: string; label: string }>> = {
   'cps-test': { path: '/mouse', label: 'Mouse Tools' },
+  'mouse-packet-loss': { path: '/mouse', label: 'Mouse Tools' },
   'double-click': { path: '/mouse', label: 'Mouse Tools' },
   'scroll-test': { path: '/mouse', label: 'Mouse Tools' },
   'mouse-accuracy': { path: '/mouse', label: 'Mouse Tools' },
   'mouse-sensitivity': { path: '/mouse', label: 'Mouse Tools' },
   'cps-rush': { path: '/mouse', label: 'Mouse Tools' },
   'typing-test': { path: '/keyboard', label: 'Keyboard Tools' },
+  'keyboard-packet-loss': { path: '/keyboard', label: 'Keyboard Tools' },
   'key-visualizer': { path: '/keyboard', label: 'Keyboard Tools' },
   'keyboard-latency': { path: '/keyboard', label: 'Keyboard Tools' },
   'spacebar': { path: '/keyboard', label: 'Keyboard Tools' },

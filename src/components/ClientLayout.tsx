@@ -32,13 +32,13 @@ const NAV_ITEM_KEYS = [
 type NavKey = typeof NAV_ITEM_KEYS[number]['key'];
 
 const TOOLS_LIST: (ToolItem & { icon: string })[] = [
-  { to: '/cps-test',       label: 'CPS Test',          category: 'mouse',     icon: '⚡' },
+  { to: '/mouse-packet-loss', label: 'Mouse Packet Loss', category: 'mouse',  icon: '📡' },
   { to: '/double-click',   label: 'Double Click Test',  category: 'mouse',     icon: '🖱️' },
   { to: '/scroll-test',    label: 'Scroll Wheel Test',  category: 'mouse',     icon: '📜' },
   { to: '/mouse-accuracy', label: 'Mouse Accuracy',     category: 'mouse',     icon: '🎯' },
   { to: '/mouse-sensitivity', label: 'Mouse Sensitivity', category: 'mouse',   icon: '🎚️' },
   { to: '/cps-rush',       label: 'CPS Rush',           category: 'mouse',     icon: '🔥' },
-  { to: '/typing-test',    label: 'Typing Speed Test',  category: 'keyboard',  icon: '⌨️' },
+  { to: '/keyboard-packet-loss', label: 'Keyboard Packet Loss', category: 'keyboard', icon: '⌨️' },
   { to: '/key-visualizer', label: 'Key Visual',         category: 'keyboard',  icon: '🖥️' },
   { to: '/keyboard-latency', label: 'Keyboard Latency', category: 'keyboard',  icon: '⏱️' },
   { to: '/spacebar',       label: 'Spacebar Counter',   category: 'keyboard',  icon: '➖' },
@@ -478,7 +478,7 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
             {filteredTools.map((tool) => {
               const isCurrentActive = cleanPath === tool.to;
               const toolHref = localeHref(tool.to);
-              const isPinned = tool.to === '/cps-test';
+              const isPinned = tool.to === '/mouse-packet-loss';
               const showLabel = sidebarOpen || isPinned;
               return (
                 <div key={tool.to} style={{ position: 'relative' }}>

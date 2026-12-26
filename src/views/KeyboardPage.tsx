@@ -5,7 +5,7 @@ import pageDict from '../locales/pages/KeyboardPage.json';
 import Link from 'next/link';
 import { useLang } from '../contexts/LanguageContext';
 const tools = [
-  { to: '/typing-test', title: 'Typing Speed Test', desc: 'Measure your WPM across multiple difficulties and durations. Track your improvement over time.', color: '#00f5ff', tag: 'Most Popular' },
+  { to: '/keyboard-packet-loss', title: 'Keyboard Packet Loss Test', desc: 'Check missed keystrokes, double typing, stuck keys, chatter, and key rollover right in your browser.', color: '#00f5ff', tag: 'New' },
   { to: '/key-visualizer', title: 'Key Visualizer', desc: 'See every keystroke light up on a real-time keyboard display. Track your key usage patterns.', color: '#a855f7', tag: '' },
   { to: '/spacebar', title: 'Spacebar Counter', desc: 'Hit that spacebar as fast as you can. Great for clicking speed warm-ups.', color: '#4ade80', tag: '' },
   { to: '/accuracy', title: 'Accuracy Test', desc: 'Type provided text as accurately as possible. Focus on precision, not just speed.', color: '#fb923c', tag: '' },

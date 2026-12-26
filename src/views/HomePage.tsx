@@ -7,8 +7,8 @@ import { useLang } from '../contexts/LanguageContext';
 
 
 const tools = [
-  { to: '/typing-test', icon: '⌨️', name: 'Typing Speed', tag: 'WPM Test', accent: 'var(--neon-cyan)' },
-  { to: '/cps-test', icon: '🖱️', name: 'CPS Test', tag: 'Click Speed', accent: 'var(--neon-green)' },
+  { to: '/keyboard-packet-loss', icon: '⌨️', name: 'Keyboard Packet Loss', tag: 'Missed Keys', accent: 'var(--neon-cyan)' },
+  { to: '/mouse-packet-loss', icon: '📡', name: 'Mouse Packet Loss', tag: 'Stutter & Hz', accent: 'var(--neon-green)' },
   { to: '/reaction-time', icon: '⚡', name: 'Reaction Time', tag: 'Reflex Test', accent: 'var(--neon-orange)' },
   { to: '/aim-trainer', icon: '🎯', name: '2D Aim Trainer', tag: 'FPS Skills', accent: 'var(--neon-red)' },
   { to: '/spacebar', icon: '▭', name: 'Spacebar Counter', tag: 'Key Smash', accent: 'var(--neon-cyan)' },
@@ -95,7 +95,7 @@ export default function HomePage() {
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center' }}>
-              <Link href={localeHref('/cps-test')} className="btn btn-primary" style={{
+              <Link href={localeHref('/mouse-packet-loss')} className="btn btn-primary" style={{
                 background: '#FF6B6B',
                 color: '#000000',
                 border: '3px solid #000000',
@@ -104,9 +104,9 @@ export default function HomePage() {
                 padding: '14px 28px',
                 fontWeight: 900,
               }}>
-                {t.hero.ctaCps}
+                📡 MOUSE PACKET LOSS
               </Link>
-              <Link href={localeHref('/typing-test')} className="btn btn-secondary" style={{
+              <Link href={localeHref('/keyboard-packet-loss')} className="btn btn-secondary" style={{
                 background: '#74B9FF',
                 color: '#000000',
                 border: '3px solid #000000',
@@ -115,7 +115,7 @@ export default function HomePage() {
                 padding: '14px 28px',
                 fontWeight: 900,
               }}>
-                {t.hero.ctaTyping}
+                ⌨️ KEYBOARD PACKET LOSS
               </Link>
               <button 
                 onClick={() => {
@@ -289,7 +289,7 @@ export default function HomePage() {
               desc: 'Test and improve your typing speed, accuracy, and keyboard rollover mastery. From WPM sprints to live key visualizers.',
               color: '#74B9FF',
               pills: [
-                { to: '/typing-test', label: 'Typing Speed' },
+                { to: '/keyboard-packet-loss', label: 'Keyboard Packet Loss' },
                 { to: '/key-visualizer', label: 'Key Visualizer' },
                 { to: '/spacebar', label: 'Spacebar' },
               ],
@@ -299,7 +299,7 @@ export default function HomePage() {
               desc: 'Measure clicks per second, test double-click bounce intervals, and challenge your overall mouse tracking precision.',
               color: '#55EFC4',
               pills: [
-                { to: '/cps-test', label: 'CPS Test' },
+                { to: '/mouse-packet-loss', label: 'Mouse Packet Loss' },
                 { to: '/double-click', label: 'Double Click' },
                 { to: '/cps-rush', label: 'CPS Rush' },
               ],

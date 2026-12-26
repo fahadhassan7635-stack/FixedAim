@@ -18,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const coreTools = [
-    '/cps-test',
-    '/typing-test',
+    '/mouse-packet-loss',
+    '/keyboard-packet-loss',
     '/reaction-time',
     '/aim-trainer',
     '/3d-aim-trainer',

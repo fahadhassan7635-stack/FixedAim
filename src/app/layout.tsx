@@ -15,11 +15,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "FixedAim - Free CPS Test, Aim Trainer & Typing Speed Test Online",
+    default: "FixedAim - Wireless Mouse & Keyboard Packet Loss Test, Aim Trainer",
     template: "%s",
   },
   description:
-    "The ultimate free platform to test clicking speed, typing WPM, reaction time, and aim precision. No signup needed. Play, test, and improve instantly.",
+    "Free online wireless mouse packet loss test and keyboard packet loss test. Check mouse stutter, polling rate, missed keys, double typing, reaction time, and aim precision.",
   authors: [{ name: "FixedAim" }],
   creator: "FixedAim",
   publisher: "FixedAim",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "FixedAim",
-    title: "FixedAim - Free CPS Test, Aim Trainer & Typing Speed Test Online",
+    title: "FixedAim - Wireless Mouse & Keyboard Packet Loss Test, Aim Trainer",
     description:
-      "The ultimate free platform to test clicking speed, typing WPM, reaction time, and aim precision. No signup needed.",
+      "Free online wireless mouse packet loss test and keyboard packet loss test. Check mouse stutter, polling rate, missed keys, double typing, reaction time, and aim precision.",
     images: [
       {
         url: "/og-image.jpg",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FixedAim - Free CPS Test, Aim Trainer & Typing Speed Test Online",
+    title: "FixedAim - Wireless Mouse & Keyboard Packet Loss Test, Aim Trainer",
     description:
       "The ultimate free platform to test clicking speed, typing WPM, reaction time, and aim precision.",
     images: ["/og-image.jpg"],

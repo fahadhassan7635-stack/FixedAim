@@ -81,7 +81,7 @@ export default function Footer() {
           <ul className="footer-col-list">
             {[
               { to: '/keyboard', label: 'All Keyboard Tools' },
-              { to: '/typing-test', label: 'Typing Speed Test' },
+              { to: '/keyboard-packet-loss', label: 'Keyboard Packet Loss' },
               { to: '/key-visualizer', label: 'Key Visualizer' },
               { to: '/spacebar', label: 'Spacebar Counter' },
               { to: '/accuracy', label: 'Accuracy Test' },
@@ -98,7 +98,7 @@ export default function Footer() {
           <ul className="footer-col-list">
             {[
               { to: '/mouse', label: 'All Mouse Tools' },
-              { to: '/cps-test', label: 'CPS Test' },
+              { to: '/mouse-packet-loss', label: 'Mouse Packet Loss' },
               { to: '/double-click', label: 'Double Click Test' },
               { to: '/scroll-test', label: 'Scroll Wheel Test' },
               { to: '/mouse-accuracy', label: 'Mouse Accuracy' },
