@@ -1,17 +1,10 @@
-import type { Metadata } from 'next';
-import TypingTestPage from '@/views/TypingTestPage';
-import { buildLocalizedMetadata } from '@/lib/seo-i18n';
-import type { Lang } from '@/lib/i18n';
+import { permanentRedirect } from 'next/navigation';
 
-export async function generateMetadata({
+export default async function LocalizedPage({
   params,
 }: {
   params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
+}) {
   const { lang } = await params;
-  return buildLocalizedMetadata('typing-test', lang as Lang);
-}
-
-export default function LocalizedPage() {
-  return <TypingTestPage />;
+  permanentRedirect(`/${lang}/keyboard-packet-loss`);
 }

@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { useLang } from '../contexts/LanguageContext';
 
 const RATES = [125, 250, 500, 1000, 2000, 4000, 8000];
 const RUNS_KEY = 'fa-drop-runs';
@@ -76,6 +78,7 @@ function computeStats(s: TestState): StatsResult | null {
 }
 
 export default function MousePacketLossPage() {
+  const { localeHref } = useLang();
   const arenaRef = useRef<HTMLCanvasElement | null>(null);
   const scopeRef = useRef<HTMLCanvasElement | null>(null);
   const histRef = useRef<HTMLCanvasElement | null>(null);
@@ -1003,9 +1006,27 @@ export default function MousePacketLossPage() {
         </details>
         <details>
           <summary>Can it check mouse double clicking?</summary>
-          <p>No. This page only measures movement report timing.</p>
+          <p>
+            No. This page only measures movement report timing. To check switch chatter and double
+            clicks, use our <Link href={localeHref('/double-click')}>Double Click Test</Link>.
+          </p>
         </details>
       </article>
+
+      <section style={{ marginTop: '40px', paddingTop: '20px', borderTop: '1px solid var(--mpl-line)' }}>
+        <h2 style={{ marginTop: 0 }}>Related Tools &amp; Diagnostics</h2>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+          <Link href={localeHref('/keyboard-packet-loss')}>Keyboard Packet Loss Test</Link>
+          <Link href={localeHref('/double-click')}>Double Click Test</Link>
+          <Link href={localeHref('/scroll-test')}>Scroll Wheel Test</Link>
+          <Link href={localeHref('/mouse-accuracy')}>Mouse Accuracy Test</Link>
+          <Link href={localeHref('/mouse-sensitivity')}>Mouse Sensitivity Converter</Link>
+          <Link href={localeHref('/edpi-calculator')}>eDPI Calculator</Link>
+          <Link href={localeHref('/aim-trainer')}>2D Aim Trainer</Link>
+          <Link href={localeHref('/hz-test')}>Monitor Hz Test</Link>
+          <Link href={localeHref('/mouse')}>All Mouse Tools</Link>
+        </div>
+      </section>
     </div>
   );
 }

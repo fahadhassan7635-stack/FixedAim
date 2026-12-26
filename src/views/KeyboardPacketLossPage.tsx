@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { useLang } from '../contexts/LanguageContext';
 
 type Mode = 'alt' | 'type' | 'free';
 
@@ -50,6 +52,7 @@ function makeFresh(): KeyState {
 }
 
 export default function KeyboardPacketLossPage() {
+  const { localeHref } = useLang();
   const stateRef = useRef<KeyState>(makeFresh());
   const modeRef = useRef<Mode>('alt');
   const chatRef = useRef(30);
@@ -647,6 +650,20 @@ export default function KeyboardPacketLossPage() {
           </p>
         </details>
       </article>
+
+      <section style={{ marginTop: '40px', paddingTop: '20px', borderTop: '1px solid var(--kpl-line)' }}>
+        <h2 style={{ marginTop: 0 }}>Related Tools &amp; Diagnostics</h2>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+          <Link href={localeHref('/mouse-packet-loss')}>Mouse Packet Loss Test</Link>
+          <Link href={localeHref('/keyboard-latency')}>Keyboard Latency Test</Link>
+          <Link href={localeHref('/key-visualizer')}>Key Visualizer</Link>
+          <Link href={localeHref('/spacebar')}>Spacebar Counter</Link>
+          <Link href={localeHref('/accuracy')}>Accuracy Test</Link>
+          <Link href={localeHref('/reaction-time')}>Reaction Time Test</Link>
+          <Link href={localeHref('/hz-test')}>Monitor Hz Test</Link>
+          <Link href={localeHref('/keyboard')}>All Keyboard Tools</Link>
+        </div>
+      </section>
     </div>
   );
 }

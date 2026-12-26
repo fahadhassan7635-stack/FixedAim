@@ -1,9 +1,5 @@
-import type { Metadata } from 'next';
-import CPSTestPage from '@/views/CPSTestPage';
-import { buildLocalizedMetadata } from '@/lib/seo-i18n';
-
-export const metadata: Metadata = buildLocalizedMetadata('cps-test', 'en');
+import { permanentRedirect } from 'next/navigation';
 
 export default function Page() {
-  return <CPSTestPage />;
+  permanentRedirect('/mouse-packet-loss');
 }
