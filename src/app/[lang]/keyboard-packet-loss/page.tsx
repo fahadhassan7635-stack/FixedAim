@@ -9,7 +9,14 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const { lang } = await params;
-  return buildLocalizedMetadata('keyboard-packet-loss', lang as Lang);
+  const meta = buildLocalizedMetadata('keyboard-packet-loss', lang as Lang);
+  return {
+    ...meta,
+    robots: { index: false, follow: true },
+    alternates: {
+      canonical: meta.alternates?.canonical,
+    },
+  };
 }
 
 export default function LocalizedPage() {

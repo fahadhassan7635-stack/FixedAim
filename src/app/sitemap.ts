@@ -4,12 +4,19 @@ import { buildFullUrl, buildHreflangLanguages } from '@/lib/seo-i18n';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const dates = {
-    home: new Date('2026-12-08'),
+    home: new Date('2026-12-27'),
+    packetLoss: new Date('2026-12-27'),
     newTools: new Date('2026-12-07'),
     coreTools: new Date('2026-11-30'),
     hubs: new Date('2026-11-27'),
-    editorial: new Date('2026-11-20'),
+    editorial: new Date('2026-12-23'),
   };
+
+  // English-only until localized body copy is reviewed & added
+  const englishOnlyTools = [
+    '/mouse-packet-loss',
+    '/keyboard-packet-loss',
+  ];
 
   const newTools = [
     '/edpi-calculator',
@@ -18,8 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const coreTools = [
-    '/mouse-packet-loss',
-    '/keyboard-packet-loss',
     '/reaction-time',
     '/aim-trainer',
     '/3d-aim-trainer',
@@ -69,6 +74,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   }));
 
+  const englishOnlyToolEntries: MetadataRoute.Sitemap = englishOnlyTools.map((path) => ({
+    url: buildFullUrl(path, 'en'),
+    lastModified: dates.packetLoss,
+  }));
+
   const localizedNewToolEntries: MetadataRoute.Sitemap = newTools.flatMap((path) =>
     INDEXED_LANGS.map((lang) => ({
       url: buildFullUrl(path, lang),
@@ -111,6 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...localizedHomeEntries,
+    ...englishOnlyToolEntries,
     ...localizedNewToolEntries,
     ...localizedCoreToolEntries,
     ...localizedHubEntries,

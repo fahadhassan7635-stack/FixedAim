@@ -1,8 +1,15 @@
 import type { Metadata } from 'next';
 import KeyboardPacketLossPage from '@/views/KeyboardPacketLossPage';
-import { buildLocalizedMetadata } from '@/lib/seo-i18n';
+import { buildFullUrl, buildLocalizedMetadata } from '@/lib/seo-i18n';
 
-export const metadata: Metadata = buildLocalizedMetadata('keyboard-packet-loss', 'en');
+const base = buildLocalizedMetadata('keyboard-packet-loss', 'en');
+
+export const metadata: Metadata = {
+  ...base,
+  alternates: {
+    canonical: buildFullUrl('/keyboard-packet-loss', 'en'),
+  },
+};
 
 export default function Page() {
   return <KeyboardPacketLossPage />;
