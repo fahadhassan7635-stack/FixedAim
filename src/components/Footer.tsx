@@ -175,7 +175,7 @@ export default function Footer() {
       </div>
 
       <div translate="no" style={{ borderTop: '2px solid #000000', paddingTop: '1.25rem', maxWidth: '1200px', margin: '0 auto', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', fontWeight: 700, fontSize: '0.88rem' }}>
-        <p style={{ margin: 0, color: '#000000' }}>© FixedAim — {t.footer.rights}</p>
+        <p style={{ margin: 0, color: '#000000' }}>© 2027 FixedAim — {t.footer.rights}</p>
         <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
           <Link href={localeHref('/about-us')} style={{ color: '#000000', textDecoration: 'none' }} className="footer-link">{t.footer.about}</Link>
           <Link href={localeHref('/privacy-policy')} style={{ color: '#000000', textDecoration: 'none' }} className="footer-link">{t.footer.privacy}</Link>
